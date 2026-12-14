@@ -1,11 +1,11 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/page-metadata";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+export const metadata = pageMetadata("/tactics", {
   title: "Defilade Tactics Guide: Trenches, Supply Lines, Drones & Defilade Cover",
   description:
     "Master Defilade RTS combat: autonomous soldier cover & casualty evacuation, trench networks, FOB supply trucks & ambulances, smoke-screen assaults, and countering drones & armor.",
-};
+});
 
 export default function TacticsPage() {
   const cardStyle: React.CSSProperties = {

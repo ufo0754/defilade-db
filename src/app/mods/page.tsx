@@ -1,12 +1,12 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/page-metadata";
 import { ShieldAlert } from "lucide-react";
 import { DefiladeModDirectory } from "@/components/DefiladeModDirectory";
 
-export const metadata: Metadata = {
+export const metadata = pageMetadata("/mods", {
   title: "Defilade Mods Directory & DefiladeSE Install Guide (Nexus Mods)",
   description:
     "Verified Defilade mods with direct official Nexus Mods links: DefiladeSE (F9 Mod Menu), The Great War (1916 WWI), FRAGILE, Call to Defilade, Demo Extended - Operations, and Rebel Faction Fix.",
-};
+});
 
 const MOD_FAQS = [
   {

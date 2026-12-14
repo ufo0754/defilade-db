@@ -1,10 +1,10 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/page-metadata";
 
-export const metadata: Metadata = {
+export const metadata = pageMetadata("/controls-keybinds", {
   title: "Defilade Controls, Squad Splitting & Keybinds Guide",
   description:
     "Quick reference for Defilade RTS controls: unit selection, movement/attack orders, creating custom Alpha/Bravo sub-teams, and F9 DefiladeSE mod menu shortcut.",
-};
+});
 
 const KEYS = [
   { key: "LMB", action: "Select Units / Drag Box", detail: "Click an individual squad icon or drag across the battlefield to select multiple units." },

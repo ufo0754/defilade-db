@@ -10,4 +10,7 @@
 - **Factions Guide (West vs East vs Rebels)**: https://www.defiladedb.com/factions
 - **Tactics, Trenches, Supply Lines & Anti-Drone Guide**: https://www.defiladedb.com/tactics
 - **Controls, Squad Splitting & Keybinds**: https://www.defiladedb.com/controls-keybinds
+- **Beginner Starter Guide & 5-Min Opener Checklist**: https://www.defiladedb.com/starter-guide
+- **5 Game Modes, Online PvP/Co-op & 8-Month Roadmap**: https://www.defiladedb.com/game-modes-coop
+- **PC System Requirements & Vulkan GPU Checker**: https://www.defiladedb.com/system-requirements
 - **Patch Notes, Steam Demo & Official Links**: https://www.defiladedb.com/patch-notes-fixes

@@ -45,6 +45,21 @@ export function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/starter-guide" className="hover:underline">
+                  Beginner Starter Guide
+                </Link>
+              </li>
+              <li>
+                <Link href="/game-modes-coop" className="hover:underline">
+                  5 Modes, Co-op &amp; Roadmap
+                </Link>
+              </li>
+              <li>
+                <Link href="/system-requirements" className="hover:underline">
+                  PC Specs &amp; Vulkan Checker
+                </Link>
+              </li>
+              <li>
                 <Link href="/factions" className="hover:underline">
                   West, East &amp; Rebels
                 </Link>

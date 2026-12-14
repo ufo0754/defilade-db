@@ -1,7 +1,10 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/page-metadata";
 import { SITE_CONFIG } from "@/lib/site";
 
-export const metadata: Metadata = { title: "Terms of Service" };
+export const metadata = pageMetadata("/terms", {
+  title: "Terms of Service",
+  description: "Read the terms for using Defilade DB, including its independent fan status, trademark notice and limitations of its guides.",
+});
 
 export default function TermsPage() {
   return (

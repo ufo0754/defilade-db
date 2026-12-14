@@ -1,12 +1,12 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/page-metadata";
 import Link from "next/link";
 import { FACTIONS } from "@/lib/defilade-data";
 
-export const metadata: Metadata = {
+export const metadata = pageMetadata("/factions", {
   title: "Defilade Factions Guide: West vs East vs Rebels Comparison",
   description:
     "Compare all 3 playable Defilade factions—West, East, and Rebels—doctrine strengths, combined-arms roles, armor, air support, and weaknesses.",
-};
+});
 
 export default function FactionsPage() {
   return (

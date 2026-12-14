@@ -8,6 +8,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     { url: `${base}/`, lastModified, changeFrequency: "daily", priority: 1.0 },
     { url: `${base}/mods`, lastModified, changeFrequency: "daily", priority: 0.95 },
+    { url: `${base}/starter-guide`, lastModified, changeFrequency: "weekly", priority: 0.95 },
+    { url: `${base}/game-modes-coop`, lastModified, changeFrequency: "weekly", priority: 0.9 },
+    { url: `${base}/system-requirements`, lastModified, changeFrequency: "monthly", priority: 0.85 },
     { url: `${base}/factions`, lastModified, changeFrequency: "weekly", priority: 0.9 },
     { url: `${base}/tactics`, lastModified, changeFrequency: "weekly", priority: 0.9 },
     { url: `${base}/controls-keybinds`, lastModified, changeFrequency: "weekly", priority: 0.85 },

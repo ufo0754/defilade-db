@@ -1,7 +1,10 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/page-metadata";
 import { SITE_CONFIG } from "@/lib/site";
 
-export const metadata: Metadata = { title: "Contact" };
+export const metadata = pageMetadata("/contact", {
+  title: "Contact",
+  description: "Contact Defilade DB by email to report an error, suggest a correction or share feedback on the site.",
+});
 
 export default function ContactPage() {
   return (

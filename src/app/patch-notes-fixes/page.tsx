@@ -1,11 +1,11 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/page-metadata";
 import { ExternalLink } from "lucide-react";
 
-export const metadata: Metadata = {
+export const metadata = pageMetadata("/patch-notes-fixes", {
   title: "Defilade Patch Notes, Dec 15 Early Access Launch & Steam Demo",
   description:
     "Track Defilade (Steam App 5246700) Early Access launch updates (Dec 15, 2026), public Steam Demo notes, and direct official Steam Patch News & SteamDB history links.",
-};
+});
 
 export default function PatchNotesPage() {
   const cardStyle: React.CSSProperties = {

@@ -1,7 +1,10 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/page-metadata";
 import { SITE_CONFIG } from "@/lib/site";
 
-export const metadata: Metadata = { title: "Privacy Policy" };
+export const metadata = pageMetadata("/privacy", {
+  title: "Privacy Policy",
+  description: "See how Defilade DB stores your theme preferences in the browser and how analytics and advertising cookies may be used.",
+});
 
 export default function PrivacyPage() {
   return (

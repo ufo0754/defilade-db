@@ -1,7 +1,10 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/page-metadata";
 import { SITE_CONFIG } from "@/lib/site";
 
-export const metadata: Metadata = { title: "About" };
+export const metadata = pageMetadata("/about", {
+  title: "About",
+  description: "Learn about Defilade DB, an independent companion site for the Steam game Defilade, and how its browser tools and community links work.",
+});
 
 export default function AboutPage() {
   return (

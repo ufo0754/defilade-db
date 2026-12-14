@@ -18,6 +18,7 @@ const geistMono = Geist_Mono({
 const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/" },
   metadataBase: new URL(SITE_CONFIG.url),
   title: {
     default: SITE_CONFIG.fullName,
@@ -66,6 +67,20 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} flex min-h-screen flex-col antialiased`}
       >
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "WebSite",
+              "@id": SITE_CONFIG.url + "/#website",
+              url: SITE_CONFIG.url + "/",
+              name: SITE_CONFIG.name,
+              description: SITE_CONFIG.description,
+              inLanguage: "en",
+            }).replace(/</g, "\\u003c"),
+          }}
+        />
         <Navbar />
         <main className="flex-1">{children}</main>
         <Footer />

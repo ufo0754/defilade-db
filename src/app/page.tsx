@@ -6,6 +6,9 @@ import {
   Keyboard,
   Wrench,
   Truck,
+  Rocket,
+  Users,
+  Monitor,
   ChevronDown,
   HelpCircle,
 } from "lucide-react";
@@ -36,11 +39,14 @@ const JSON_LD = [
 ];
 
 const ICON_TILES = [
-  { href: "/mods", icon: Package, color: "#30d158", label: "Mods", badge: "📦 F9" },
+  { href: "/mods", icon: Package, color: "#30d158", label: "Mods", badge: "📦" },
+  { href: "/starter-guide", icon: Rocket, color: "#14b8a6", label: "Starter", badge: "5 Min" },
   { href: "/factions", icon: Shield, color: "#38bdf8", label: "Factions", badge: "3" },
   { href: "/tactics", icon: Crosshair, color: "#f97316", label: "Tactics", badge: "🛡️" },
+  { href: "/game-modes-coop", icon: Users, color: "#0ea5e9", label: "Co-op", badge: "5 Modes" },
   { href: "/tactics#supply", icon: Truck, color: "#f59e0b", label: "Supply", badge: "⛽" },
   { href: "/controls-keybinds", icon: Keyboard, color: "#a855f7", label: "Keys", badge: "⌨️" },
+  { href: "/system-requirements", icon: Monitor, color: "#6366f1", label: "PC Specs", badge: "8 GB" },
   { href: "/patch-notes-fixes", icon: Wrench, color: "#f43f5e", label: "Patches", badge: "NEW" },
 ];
 
@@ -91,8 +97,8 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Clean 6-Tile Universal Icon Launcher */}
-      <section aria-label="Defilade Guides and Tools" className="grid grid-cols-3 gap-2.5 sm:grid-cols-6">
+      {/* Clean 9-Tile Universal Icon Launcher */}
+      <section aria-label="Defilade Guides and Tools" className="grid grid-cols-3 gap-2.5 sm:grid-cols-3 md:grid-cols-9">
         {ICON_TILES.map((item) => {
           const Icon = item.icon;
           return (
