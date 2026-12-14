@@ -1,0 +1,70 @@
+import type { Metadata } from "next";
+import { ShieldAlert } from "lucide-react";
+import { DefiladeModDirectory } from "@/components/DefiladeModDirectory";
+
+export const metadata: Metadata = {
+  title: "Defilade Mods Directory & DefiladeSE Install Guide (Nexus Mods)",
+  description:
+    "Verified Defilade mods with direct official Nexus Mods links: DefiladeSE (F9 Mod Menu), The Great War (1916 WWI), FRAGILE, Call to Defilade, Demo Extended - Operations, and Rebel Faction Fix.",
+};
+
+const MOD_FAQS = [
+  {
+    q: "What is DefiladeSE and how do I open the Mod Menu?",
+    a: "DefiladeSE (Defilade Script Extender) is the foundational mod loader required by most community overhauls. Once installed from Nexus Mods, press F9 in-game to open the Mod Configuration Menu.",
+  },
+  {
+    q: "Are any mod files hosted on Defilade DB?",
+    a: "No. Every download button links directly to the official author-maintained Nexus Mods hub so you always get the latest safe version.",
+  },
+];
+
+const JSON_LD = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: MOD_FAQS.map((item) => ({
+    "@type": "Question",
+    name: item.q,
+    acceptedAnswer: { "@type": "Answer", text: item.a },
+  })),
+};
+
+export default function ModsPage() {
+  return (
+    <div className="mx-auto max-w-4xl px-4 py-12 sm:px-6 sm:py-16 space-y-10">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }}
+      />
+
+      <div className="max-w-2xl space-y-2">
+        <p className="text-xs font-semibold" style={{ color: "var(--ap-accent)" }}>
+          Community Mods · Official Sources Only
+        </p>
+        <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl" style={{ color: "var(--ap-text)" }}>
+          Defilade Mods &amp; DefiladeSE Guide
+        </h1>
+        <p className="text-sm" style={{ color: "var(--ap-muted)" }}>
+          Filter verified overhauls, realism packs, and faction tools with direct official Nexus Mods links.
+        </p>
+      </div>
+
+      <DefiladeModDirectory />
+
+      <div
+        className="flex items-start gap-2.5 rounded-2xl border p-4 text-xs leading-relaxed"
+        style={{
+          backgroundColor: "var(--ap-surface)",
+          borderColor: "var(--ap-border)",
+          color: "var(--ap-muted)",
+        }}
+      >
+        <ShieldAlert className="mt-0.5 h-4 w-4 shrink-0 text-[#f59e0b]" />
+        <p>
+          <strong style={{ color: "var(--ap-text)" }}>Safety Note:</strong>{" "}
+          Defilade DB never re-hosts third-party DLLs or archives. Back up your save files before installing script extenders, and verify Early Access version compatibility on each Nexus Mods page.
+        </p>
+      </div>
+    </div>
+  );
+}

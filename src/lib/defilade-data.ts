@@ -1,0 +1,142 @@
+export type FactionId = "west" | "east" | "rebels";
+export type ThreatId = "armor" | "drones" | "entrenched" | "artillery";
+
+export interface FactionInfo {
+  id: FactionId;
+  name: string;
+  badge: string;
+  doctrine: string;
+  strengths: string[];
+  watchout: string;
+}
+
+export const FACTIONS: FactionInfo[] = [
+  {
+    id: "west",
+    name: "West",
+    badge: "NATO / Combined Arms",
+    doctrine:
+      "Precision combined-arms force pairing disciplined infantry squads, Apache gunships, recon drones, and armored support.",
+    strengths: [
+      "Strong optical recon, sniper pairs & drone-spotted mortar precision",
+      "High-impact air & anti-armor assets (Apache gunships, precision strikes)",
+      "Playable in the public Steam Demo on village conquest maps",
+    ],
+    watchout:
+      "High-tech units burn supply fast—protect your supply trucks and forward outposts.",
+  },
+  {
+    id: "east",
+    name: "East",
+    badge: "Heavy Firepower & Armor",
+    doctrine:
+      "Massed armored pushes, heavy artillery saturation, and resilient mechanized formations designed to overwhelm defensive lines.",
+    strengths: [
+      "Heavy armored columns & sustained indirect artillery pressure",
+      "Strong area denial against static infantry trenches",
+      "Expanded playable REDFOR rosters supported via community overhauls",
+    ],
+    watchout:
+      "Vulnerable to flanking anti-armor ambushes and defilade crossfires when advancing without recon.",
+  },
+  {
+    id: "rebels",
+    name: "Rebels",
+    badge: "Asymmetric & Guerrilla",
+    doctrine:
+      "Flexible irregular squads excelling in urban ambushes, trench networks, light technicals, and hit-and-run harassment.",
+    strengths: [
+      "Cost-effective infantry swarms for holding dense urban blocks & trenches",
+      "Excels at close-range ambushes using terrain defilade and smoke",
+      "Community mods like Rebel Faction Fix further expand custom skirmishes",
+    ],
+    watchout:
+      "Struggles in open desert sightlines against heavy armor and gunships without AT cover.",
+  },
+];
+
+export interface DefiladeMod {
+  name: string;
+  category: "Framework" | "Overhaul" | "Realism" | "Factions" | "Tools";
+  highlight: string;
+  requires: string;
+  nexusQuery: string;
+}
+
+export const VERIFIED_DEFILADE_MODS: DefiladeMod[] = [
+  {
+    name: "Defilade Script Extender & Mod Menu (DefiladeSE)",
+    category: "Framework",
+    highlight:
+      "Core Script Extender, Mod Loader, and in-game F9 Mod Configuration Menu required by most community mods.",
+    requires: "Base Game / Steam Demo",
+    nexusQuery: "DefiladeSE",
+  },
+  {
+    name: "The Great War (1916 WWI Total Conversion)",
+    category: "Overhaul",
+    highlight:
+      "British Empire vs German Empire with Mark IV & A7V tanks, gas, flamethrowers, biplanes, uniforms & custom audio.",
+    requires: "DefiladeSE",
+    nexusQuery: "The Great War",
+  },
+  {
+    name: "FRAGILE (Realism & Immersion Overhaul)",
+    category: "Realism",
+    highlight:
+      "Adds hit locations, veteran growth, stress/shock systems, spreading smoke, scavenging & vehicle crew casualties.",
+    requires: "DefiladeSE",
+    nexusQuery: "FRAGILE",
+  },
+  {
+    name: "Call to Defilade (Direct Control & REDFOR)",
+    category: "Overhaul",
+    highlight:
+      "Shifts gameplay closer to Call to Arms with direct unit control, playable REDFOR, new units, buildings & FPS tweaks.",
+    requires: "DefiladeSE",
+    nexusQuery: "Call to Defilade",
+  },
+  {
+    name: "Demo Extended — Operations",
+    category: "Overhaul",
+    highlight:
+      "Adds dynamic war/operation progression, deck building, campaign constraints, and veteran unit awards.",
+    requires: "DefiladeSE",
+    nexusQuery: "Operations",
+  },
+  {
+    name: "Rebel Faction Fix",
+    category: "Factions",
+    highlight:
+      "Unlocks and stabilizes the Rebels faction roster for custom skirmish and sandbox matches.",
+    requires: "DefiladeSE",
+    nexusQuery: "Rebel Faction Fix",
+  },
+  {
+    name: "Custom Unit Tab & Squad Formation Tools",
+    category: "Tools",
+    highlight:
+      "Adds custom unit roster tabs, expanded squad formation presets, and sandbox/cheat testing menus.",
+    requires: "DefiladeSE",
+    nexusQuery: "Defilade",
+  },
+];
+
+export const HOME_FAQS = [
+  {
+    q: "When does Defilade release on Steam?",
+    a: "Defilade (developed by RBGames, Steam App ID 5246700) launches into Steam Early Access on December 15, 2026, with a free public Steam Demo already playable.",
+  },
+  {
+    q: "How do I install Defilade mods safely?",
+    a: "Start by installing Defilade Script Extender (DefiladeSE) from Nexus Mods, which adds the F9 Mod Configuration Menu and loads overhauls like The Great War, FRAGILE, and Call to Defilade. Defilade DB never re-hosts files—every link routes straight to Nexus Mods.",
+  },
+  {
+    q: "What are the 3 factions in Defilade?",
+    a: "Defilade features West (precision combined arms), East (heavy armor and artillery), and Rebels (asymmetric urban and trench warfare).",
+  },
+  {
+    q: "How do supply lines and ambulances work in Defilade?",
+    a: "Frontline squads constantly consume ammunition and take casualties. Protect your supply trucks, build Forward Operating Bases (FOBs) and outposts near the front, and pair ambulances with trench lines so autonomous soldiers can evacuate wounded teammates.",
+  },
+];

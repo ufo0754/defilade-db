@@ -1,0 +1,13 @@
+# Defilade DB (https://www.defiladedb.com)
+
+> Unofficial interactive Tactical Squad Counter Planner, verified Nexus Mods Directory (DefiladeSE, The Great War, FRAGILE, Call to Defilade, Operations, Rebel Faction Fix), Factions Guide, and Tactics Wiki for the Steam RTS game **Defilade** (by RBGames, Steam App ID 5246700, Early Access Dec 15, 2026).
+
+## Core Tools & Guides
+- **Interactive Squad & Counter-Unit Planner**: https://www.defiladedb.com/
+  - Select West, East, or Rebels and counter Armor, Drone Swarms, Entrenched Trenches, or Artillery with balanced combined-arms squad compositions and supply ratios.
+- **Verified Nexus Mods Directory & DefiladeSE Install Guide**: https://www.defiladedb.com/mods
+  - Direct official Nexus Mods links (zero re-hosted files) for DefiladeSE (F9 Mod Menu), The Great War (1916 WWI), FRAGILE, Call to Defilade, Demo Extended - Operations, and Rebel Faction Fix.
+- **Factions Guide (West vs East vs Rebels)**: https://www.defiladedb.com/factions
+- **Tactics, Trenches, Supply Lines & Anti-Drone Guide**: https://www.defiladedb.com/tactics
+- **Controls, Squad Splitting & Keybinds**: https://www.defiladedb.com/controls-keybinds
+- **Patch Notes, Steam Demo & Official Links**: https://www.defiladedb.com/patch-notes-fixes
