@@ -63,6 +63,13 @@ export default function RootLayout({
             />
           </>
         )}
+        {SITE_CONFIG.clarityProjectId && (
+          <script
+            dangerouslySetInnerHTML={{
+              __html: `(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","${SITE_CONFIG.clarityProjectId}");`,
+            }}
+          />
+        )}
       </head>
       <body
         className={`${geistSans.variable} ${geistMono.variable} flex min-h-screen flex-col antialiased`}
@@ -72,12 +79,27 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
               "@context": "https://schema.org",
-              "@type": "WebSite",
-              "@id": SITE_CONFIG.url + "/#website",
-              url: SITE_CONFIG.url + "/",
-              name: SITE_CONFIG.name,
-              description: SITE_CONFIG.description,
-              inLanguage: "en",
+              "@graph": [
+                {
+                  "@type": "WebSite",
+                  "@id": SITE_CONFIG.url + "/#website",
+                  url: SITE_CONFIG.url + "/",
+                  name: SITE_CONFIG.name,
+                  description: SITE_CONFIG.description,
+                  inLanguage: "en",
+                  publisher: { "@id": SITE_CONFIG.url + "/#organization" },
+                },
+                {
+                  "@type": "Organization",
+                  "@id": SITE_CONFIG.url + "/#organization",
+                  name: SITE_CONFIG.name,
+                  url: SITE_CONFIG.url + "/",
+                  email: SITE_CONFIG.email,
+                  ...(SITE_CONFIG.sameAs.length > 0
+                    ? { sameAs: [...SITE_CONFIG.sameAs] }
+                    : {}),
+                },
+              ],
             }).replace(/</g, "\\u003c"),
           }}
         />
