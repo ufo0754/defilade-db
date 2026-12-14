@@ -3,7 +3,7 @@ import Link from "next/link";
 import { FACTIONS } from "@/lib/defilade-data";
 
 export const metadata = pageMetadata("/factions", {
-  title: "Defilade Factions Guide: West vs East vs Rebels Comparison",
+  title: "Defilade Factions Guide (2026): West vs East vs Rebels Comparison",
   description:
     "Compare all 3 playable Defilade factions—West, East, and Rebels—doctrine strengths, combined-arms roles, armor, air support, and weaknesses.",
 });
@@ -18,8 +18,12 @@ export default function FactionsPage() {
         <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl" style={{ color: "var(--ap-text)" }}>
           West, East &amp; Rebels Factions Guide
         </h1>
-        <p className="text-sm" style={{ color: "var(--ap-muted)" }}>
-          Master each faction&apos;s combat doctrine, squad specializations, and supply vulnerabilities.
+        <p className="text-sm leading-relaxed" style={{ color: "var(--ap-muted)" }}>
+          Defilade features 3 playable factions in Early Access (Dec 2026): West
+          excels in precision combined-arms, optics, and air support; East
+          emphasizes heavy armor, artillery volume, and durable mechanized
+          pushes; Rebels specialize in low-cost asymmetric ambushes, mobile
+          drones, and trench harassment.
         </p>
       </div>
 
