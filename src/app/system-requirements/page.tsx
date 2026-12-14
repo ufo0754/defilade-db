@@ -1,11 +1,11 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/page-metadata";
 import { PcSpecChecker } from "@/components/PcSpecChecker";
 
-export const metadata: Metadata = {
+export const metadata = pageMetadata("/system-requirements", {
   title: "Defilade System Requirements (PC) & Vulkan GPU Checker",
   description:
     "Official Defilade PC system requirements on Steam (App 5246700): Windows 10/11 64-bit, i5-6500 / Ryzen 3 1300X, 8–16 GB RAM, 4 GB Vulkan GPU (GTX 1650 / RX 570), plus interactive spec checker.",
-};
+});
 
 export default function SystemRequirementsPage() {
   return (

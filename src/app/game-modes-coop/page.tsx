@@ -1,11 +1,11 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/page-metadata";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+export const metadata = pageMetadata("/game-modes-coop", {
   title: "Defilade Game Modes, Online Co-op / PvP & 8-Month Roadmap",
   description:
     "All 5 Defilade Early Access game modes (Skirmish RTS, Frontlines, Squads, Search and Destroy, Defend), Online PvP & Co-op multiplayer support, and the 8-month roadmap (Campaign & Map Editor).",
-};
+});
 
 const MODES = [
   { name: "Skirmish RTS", desc: "Classic base building, FOB logistics, capture flags, and combined-arms warfare against AI or players." },

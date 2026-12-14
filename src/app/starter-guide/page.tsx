@@ -1,12 +1,12 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/page-metadata";
 import Link from "next/link";
 import { OpeningChecklist } from "@/components/OpeningChecklist";
 
-export const metadata: Metadata = {
+export const metadata = pageMetadata("/starter-guide", {
   title: "Defilade Beginner Starter Guide: Early Economy, FOBs & Winning Skirmishes",
   description:
     "How to beat the AI in Defilade: capture 2 flags early, lower AI supply to 50% while learning, stock 3 supply lorries per FOB, hold 3-story buildings with MG + RPG squads, and screen your tanks.",
-};
+});
 
 const FAQS = [
   {
