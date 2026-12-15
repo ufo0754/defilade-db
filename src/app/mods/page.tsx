@@ -1,5 +1,6 @@
 import { pageMetadata } from "@/lib/page-metadata";
-import { ShieldAlert } from "lucide-react";
+import Link from "next/link";
+import { ShieldAlert, Wifi } from "lucide-react";
 import { DefiladeModDirectory } from "@/components/DefiladeModDirectory";
 
 export const metadata = pageMetadata("/mods", {
@@ -59,11 +60,46 @@ export default function ModsPage() {
           color: "var(--ap-muted)",
         }}
       >
+        <Wifi className="mt-0.5 h-4 w-4 shrink-0 text-[#38bdf8]" />
+        <p>
+          <strong style={{ color: "var(--ap-text)" }}>Co-op / Multiplayer Mod Tip:</strong>{" "}
+          If you are running community multiplayer/co-op mods on the Demo build,
+          allow <code>Defilade.exe</code> through both Public &amp; Private
+          Windows Firewall rules and use <strong>Tailscale</strong> to sync
+          direct lobbies reliably with friends.
+        </p>
+      </div>
+
+      <div
+        className="flex items-start gap-2.5 rounded-2xl border p-4 text-xs leading-relaxed"
+        style={{
+          backgroundColor: "var(--ap-surface)",
+          borderColor: "var(--ap-border)",
+          color: "var(--ap-muted)",
+        }}
+      >
         <ShieldAlert className="mt-0.5 h-4 w-4 shrink-0 text-[#f59e0b]" />
         <p>
           <strong style={{ color: "var(--ap-text)" }}>Safety Note:</strong>{" "}
           Defilade DB never re-hosts third-party DLLs or archives. Back up your save files before installing script extenders, and verify Early Access version compatibility on each Nexus Mods page.
         </p>
+      </div>
+
+      <div className="flex flex-wrap gap-3">
+        <Link
+          href="/cheats-sandbox"
+          className="inline-flex items-center rounded-full border px-4 py-2 text-xs font-semibold hover:opacity-90"
+          style={{ borderColor: "var(--ap-border)", color: "var(--ap-text)" }}
+        >
+          F10 Cheats &amp; Sandbox Guide →
+        </Link>
+        <Link
+          href="/base-building-trenches"
+          className="inline-flex items-center rounded-full border px-4 py-2 text-xs font-semibold hover:opacity-90"
+          style={{ borderColor: "var(--ap-border)", color: "var(--ap-text)" }}
+        >
+          FOB, Trenches &amp; Anti-AI Guide →
+        </Link>
       </div>
     </div>
   );

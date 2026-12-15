@@ -3,11 +3,13 @@ import { SITE_CONFIG } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = SITE_CONFIG.url.replace(/\/$/, "");
-  const lastModified = "2026-12-14";
+  const lastModified = "2026-12-15";
 
   return [
     { url: `${base}/`, lastModified, changeFrequency: "daily", priority: 1.0 },
     { url: `${base}/mods`, lastModified, changeFrequency: "daily", priority: 0.95 },
+    { url: `${base}/cheats-sandbox`, lastModified, changeFrequency: "weekly", priority: 0.95 },
+    { url: `${base}/base-building-trenches`, lastModified, changeFrequency: "weekly", priority: 0.95 },
     { url: `${base}/starter-guide`, lastModified, changeFrequency: "weekly", priority: 0.95 },
     { url: `${base}/game-modes-coop`, lastModified, changeFrequency: "weekly", priority: 0.9 },
     { url: `${base}/system-requirements`, lastModified, changeFrequency: "monthly", priority: 0.85 },

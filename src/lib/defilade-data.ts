@@ -116,9 +116,41 @@ export const VERIFIED_DEFILADE_MODS: DefiladeMod[] = [
     name: "Custom Unit Tab & Squad Formation Tools",
     category: "Tools",
     highlight:
-      "Adds custom unit roster tabs, expanded squad formation presets, and sandbox/cheat testing menus.",
+      "Adds custom unit roster tabs, expanded squad formation spacing on drag-orders, and restricted keybind tweaks.",
     requires: "DefiladeSE",
     nexusQuery: "Defilade",
+  },
+  {
+    name: "Tactical Cheat & Sandbox Menu (F10)",
+    category: "Tools",
+    highlight:
+      "Press F10 for infinite Supply & Manpower, God Mode for infantry/vehicles/FOBs, live unit spawner, Fog of War & game speed.",
+    requires: "DefiladeSE",
+    nexusQuery: "Sandbox",
+  },
+  {
+    name: "MapManager & Custom Map Presets (F6)",
+    category: "Tools",
+    highlight:
+      "Press F6 to load custom community map presets, skirmish layouts, and map generation debug options.",
+    requires: "DefiladeSE",
+    nexusQuery: "MapManager",
+  },
+  {
+    name: "Shift Fast Scroll (Camera Panning QoL)",
+    category: "Tools",
+    highlight:
+      "Hold Shift while panning to dramatically speed up battlefield camera scrolling on large maps.",
+    requires: "DefiladeSE",
+    nexusQuery: "Fast Scroll",
+  },
+  {
+    name: "Vehicle Reverse (R) & Crew Recovery",
+    category: "Realism",
+    highlight:
+      "Adds quick reverse handling (R) to keep frontal armor facing threats plus infantry mounting/replacing incapacitated vehicle drivers.",
+    requires: "DefiladeSE",
+    nexusQuery: "Vehicle",
   },
 ];
 
