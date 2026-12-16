@@ -1,4 +1,5 @@
 import { pageMetadata } from "@/lib/page-metadata";
+import Link from "next/link";
 import { PcSpecChecker } from "@/components/PcSpecChecker";
 
 export const metadata = pageMetadata("/system-requirements", {
@@ -59,6 +60,38 @@ export default function SystemRequirementsPage() {
             </tr>
           </tbody>
         </table>
+      </section>
+
+      <section
+        className="rounded-[22px] border p-6 space-y-3"
+        style={{
+          backgroundColor: "var(--ap-surface)",
+          borderColor: "var(--ap-border)",
+        }}
+      >
+        <h2 className="text-base font-semibold" style={{ color: "var(--ap-text)" }}>
+          Early Access Crash &amp; Late-Game FPS Fixes
+        </h2>
+        <ul className="space-y-1.5 text-xs leading-relaxed" style={{ color: "var(--ap-muted)" }}>
+          <li>
+            • <strong style={{ color: "var(--ap-text)" }}>Vulkan Launch Crash / Black Screen:</strong>{" "}
+            Add <code>-force-vulkan</code> in Steam Launch Options and update your GPU drivers for Vulkan 1.3.
+          </li>
+          <li>
+            • <strong style={{ color: "var(--ap-text)" }}>AMD Match-Start Freeze:</strong>{" "}
+            Update to Patch <code>v0.1.239+</code>, which fixed loading stalls from thermal scopes and drone goggles.
+          </li>
+          <li>
+            • <strong style={{ color: "var(--ap-text)" }}>Late-Match CPU Frame Drops:</strong>{" "}
+            Because every soldier runs independent AI, lowering squad shadow resolution and capping FPS at <strong>60</strong> stabilizes big artillery battles.
+          </li>
+        </ul>
+        <Link
+          href="/patch-notes-fixes"
+          className="inline-flex pt-1 text-xs font-semibold text-[#30d158] hover:underline"
+        >
+          View All Early Access Patches (v0.1.242) →
+        </Link>
       </section>
     </div>
   );

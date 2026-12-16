@@ -1,11 +1,69 @@
 import { pageMetadata } from "@/lib/page-metadata";
-import { ExternalLink } from "lucide-react";
+import Link from "next/link";
+import { ExternalLink, Wrench, ShieldAlert, HelpCircle } from "lucide-react";
 
 export const metadata = pageMetadata("/patch-notes-fixes", {
-  title: "Defilade Patch Notes (2026): Dec 15 Early Access Launch & Steam Demo",
+  title:
+    "Defilade Patch Notes (v0.1.242 / v0.1.240 / v0.1.239), Crash Fixes & Mid-Game Save Status",
   description:
-    "Track Defilade (Steam App 5246700) Early Access launch updates (Dec 15, 2026), public Steam Demo notes, and direct official Steam Patch News & SteamDB history links.",
+    "Defilade Early Access launch patches (Dec 15–16, 2026): v0.1.242 DEFEND Bridge Tanks, v0.1.240 Frontlines CTD & Lobby Search, v0.1.239 AMD freeze fix, -force-vulkan crash workaround, and mid-game save FAQ.",
 });
+
+const PATCH_FAQS = [
+  {
+    q: "Can you save mid-game in Defilade Early Access?",
+    a: "Not yet. The December 15, 2026 Early Access launch build does not include a mid-game save button, which is currently one of the most requested QoL features from Steam players. Finish matches in one session or check official Steam Patch News for upcoming save support.",
+  },
+  {
+    q: "How do I fix Defilade startup crashes, black screens, or AMD loading freezes?",
+    a: "First make sure Steam has updated you to v0.1.239 or newer (which fixed the AMD thermal scope and drone goggles loading freeze). If the game still crashes on boot, add -force-vulkan to Steam Launch Options and update your GPU driver to support Vulkan 1.3.",
+  },
+  {
+    q: "What changed in Defilade Patch v0.1.242 (DEFEND Bridgeheads)?",
+    a: "Enemy waves in Defend mode now deploy Bridge Tanks to lay their own river crossings if bridges are destroyed—and starting from wave 2, waves can lay extra bridges even while existing bridges are still standing.",
+  },
+];
+
+const JSON_LD = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: PATCH_FAQS.map((item) => ({
+    "@type": "Question",
+    name: item.q,
+    acceptedAnswer: { "@type": "Answer", text: item.a },
+  })),
+};
+
+const PATCHES = [
+  {
+    version: "v0.1.242",
+    date: "Dec 16, 2026",
+    title: "Patch Fixes + DEFEND Bridgeheads (Bridge Tanks)",
+    bullets: [
+      "DEFEND mode waves now bring Bridge Tanks—if no crossing over the river exists, the wave lays its own bridge and pushes across.",
+      "From Wave 2 onward, waves can deploy a Bridge Tank to create new river crossings even when existing bridges are still intact.",
+      "Tactical tip: Stop relying solely on blowing bridges; place AT/RPG teams and MG crossfire along likely riverbank bridgeheads.",
+    ],
+  },
+  {
+    version: "v0.1.240",
+    date: "Dec 16, 2026",
+    title: "Patch Fixes + Lobby Search",
+    bullets: [
+      "Fixed a crash-to-desktop (CTD) in Frontlines mode that triggered ~30 seconds after an army broke and surrendered (caused by orphaned soldiers left without a squad).",
+      "Added and improved multiplayer Lobby Search functionality for Online PvP and Co-op sessions.",
+    ],
+  },
+  {
+    version: "v0.1.239",
+    date: "Dec 16, 2026",
+    title: "Match-Start Freeze Fix (AMD GPUs)",
+    bullets: [
+      "Fixed long loading-screen freezes at match start where Windows reported 'Not Responding'—most common on AMD graphics cards.",
+      "Resolved shader stalls linked to the thermal scope and drone goggles during initial match loading.",
+    ],
+  },
+];
 
 export default function PatchNotesPage() {
   const cardStyle: React.CSSProperties = {
@@ -15,26 +73,103 @@ export default function PatchNotesPage() {
 
   return (
     <div className="mx-auto max-w-4xl px-4 py-12 sm:px-6 sm:py-16 space-y-8">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }}
+      />
+
       <div className="space-y-2">
         <p className="text-xs font-semibold" style={{ color: "var(--ap-accent)" }}>
-          Steam App ID 5246700 · RBGames
+          Steam App ID 5246700 · $19.00 Early Access · 16,195 Peak Players
         </p>
         <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl" style={{ color: "var(--ap-text)" }}>
-          Patch Notes &amp; Early Access Launch
+          Defilade Patch Notes &amp; Launch Crash Fixes
         </h1>
+        <p className="text-sm" style={{ color: "var(--ap-muted)" }}>
+          Day-1 Early Access hotfixes from RBGames, Vulkan/FPS troubleshooting,
+          and verified answers to the biggest launch questions.
+        </p>
       </div>
 
+      {/* Latest Hotfixes */}
+      <section className="space-y-3">
+        {PATCHES.map((p) => (
+          <article key={p.version} className="rounded-[22px] border p-5 space-y-2.5" style={cardStyle}>
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div className="flex items-center gap-2">
+                <span className="rounded-full bg-[#30d158]/15 px-2.5 py-0.5 text-[11px] font-bold text-[#30d158]">
+                  {p.version}
+                </span>
+                <h2 className="text-base font-semibold" style={{ color: "var(--ap-text)" }}>
+                  {p.title}
+                </h2>
+              </div>
+              <span className="text-xs" style={{ color: "var(--ap-muted)" }}>
+                {p.date}
+              </span>
+            </div>
+            <ul className="space-y-1.5 text-xs leading-relaxed" style={{ color: "var(--ap-muted)" }}>
+              {p.bullets.map((b) => (
+                <li key={b}>• {b}</li>
+              ))}
+            </ul>
+          </article>
+        ))}
+      </section>
+
+      {/* Launch Workarounds */}
+      <section className="grid gap-4 md:grid-cols-2">
+        <div className="rounded-[22px] border p-5 space-y-2.5" style={cardStyle}>
+          <div className="flex items-center gap-2">
+            <Wrench className="h-4 w-4 text-[#38bdf8]" />
+            <h2 className="text-sm font-semibold" style={{ color: "var(--ap-text)" }}>
+              Startup / Vulkan Crash &amp; FPS Fixes
+            </h2>
+          </div>
+          <ul className="space-y-1.5 text-xs leading-relaxed" style={{ color: "var(--ap-muted)" }}>
+            <li>
+              • <strong style={{ color: "var(--ap-text)" }}>Boot / Black Screen:</strong>{" "}
+              Add <code>-force-vulkan</code> to Steam Launch Options and update GPU drivers to support Vulkan 1.3.
+            </li>
+            <li>
+              • <strong style={{ color: "var(--ap-text)" }}>Late-Match CPU Lag:</strong>{" "}
+              Lower squad shadow resolution and cap FPS to <strong>60</strong> during heavy artillery &amp; large infantry battles.
+            </li>
+          </ul>
+        </div>
+
+        <div className="rounded-[22px] border p-5 space-y-2.5" style={cardStyle}>
+          <div className="flex items-center gap-2">
+            <ShieldAlert className="h-4 w-4 text-[#f59e0b]" />
+            <h2 className="text-sm font-semibold" style={{ color: "var(--ap-text)" }}>
+              Known Launch Limitations (EA)
+            </h2>
+          </div>
+          <ul className="space-y-1.5 text-xs leading-relaxed" style={{ color: "var(--ap-muted)" }}>
+            <li>
+              • <strong style={{ color: "var(--ap-text)" }}>No Mid-Game Save Yet:</strong>{" "}
+              The launch Early Access build does not have a mid-match save button yet.
+            </li>
+            <li>
+              • <strong style={{ color: "var(--ap-text)" }}>Steam Achievements:</strong>{" "}
+              Not enabled at EA launch—planned alongside upcoming Early Access milestones.
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      {/* Official Links */}
       <section className="rounded-[24px] border p-6 space-y-3" style={cardStyle}>
-        <p className="text-xs font-semibold text-[#30d158]">
-          Early Access Launch · December 15, 2026
-        </p>
-        <h2 className="text-lg font-semibold" style={{ color: "var(--ap-text)" }}>
-          Steam Early Access &amp; Public Demo Notes
-        </h2>
+        <div className="flex items-center gap-2">
+          <HelpCircle className="h-4 w-4 text-[#30d158]" />
+          <h2 className="text-base font-semibold" style={{ color: "var(--ap-text)" }}>
+            Official Steam Updates &amp; Patch History
+          </h2>
+        </div>
         <p className="text-xs leading-relaxed" style={{ color: "var(--ap-muted)" }}>
-          Defilade transitions from its popular public Steam Demo (West vs East village skirmish) into Steam Early Access on December 15, 2026, expanding playable factions (West, East, Rebels), destructible environments, trench logistics, and mod support. All official patches download automatically via the Steam client.
+          Defilade launched into Steam Early Access on December 15, 2026 at $19.00 USD (Very Positive reception). All official patches download automatically via Steam—never download unofficial patch archives.
         </p>
-        <div className="flex flex-wrap gap-2.5 pt-2">
+        <div className="flex flex-wrap gap-2.5 pt-1">
           <a
             href="https://store.steampowered.com/news/app/5246700"
             target="_blank"
@@ -61,6 +196,17 @@ export default function PatchNotesPage() {
           >
             SteamDB Patch History <ExternalLink className="h-3.5 w-3.5" />
           </a>
+          <Link
+            href="/system-requirements"
+            className="inline-flex items-center gap-1.5 rounded-full border px-4 py-2 text-xs font-semibold transition hover:opacity-85"
+            style={{
+              backgroundColor: "var(--ap-recessed)",
+              borderColor: "var(--ap-border)",
+              color: "var(--ap-text)",
+            }}
+          >
+            PC Specs &amp; Vulkan Checker →
+          </Link>
         </div>
       </section>
     </div>

@@ -9,10 +9,10 @@ export const metadata = pageMetadata("/game-modes-coop", {
 
 const MODES = [
   { name: "Skirmish RTS", desc: "Classic base building, FOB logistics, capture flags, and combined-arms warfare against AI or players." },
-  { name: "Frontlines", desc: "Tug-of-war sector combat pushing connected trench networks and fortified outposts across the map." },
+  { name: "Frontlines", desc: "Tug-of-war sector combat pushing connected trench networks and fortified outposts across the map (surrender CTD fixed in v0.1.240)." },
   { name: "Squads", desc: "Focused small-unit tactical micro leveraging autonomous cover, smoke screens, and house clearing." },
   { name: "Search & Destroy", desc: "High-stakes objective raids pairing recon drones, sniper teams, and fast strike elements." },
-  { name: "Defend", desc: "Dig layered trenches, stock supply lorries, and repel escalating waves of armor, artillery, and infantry." },
+  { name: "Defend", desc: "Dig layered trenches, stock supply lorries, and repel escalating waves—watch out for v0.1.242 Bridge Tanks that lay new river crossings from Wave 2 onward." },
 ];
 
 export default function GameModesCoopPage() {
@@ -68,13 +68,22 @@ export default function GameModesCoopPage() {
         </ul>
       </section>
 
-      <Link
-        href="/factions"
-        className="inline-flex rounded-full px-5 py-2.5 text-xs font-semibold text-black transition hover:opacity-90"
-        style={{ backgroundColor: "var(--ap-accent)" }}
-      >
-        Compare West, East &amp; Rebels →
-      </Link>
+      <div className="flex flex-wrap gap-3">
+        <Link
+          href="/factions"
+          className="inline-flex rounded-full px-5 py-2.5 text-xs font-semibold text-black transition hover:opacity-90"
+          style={{ backgroundColor: "var(--ap-accent)" }}
+        >
+          Compare West, East &amp; Rebels →
+        </Link>
+        <Link
+          href="/patch-notes-fixes"
+          className="inline-flex rounded-full border px-5 py-2.5 text-xs font-semibold transition hover:opacity-90"
+          style={{ borderColor: "var(--ap-border)", color: "var(--ap-text)" }}
+        >
+          Latest Patches (v0.1.242 Bridge Tanks) →
+        </Link>
+      </div>
     </div>
   );
 }

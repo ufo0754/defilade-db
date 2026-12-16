@@ -3,7 +3,7 @@ import { SITE_CONFIG } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = SITE_CONFIG.url.replace(/\/$/, "");
-  const lastModified = "2026-12-15";
+  const lastModified = "2026-12-16";
 
   return [
     { url: `${base}/`, lastModified, changeFrequency: "daily", priority: 1.0 },
