@@ -1,16 +1,19 @@
 # Defilade DB (https://www.defiladedb.com)
 
-> Unofficial interactive Tactical Squad Counter Planner, verified Nexus Mods Directory (DefiladeSE, The Great War, FRAGILE, Call to Defilade, Operations, Rebel Faction Fix), Factions Guide, and Tactics Wiki for the Steam RTS game **Defilade** (by RBGames, Steam App ID 5246700, Early Access Dec 15, 2026).
+> Unofficial interactive Tactical Squad Counter Planner, Nexus Mods Directory (DefiladeSE, The Great War, FRAGILE, Call to Defilade, Operations, Rebel Faction Fix), Factions Guide, and Tactics Wiki for the Steam RTS game **Defilade** (by RBGames, Steam App ID 5246700, Early Access Dec 15, 2026).
 
 ## Core Tools & Guides
+- **Sandbox and practice options**: https://www.defiladedb.com/cheats-sandbox
+- **Base building guide**: https://www.defiladedb.com/base-building-trenches
 - **Interactive Squad & Counter-Unit Planner**: https://www.defiladedb.com/
   - Select West, East, or Rebels and counter Armor, Drone Swarms, Entrenched Trenches, or Artillery with balanced combined-arms squad compositions and supply ratios.
-- **Verified Nexus Mods Directory & DefiladeSE Install Guide**: https://www.defiladedb.com/mods
-  - Direct official Nexus Mods links (zero re-hosted files) for DefiladeSE (F9 Mod Menu), The Great War (1916 WWI), FRAGILE, Call to Defilade, Demo Extended - Operations, and Rebel Faction Fix.
+- **Nexus Mods Directory & DefiladeSE Install Guide**: https://www.defiladedb.com/mods
+  - Nexus Mods listings and searches (zero re-hosted files) for DefiladeSE (F9 Mod Menu), The Great War (1916 WWI), FRAGILE, Call to Defilade, Demo Extended - Operations, and Rebel Faction Fix.
 - **Factions Guide (West vs East vs Rebels)**: https://www.defiladedb.com/factions
 - **Tactics, Trenches, Supply Lines & Anti-Drone Guide**: https://www.defiladedb.com/tactics
 - **Controls, Squad Splitting & Keybinds**: https://www.defiladedb.com/controls-keybinds
 - **Beginner Starter Guide & 5-Min Opener Checklist**: https://www.defiladedb.com/starter-guide
 - **5 Game Modes, Online PvP/Co-op & 8-Month Roadmap**: https://www.defiladedb.com/game-modes-coop
 - **PC System Requirements & Vulkan GPU Checker**: https://www.defiladedb.com/system-requirements
-- **Patch Notes, Steam Demo & Official Links**: https://www.defiladedb.com/patch-notes-fixes
+- **Patch Notes, Early Access v0.1.242 / v0.1.240 / v0.1.239 & Official Links**: https://www.defiladedb.com/patch-notes-fixes
+  - Steam Early Access launch: https://store.steampowered.com/news/app/5246700/view/686398872497424707

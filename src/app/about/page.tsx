@@ -58,7 +58,7 @@ export default function AboutPage() {
           <Link href="/mods" className="underline">
             Mods Directory
           </Link>{" "}
-          that routes directly to official author-maintained Nexus Mods pages
+          with Nexus Mods listings and search links
           (we never re-host third-party mod files).
         </p>
       </section>

@@ -84,6 +84,8 @@ export default function GameModesCoopPage() {
           Latest Patches (v0.1.242 Bridge Tanks) →
         </Link>
       </div>
+
+      <Link className="block text-sm underline underline-offset-4" href="/cheats-sandbox">Check sandbox options before setting up a practice match →</Link>
     </div>
   );
 }

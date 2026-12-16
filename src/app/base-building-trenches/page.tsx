@@ -1,3 +1,4 @@
+import { GuideFaq } from "@/components/GuideFaq";
 import { pageMetadata } from "@/lib/page-metadata";
 import Link from "next/link";
 import { Shield, Truck, Crosshair, Building2, ArrowRight } from "lucide-react";
@@ -160,6 +161,8 @@ export default function BaseBuildingTrenchesPage() {
           5-Minute Starter Guide
         </Link>
       </div>
+
+      <GuideFaq questions={JSON_LD.mainEntity} />
     </div>
   );
 }

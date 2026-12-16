@@ -3,7 +3,7 @@ export const SITE_CONFIG = {
   fullName: "Defilade DB — Tactical Squad Planner, Mods & Factions Wiki",
   url: "https://www.defiladedb.com",
   description:
-    "Free interactive Squad Counter Planner, verified Nexus Mods directory (DefiladeSE, The Great War, FRAGILE, Call to Defilade), Factions guide (West, East, Rebels), and Tactics Wiki for Defilade on Steam (App ID 5246700).",
+    "Free interactive Squad Counter Planner, Nexus Mods directory (DefiladeSE, The Great War, FRAGILE, Call to Defilade), Factions guide (West, East, Rebels), and Tactics Wiki for Defilade on Steam (App ID 5246700).",
   email: "hello@defiladedb.com",
   /** Set NEXT_PUBLIC_CLARITY_ID in Vercel env vars to enable Microsoft Clarity session recordings */
   clarityProjectId: process.env.NEXT_PUBLIC_CLARITY_ID ?? "",

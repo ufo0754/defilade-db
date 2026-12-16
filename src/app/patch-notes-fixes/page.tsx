@@ -1,3 +1,4 @@
+import { GuideFaq } from "@/components/GuideFaq";
 import { pageMetadata } from "@/lib/page-metadata";
 import Link from "next/link";
 import { ExternalLink, Wrench, ShieldAlert, HelpCircle } from "lucide-react";
@@ -90,6 +91,16 @@ export default function PatchNotesPage() {
           and verified answers to the biggest launch questions.
         </p>
       </div>
+
+      <aside className="rounded-xl border border-zinc-500/30 p-4 text-sm">
+        <p>Defilade is in Early Access. Official Steam announcements checked Dec 16, 2026.</p>
+        <div className="mt-2 flex flex-wrap gap-4">
+          <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/686398872497424707">Early Access launch</a>
+          <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/670636908128239617">v0.1.242</a>
+          <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/686398872497424723">v0.1.240</a>
+          <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/686398872497424709">v0.1.239</a>
+        </div>
+      </aside>
 
       {/* Latest Hotfixes */}
       <section className="space-y-3">
@@ -209,6 +220,8 @@ export default function PatchNotesPage() {
           </Link>
         </div>
       </section>
+
+      <GuideFaq questions={JSON_LD.mainEntity} />
     </div>
   );
 }

@@ -1,3 +1,4 @@
+import { GuideFaq } from "@/components/GuideFaq";
 import { pageMetadata } from "@/lib/page-metadata";
 import Link from "next/link";
 import { OpeningChecklist } from "@/components/OpeningChecklist";
@@ -83,6 +84,10 @@ export default function StarterGuidePage() {
       >
         Open Squad Counter Planner →
       </Link>
+
+      <Link className="block text-sm underline underline-offset-4" href="/base-building-trenches">Continue to the base building guide →</Link>
+
+      <GuideFaq questions={JSON_LD.mainEntity} />
     </div>
   );
 }

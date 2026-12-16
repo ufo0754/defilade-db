@@ -52,7 +52,7 @@ export function DefiladeModDirectory() {
             color: "var(--ap-text)",
           }}
         >
-          Steam Store &amp; Demo <ExternalLink className="h-3.5 w-3.5" />
+          Steam Early Access <ExternalLink className="h-3.5 w-3.5" />
         </a>
       </div>
 
@@ -141,7 +141,7 @@ export function DefiladeModDirectory() {
                 Requires: {mod.requires}
               </span>
               <a
-                href={nexusUrl(mod.nexusQuery)}
+                href={mod.detailUrl ?? nexusUrl(mod.nexusQuery)}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1 rounded-lg border px-2.5 py-1 text-[11px] font-semibold transition hover:opacity-85"
@@ -151,7 +151,7 @@ export function DefiladeModDirectory() {
                   color: "var(--ap-accent)",
                 }}
               >
-                Nexus Mods <ExternalLink className="h-3 w-3" />
+                {mod.detailUrl ? "View on Nexus Mods" : "Search on Nexus Mods"} <ExternalLink className="h-3 w-3" />
               </a>
             </div>
           </div>

@@ -61,6 +61,7 @@ export interface DefiladeMod {
   highlight: string;
   requires: string;
   nexusQuery: string;
+  detailUrl?: string;
 }
 
 export const VERIFIED_DEFILADE_MODS: DefiladeMod[] = [
@@ -71,6 +72,7 @@ export const VERIFIED_DEFILADE_MODS: DefiladeMod[] = [
       "Core Script Extender, Mod Loader, and in-game F9 Mod Configuration Menu required by most community mods.",
     requires: "Base Game / Steam Demo",
     nexusQuery: "DefiladeSE",
+    detailUrl: "https://www.nexusmods.com/defilade/mods/3",
   },
   {
     name: "The Great War (1916 WWI Total Conversion)",
@@ -79,6 +81,7 @@ export const VERIFIED_DEFILADE_MODS: DefiladeMod[] = [
       "British Empire vs German Empire with Mark IV & A7V tanks, gas, flamethrowers, biplanes, uniforms & custom audio.",
     requires: "DefiladeSE",
     nexusQuery: "The Great War",
+    detailUrl: "https://www.nexusmods.com/defilade/mods/54",
   },
   {
     name: "FRAGILE (Realism & Immersion Overhaul)",
@@ -87,6 +90,7 @@ export const VERIFIED_DEFILADE_MODS: DefiladeMod[] = [
       "Adds hit locations, veteran growth, stress/shock systems, spreading smoke, scavenging & vehicle crew casualties.",
     requires: "DefiladeSE",
     nexusQuery: "FRAGILE",
+    detailUrl: "https://www.nexusmods.com/defilade/mods/74",
   },
   {
     name: "Call to Defilade (Direct Control & REDFOR)",
@@ -95,6 +99,7 @@ export const VERIFIED_DEFILADE_MODS: DefiladeMod[] = [
       "Shifts gameplay closer to Call to Arms with direct unit control, playable REDFOR, new units, buildings & FPS tweaks.",
     requires: "DefiladeSE",
     nexusQuery: "Call to Defilade",
+    detailUrl: "https://www.nexusmods.com/defilade/mods/57",
   },
   {
     name: "Demo Extended — Operations",
@@ -103,6 +108,7 @@ export const VERIFIED_DEFILADE_MODS: DefiladeMod[] = [
       "Adds dynamic war/operation progression, deck building, campaign constraints, and veteran unit awards.",
     requires: "DefiladeSE",
     nexusQuery: "Operations",
+    detailUrl: "https://www.nexusmods.com/defilade/mods/29",
   },
   {
     name: "Rebel Faction Fix",
@@ -111,6 +117,7 @@ export const VERIFIED_DEFILADE_MODS: DefiladeMod[] = [
       "Unlocks and stabilizes the Rebels faction roster for custom skirmish and sandbox matches.",
     requires: "DefiladeSE",
     nexusQuery: "Rebel Faction Fix",
+    detailUrl: "https://www.nexusmods.com/defilade/mods/55",
   },
   {
     name: "Custom Unit Tab & Squad Formation Tools",
@@ -127,6 +134,7 @@ export const VERIFIED_DEFILADE_MODS: DefiladeMod[] = [
       "Press F10 for infinite Supply & Manpower, God Mode for infantry/vehicles/FOBs, live unit spawner, Fog of War & game speed.",
     requires: "DefiladeSE",
     nexusQuery: "Sandbox",
+    detailUrl: "https://www.nexusmods.com/defilade/mods/1",
   },
   {
     name: "MapManager & Custom Map Presets (F6)",
@@ -135,6 +143,7 @@ export const VERIFIED_DEFILADE_MODS: DefiladeMod[] = [
       "Press F6 to load custom community map presets, skirmish layouts, and map generation debug options.",
     requires: "DefiladeSE",
     nexusQuery: "MapManager",
+    detailUrl: "https://www.nexusmods.com/defilade/mods/30",
   },
   {
     name: "Shift Fast Scroll (Camera Panning QoL)",
@@ -143,6 +152,7 @@ export const VERIFIED_DEFILADE_MODS: DefiladeMod[] = [
       "Hold Shift while panning to dramatically speed up battlefield camera scrolling on large maps.",
     requires: "DefiladeSE",
     nexusQuery: "Fast Scroll",
+    detailUrl: "https://www.nexusmods.com/defilade/mods/71",
   },
   {
     name: "Vehicle Reverse (R) & Crew Recovery",

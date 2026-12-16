@@ -1,3 +1,4 @@
+import { GuideFaq } from "@/components/GuideFaq";
 import { pageMetadata } from "@/lib/page-metadata";
 import Link from "next/link";
 import { ShieldAlert, Wifi } from "lucide-react";
@@ -6,7 +7,7 @@ import { DefiladeModDirectory } from "@/components/DefiladeModDirectory";
 export const metadata = pageMetadata("/mods", {
   title: "Defilade Mods Directory & DefiladeSE Install Guide (Nexus Mods)",
   description:
-    "Verified Defilade mods with direct official Nexus Mods links: DefiladeSE (F9 Mod Menu), The Great War (1916 WWI), FRAGILE, Call to Defilade, Demo Extended - Operations, and Rebel Faction Fix.",
+    "Defilade mods with Nexus Mods listings and search links: DefiladeSE (F9 Mod Menu), The Great War (1916 WWI), FRAGILE, Call to Defilade, Demo Extended - Operations, and Rebel Faction Fix.",
 });
 
 const MOD_FAQS = [
@@ -16,7 +17,7 @@ const MOD_FAQS = [
   },
   {
     q: "Are any mod files hosted on Defilade DB?",
-    a: "No. Every download button links directly to the official author-maintained Nexus Mods hub so you always get the latest safe version.",
+    a: "No. View opens a Nexus Mods listing. Search opens results when a specific listing could not be confirmed. Check the author and supported game version before downloading.",
   },
 ];
 
@@ -46,7 +47,7 @@ export default function ModsPage() {
           Defilade Mods &amp; DefiladeSE Guide
         </h1>
         <p className="text-sm" style={{ color: "var(--ap-muted)" }}>
-          Filter verified overhauls, realism packs, and faction tools with direct official Nexus Mods links.
+          Browse 11 community entries. Some were made for the demo. Check Early Access compatibility on Nexus Mods.
         </p>
       </div>
 
@@ -63,10 +64,7 @@ export default function ModsPage() {
         <Wifi className="mt-0.5 h-4 w-4 shrink-0 text-[#38bdf8]" />
         <p>
           <strong style={{ color: "var(--ap-text)" }}>Co-op / Multiplayer Mod Tip:</strong>{" "}
-          If you are running community multiplayer/co-op mods on the Demo build,
-          allow <code>Defilade.exe</code> through both Public &amp; Private
-          Windows Firewall rules and use <strong>Tailscale</strong> to sync
-          direct lobbies reliably with friends.
+          Use the same game build and mod versions as your group. Check each listing for multiplayer support and <Link className="underline" href="/patch-notes-fixes">review the Early Access patches</Link> before updating.
         </p>
       </div>
 
@@ -101,6 +99,8 @@ export default function ModsPage() {
           FOB, Trenches &amp; Anti-AI Guide →
         </Link>
       </div>
+
+      <GuideFaq questions={JSON_LD.mainEntity} />
     </div>
   );
 }
