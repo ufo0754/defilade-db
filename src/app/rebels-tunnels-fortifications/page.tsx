@@ -5,23 +5,23 @@ import { ShieldAlert, Layers, Radio, ArrowRight } from "lucide-react";
 
 export const metadata = pageMetadata("/rebels-tunnels-fortifications", {
   title:
-    "Defilade Rebels Tunnels (3.6m), IEDs, SCUD & Anti-FPV Netting Fortifications Guide",
+    "Defilade Rebels Underground Tunnels, Ambushes & Anti-FPV Fortifications Guide",
   description:
-    "Master Defilade Rebels underground tunnel networks (3.6m deep with hatches), hidden IED ambushes, SCUD & One-Way Drones, plus Camouflage Nets, Anti-FPV drone netting, bunkers, and tank traps.",
+    "How Defilade Rebels underground tunnel networks with surface hatches and tunnel combat work, plus layered engineering defenses: Camouflage Nets, Anti-FPV drone netting, bunkers, and tank traps.",
 });
 
 const REBELS_FAQS = [
   {
     q: "How do Rebels underground tunnels work in Defilade?",
-    a: "Rebels can dig subterranean tunnel networks roughly 3.6 meters underground connected by surface hatches. Tunnels let cheaper Rebel infantry squads bypass open kill zones, evade artillery and air spotters, and pop up behind enemy armor or supply lines.",
+    a: "Rebels feature an underground tunnel network with surface hatches and subterranean combat, letting irregular infantry squads bypass exposed fire lanes, shelter from artillery, and emerge near contested urban sectors or enemy flanks.",
   },
   {
     q: "How do you counter enemy FPV drones and air reconnaissance in Defilade?",
-    a: "Combine Camouflage Nets (to conceal emplacements and vehicles from aerial recon) with Anti-FPV Drone Netting over critical trenches and artillery positions, supported by dispersed bunkers and vehicle Pop Smoke (v0.1.247).",
+    a: "Combine Camouflage Nets (to conceal emplacements and vehicles from aerial recon) with Anti-FPV Drone Netting over key trenches and weapon teams, supported by dispersed bunkers and v0.1.247 vehicle Pop Smoke.",
   },
   {
-    q: "What are the Rebels faction's main strengths and trade-offs?",
-    a: "Rebels gain discounted infantry cards, underground tunnels, hidden IEDs, dedicated One-Way Drones (v0.1.246), and SCUD missiles—at the cost of lacking elite Special Forces squads and heavy NATO/REDFOR armored columns.",
+    q: "What confirmed asymmetric tools do Rebels have in Early Access?",
+    a: "Official Steam notes confirm underground tunnel systems with hatches, tunnel fighting, and a dedicated One-Way Drone card (added in Patch v0.1.246), making Rebels strong in close-range urban and trench ambushes.",
   },
 ];
 
@@ -50,14 +50,14 @@ export default function RebelsTunnelsFortificationsPage() {
 
       <div className="max-w-2xl space-y-2">
         <p className="text-xs font-semibold" style={{ color: "var(--ap-accent)" }}>
-          Rebels Asymmetric Warfare · Fortifications · Anti-Drone Defense
+          Rebels Asymmetric Warfare · Underground Tunnels · Fortifications
         </p>
         <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl" style={{ color: "var(--ap-text)" }}>
-          Rebels Tunnels, IEDs &amp; Anti-FPV Fortifications
+          Rebels Tunnels &amp; Anti-FPV Fortifications
         </h1>
         <p className="text-sm" style={{ color: "var(--ap-muted)" }}>
-          Use 3.6m underground tunnel hatches, hidden road IEDs, camouflage
-          nets, and anti-FPV netting to outlast heavier NATO and East armies.
+          Use underground tunnel hatches, urban ambush lanes, camouflage nets,
+          and anti-FPV netting to hold ground against heavier armored factions.
         </p>
       </div>
 
@@ -66,13 +66,13 @@ export default function RebelsTunnelsFortificationsPage() {
           <div className="flex items-center gap-2">
             <Layers className="h-5 w-5 text-[#f59e0b]" />
             <h2 className="text-base font-semibold" style={{ color: "var(--ap-text)" }}>
-              Rebels Underground Tunnels &amp; IEDs
+              Rebels Underground Tunnels &amp; Asymmetric Ambush
             </h2>
           </div>
           <ul className="space-y-2 text-xs leading-relaxed" style={{ color: "var(--ap-muted)" }}>
-            <li>• <strong style={{ color: "var(--ap-text)" }}>3.6m Subterranean Tunnels:</strong> Link rear supply pockets to frontline urban blocks via hidden hatches so squads survive heavy artillery barrages.</li>
-            <li>• <strong style={{ color: "var(--ap-text)" }}>Hidden IED Choke Points:</strong> Seed road approaches and bridgeheads (especially against v0.1.244 Bridge Tanks) to cripple enemy armor columns.</li>
-            <li>• <strong style={{ color: "var(--ap-text)" }}>Discounted Infantry &amp; Strikes:</strong> Trade elite Special Forces for cheap trench-holding numbers backed by One-Way Drones and SCUD strikes.</li>
+            <li>• <strong style={{ color: "var(--ap-text)" }}>Underground Tunnel Network:</strong> Link rear supply pockets to frontline urban blocks via surface hatches so squads can move and fight underground under heavy artillery.</li>
+            <li>• <strong style={{ color: "var(--ap-text)" }}>Choke-Point Ambushes:</strong> Cover road approaches and riverbank bridgeheads (especially against v0.1.244 Bridge Tanks) with hidden AT and close-range infantry crossfires.</li>
+            <li>• <strong style={{ color: "var(--ap-text)" }}>One-Way Drone Card (v0.1.246):</strong> Use the dedicated Rebels One-Way Drone card to punish exposed enemy armor and artillery batteries.</li>
           </ul>
         </section>
 
@@ -94,7 +94,7 @@ export default function RebelsTunnelsFortificationsPage() {
       <section className="rounded-[22px] border p-5 flex items-start gap-3" style={cardStyle}>
         <Radio className="mt-0.5 h-4 w-4 shrink-0 text-[#38bdf8]" />
         <p className="text-xs leading-relaxed" style={{ color: "var(--ap-muted)" }}>
-          <strong style={{ color: "var(--ap-text)" }}>Pro Tip (v0.1.247 Medics):</strong>{" "}
+          <strong style={{ color: "var(--ap-text)" }}>Official Patch Note (v0.1.247 Medics):</strong>{" "}
           Pair fortified trench bunkers with a nearby Ambulance—unarmed green-cross medics will now sprint into buildings and trenches under defensive smoke to evacuate wounded defenders automatically.
         </p>
       </section>

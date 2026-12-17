@@ -175,7 +175,7 @@ export const VERIFIED_DEFILADE_MODS: DefiladeMod[] = [
     category: "Tools",
     highlight:
       "Mitigates late-game physics slowdowns during massive battles by culling particle shadows and unlocking Godot Auto-LOD & Adaptive FSR.",
-    requires: "DefiladeSE",
+    requires: "DefiladeSE v1.1.3+",
     nexusQuery: "FPS Optimizer",
     detailUrl: "https://www.nexusmods.com/defilade/mods/106",
   },
@@ -193,7 +193,7 @@ export const VERIFIED_DEFILADE_MODS: DefiladeMod[] = [
     category: "Tools",
     highlight:
       "Unlocks free-roaming cinematic camera movement for inspecting trenches, armor battles, and screenshots.",
-    requires: "DefiladeSE",
+    requires: "DefiladeSE v1.1.3+",
     nexusQuery: "Freecam",
     detailUrl: "https://www.nexusmods.com/defilade/mods/101",
   },

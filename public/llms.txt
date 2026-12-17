@@ -11,7 +11,7 @@
   - Nexus Mods listings and searches (zero re-hosted files) for DefiladeSE (F9 Mod Menu), The Great War (1916 WWI), FRAGILE, Call to Defilade, Demo Extended - Operations, and Rebel Faction Fix.
 - **Factions Guide (West vs East vs Rebels)**: https://www.defiladedb.com/factions
 - **Units, Tanks & Helicopters Guide (KA-52, Apache, Leopard 2A4, T-90)**: https://www.defiladedb.com/units-vehicles
-- **Rebels 3.6m Tunnels, IEDs, SCUD & Anti-FPV Netting Fortifications**: https://www.defiladedb.com/rebels-tunnels-fortifications
+- **Rebels Underground Tunnels & Anti-FPV Netting Fortifications**: https://www.defiladedb.com/rebels-tunnels-fortifications
 - **Tactics, Trenches, Supply Lines & Anti-Drone Guide**: https://www.defiladedb.com/tactics
 - **Controls, Squad Splitting & Keybinds**: https://www.defiladedb.com/controls-keybinds
 - **Beginner Starter Guide & 5-Min Opener Checklist**: https://www.defiladedb.com/starter-guide

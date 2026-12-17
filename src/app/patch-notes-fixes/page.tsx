@@ -7,7 +7,7 @@ export const metadata = pageMetadata("/patch-notes-fixes", {
   title:
     "Defilade Patch Notes (v0.1.247 / v0.1.246 / v0.1.242), Crash Fixes & Mid-Game Save Status",
   description:
-    "Defilade Early Access patches (Dec 15–17, 2026): v0.1.247 Quick Match, Ambulance Medics & Pop Smoke, v0.1.246 East KA-52 Helicopter & One-Way Drone, v0.1.242 Bridge Tanks, v0.1.240/239 crash fixes, and mid-game save FAQ.",
+    "Defilade Early Access patches (Dec 15–17, 2026): v0.1.247 Quick Match, Ambulance Medics & Pop Smoke, v0.1.246 East KA-52 Helicopter & One-Way Drone, v0.1.244 DEFEND Bridgeheads (announced as v0.1.242), v0.1.240/239 crash fixes, and mid-game save FAQ.",
 });
 
 const PATCH_FAQS = [

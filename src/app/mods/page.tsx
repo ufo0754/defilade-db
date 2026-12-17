@@ -3,6 +3,7 @@ import { pageMetadata } from "@/lib/page-metadata";
 import Link from "next/link";
 import { ShieldAlert, Wifi } from "lucide-react";
 import { DefiladeModDirectory } from "@/components/DefiladeModDirectory";
+import { TOTAL_DEFILADE_MODS } from "@/lib/defilade-data";
 
 export const metadata = pageMetadata("/mods", {
   title: "Defilade Mods Directory & DefiladeSE Install Guide (Nexus Mods)",
@@ -47,7 +48,7 @@ export default function ModsPage() {
           Defilade Mods &amp; DefiladeSE Guide
         </h1>
         <p className="text-sm" style={{ color: "var(--ap-muted)" }}>
-          Browse 11 community entries. Some were made for the demo. Check Early Access compatibility on Nexus Mods.
+          Browse {TOTAL_DEFILADE_MODS} community entries. Some were made for the demo. Check Early Access compatibility on Nexus Mods.
         </p>
       </div>
 

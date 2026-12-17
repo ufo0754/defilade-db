@@ -158,7 +158,7 @@ export default function BaseBuildingTrenchesPage() {
           className="inline-flex items-center gap-1.5 rounded-full border px-5 py-2.5 text-xs font-semibold hover:opacity-90"
           style={{ borderColor: "var(--ap-border)", color: "var(--ap-text)" }}
         >
-          Rebels 3.6m Tunnels &amp; Anti-FPV Nets
+          Rebels Tunnels &amp; Anti-FPV Nets
         </Link>
         <Link
           href="/starter-guide"

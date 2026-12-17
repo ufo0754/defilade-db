@@ -55,15 +55,15 @@ export default function GameModesCoopPage() {
         <ul className="space-y-2 text-xs leading-relaxed" style={{ color: "var(--ap-muted)" }}>
           <li>
             • <strong style={{ color: "var(--ap-text)" }}>&ldquo;In Another Build&rdquo; Error:</strong>{" "}
-            Both host and client must restart Steam to sync the exact same Early Access hotfix version (v0.1.247 shows version tags in the lobby list).
+            Check the v0.1.247 lobby version indicator to see which side is out of date—the player on the older build should restart the game from Steam to update (both players do not need to quit Steam if one is already current).
           </li>
           <li>
             • <strong style={{ color: "var(--ap-text)" }}>Finding a Friend&apos;s Lobby (50-Server Cap):</strong>{" "}
-            Type part of the host&apos;s Steam name into the Lobby Search box to bypass Steam&apos;s default 50-server list cap.
+            Steam returns 50 nearby lobbies by default; type the <strong>beginning</strong> of the host&apos;s Steam name into Lobby Search to filter directly. Note that lobbies created on older builds may not appear in search results.
           </li>
           <li>
-            • <strong style={{ color: "var(--ap-text)" }}>3v3 &amp; Co-op Quirks:</strong>{" "}
-            Server lists support up to 3v3 (teammates on the same side share one faction); in early Co-op builds, coordinate shared airstrikes and watch for occasional host ownership flips on shared reinforcements.
+            • <strong style={{ color: "var(--ap-text)" }}>Player Caps &amp; Community Co-op Reports:</strong>{" "}
+            Skirmish RTS supports up to <strong>3v3</strong> (per the Early Access launch announcement), while Quick Match (v0.1.247) queues <strong>1v1 and 2v2</strong>. Some community reports note occasional Early Access co-op quirks with shared reinforcements or shared airstrikes—coordinate call-ins with teammates.
           </li>
           <li>
             • <strong style={{ color: "var(--ap-text)" }}>Single-Player Tactical Pause:</strong>{" "}

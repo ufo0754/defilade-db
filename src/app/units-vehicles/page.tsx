@@ -7,7 +7,7 @@ export const metadata = pageMetadata("/units-vehicles", {
   title:
     "Defilade Units, Tanks & Helicopters Guide (KA-52, Apache, Leopard 2A4, T-90)",
   description:
-    "Confirmed Defilade Early Access vehicles & unit roster by faction (West Leopard 2A4, Bradley, Apache, Black Hawk; East T-90, BMP, Hind, v0.1.246 KA-52; Rebels drones & SCUD), helipad unlock order, and v0.1.247 Pop Smoke armor tips.",
+    "Defilade Early Access unit & vehicle overview: official patch additions (East KA-52 helicopter & One-Way Drone card in v0.1.246, Pop Smoke in v0.1.247) plus community-documented armor rosters and helipad unlock tips.",
 });
 
 const UNIT_FAQS = [
@@ -50,14 +50,15 @@ export default function UnitsVehiclesPage() {
 
       <div className="max-w-2xl space-y-2">
         <p className="text-xs font-semibold" style={{ color: "var(--ap-accent)" }}>
-          Updated for v0.1.247 · Dec 17, 2026 · Source: Official Steam Patch Notes
+          Updated Dec 17, 2026 · Official Patch Notes (v0.1.246/247) + Community Guides
         </p>
         <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl" style={{ color: "var(--ap-text)" }}>
           Defilade Units, Armor &amp; Helicopters Guide
         </h1>
         <p className="text-sm" style={{ color: "var(--ap-muted)" }}>
-          Confirmed faction vehicles, helipad unlock sequence (including the
-          East KA-52), and armor survival tactics with v0.1.247 Pop Smoke.
+          Overview of official patch additions (KA-52, One-Way Drone cards, Pop
+          Smoke) alongside community-documented faction vehicles and helipad
+          unlock tips.
         </p>
       </div>
 
@@ -99,9 +100,9 @@ export default function UnitsVehiclesPage() {
             </h2>
           </div>
           <ul className="space-y-1.5 text-xs leading-relaxed" style={{ color: "var(--ap-muted)" }}>
-            <li>• <strong style={{ color: "var(--ap-text)" }}>Core Roster:</strong> Discounted infantry cards (no Special Forces) &amp; light technicals.</li>
-            <li>• <strong style={{ color: "var(--ap-text)" }}>Strike Assets:</strong> Dedicated One-Way Drone card &amp; SCUD missile strikes.</li>
-            <li>• <strong style={{ color: "var(--ap-text)" }}>Ambush Tech:</strong> 3.6m underground tunnels &amp; hidden IEDs.</li>
+            <li>• <strong style={{ color: "var(--ap-text)" }}>Core Roster:</strong> Cost-effective irregular infantry &amp; light technicals for dense urban/trench defense.</li>
+            <li>• <strong style={{ color: "var(--ap-text)" }}>Official Patch (v0.1.246):</strong> Dedicated One-Way Drone deployment card.</li>
+            <li>• <strong style={{ color: "var(--ap-text)" }}>Tunnel Warfare:</strong> Underground tunnel networks with surface hatches and subterranean combat.</li>
           </ul>
         </section>
       </div>
