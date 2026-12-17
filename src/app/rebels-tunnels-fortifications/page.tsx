@@ -71,7 +71,7 @@ export default function RebelsTunnelsFortificationsPage() {
           </div>
           <ul className="space-y-2 text-xs leading-relaxed" style={{ color: "var(--ap-muted)" }}>
             <li>• <strong style={{ color: "var(--ap-text)" }}>3.6m Subterranean Tunnels:</strong> Link rear supply pockets to frontline urban blocks via hidden hatches so squads survive heavy artillery barrages.</li>
-            <li>• <strong style={{ color: "var(--ap-text)" }}>Hidden IED Choke Points:</strong> Seed road approaches and bridgeheads (especially against v0.1.242 Bridge Tanks) to cripple enemy armor columns.</li>
+            <li>• <strong style={{ color: "var(--ap-text)" }}>Hidden IED Choke Points:</strong> Seed road approaches and bridgeheads (especially against v0.1.244 Bridge Tanks) to cripple enemy armor columns.</li>
             <li>• <strong style={{ color: "var(--ap-text)" }}>Discounted Infantry &amp; Strikes:</strong> Trade elite Special Forces for cheap trench-holding numbers backed by One-Way Drones and SCUD strikes.</li>
           </ul>
         </section>

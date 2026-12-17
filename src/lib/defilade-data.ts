@@ -177,6 +177,7 @@ export const VERIFIED_DEFILADE_MODS: DefiladeMod[] = [
       "Mitigates late-game physics slowdowns during massive battles by culling particle shadows and unlocking Godot Auto-LOD & Adaptive FSR.",
     requires: "DefiladeSE",
     nexusQuery: "FPS Optimizer",
+    detailUrl: "https://www.nexusmods.com/defilade/mods/106",
   },
   {
     name: "Defilade Ultrawide Support (21:9 / 32:9)",
@@ -185,6 +186,7 @@ export const VERIFIED_DEFILADE_MODS: DefiladeMod[] = [
       "Fixes side black bars and HUD aspect bounds on 21:9, 32:9, and custom ultrawide resolutions without stretching.",
     requires: "DefiladeSE",
     nexusQuery: "Ultrawide",
+    detailUrl: "https://www.nexusmods.com/defilade/mods/107",
   },
   {
     name: "Defilade Freecam Utility",
@@ -193,8 +195,11 @@ export const VERIFIED_DEFILADE_MODS: DefiladeMod[] = [
       "Unlocks free-roaming cinematic camera movement for inspecting trenches, armor battles, and screenshots.",
     requires: "DefiladeSE",
     nexusQuery: "Freecam",
+    detailUrl: "https://www.nexusmods.com/defilade/mods/101",
   },
 ];
+
+export const TOTAL_DEFILADE_MODS = VERIFIED_DEFILADE_MODS.length;
 
 export const HOME_FAQS = [
   {

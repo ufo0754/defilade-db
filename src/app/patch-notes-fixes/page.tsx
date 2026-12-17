@@ -24,8 +24,8 @@ const PATCH_FAQS = [
     a: "First make sure Steam has updated you to v0.1.239 or newer (which fixed the AMD thermal scope and drone goggles loading freeze). If the game still crashes on boot, add -force-vulkan to Steam Launch Options and update your GPU driver to support Vulkan 1.3.",
   },
   {
-    q: "What changed in Defilade Patch v0.1.242 (DEFEND Bridgeheads)?",
-    a: "Enemy waves in Defend mode now deploy Bridge Tanks to lay their own river crossings if bridges are destroyed—and starting from wave 2, waves can lay extra bridges even while existing bridges are still standing.",
+    q: "What changed in Defilade Patch v0.1.244 (announced as v0.1.242 DEFEND Bridgeheads)?",
+    a: "Although originally announced under v0.1.242, RBGames confirmed v0.1.242 was never pushed to Steam and the DEFEND Bridgeheads update shipped in v0.1.244. Enemy waves in Defend mode now deploy Bridge Tanks to lay their own river crossings—and from wave 2 onward can lay extra bridges even while existing bridges stand.",
   },
 ];
 
@@ -61,10 +61,11 @@ const PATCHES = [
     ],
   },
   {
-    version: "v0.1.242",
+    version: "v0.1.244 (incl. v0.1.242 notes)",
     date: "Dec 16, 2026",
-    title: "Patch Fixes + DEFEND Bridgeheads (Bridge Tanks)",
+    title: "Patch Fixes + DEFEND Bridgeheads (Bridge Tanks — Shipped in v0.1.244)",
     bullets: [
+      "Version Correction: RBGames noted that v0.1.242 was announced but never pushed to Steam—all DEFEND Bridgeheads changes officially shipped in v0.1.244.",
       "DEFEND mode waves now bring Bridge Tanks—if no crossing over the river exists, the wave lays its own bridge and pushes across.",
       "From Wave 2 onward, waves can deploy a Bridge Tank to create new river crossings even when existing bridges are still intact.",
       "Tactical tip: Stop relying solely on blowing bridges; place AT/RPG teams and MG crossfire along likely riverbank bridgeheads.",
@@ -119,11 +120,13 @@ export default function PatchNotesPage() {
       <aside className="rounded-xl border border-zinc-500/30 p-4 text-sm">
         <p>Defilade is in Early Access. Official Steam announcements checked Dec 17, 2026.</p>
         <div className="mt-2 flex flex-wrap gap-4">
-          <a className="underline" href="https://store.steampowered.com/news/app/5246700">v0.1.247 &amp; v0.1.246 (Official Steam News)</a>
-          <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/686398872497424707">Early Access launch</a>
-          <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/670636908128239617">v0.1.242</a>
+          <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/268690734545109168">v0.1.247</a>
+          <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/670636908128240204">v0.1.246</a>
+          <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/670636908128240146">v0.1.244 (Bridgeheads)</a>
+          <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/670636908128239617">v0.1.242 (announcement)</a>
           <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/686398872497424723">v0.1.240</a>
           <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/686398872497424709">v0.1.239</a>
+          <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/686398872497424707">Early Access launch</a>
         </div>
       </aside>
 
@@ -232,6 +235,17 @@ export default function PatchNotesPage() {
           >
             SteamDB Patch History <ExternalLink className="h-3.5 w-3.5" />
           </a>
+          <Link
+            href="/units-vehicles"
+            className="inline-flex items-center gap-1.5 rounded-full border px-4 py-2 text-xs font-semibold transition hover:opacity-85"
+            style={{
+              backgroundColor: "var(--ap-recessed)",
+              borderColor: "var(--ap-border)",
+              color: "var(--ap-text)",
+            }}
+          >
+            Units, Armor &amp; KA-52 Guide →
+          </Link>
           <Link
             href="/system-requirements"
             className="inline-flex items-center gap-1.5 rounded-full border px-4 py-2 text-xs font-semibold transition hover:opacity-85"

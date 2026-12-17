@@ -90,7 +90,7 @@ export default function SystemRequirementsPage() {
           href="/patch-notes-fixes"
           className="inline-flex pt-1 text-xs font-semibold text-[#30d158] hover:underline"
         >
-          View All Early Access Patches (v0.1.242) →
+          View All Early Access Patches (v0.1.247) →
         </Link>
       </section>
     </div>

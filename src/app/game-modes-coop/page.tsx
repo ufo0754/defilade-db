@@ -12,7 +12,7 @@ const MODES = [
   { name: "Frontlines", desc: "Tug-of-war sector combat pushing connected trench networks and fortified outposts across the map (surrender CTD fixed in v0.1.240)." },
   { name: "Squads", desc: "Focused small-unit tactical micro leveraging autonomous cover, smoke screens, and house clearing." },
   { name: "Search & Destroy", desc: "High-stakes objective raids pairing recon drones, sniper teams, and fast strike elements." },
-  { name: "Defend", desc: "Dig layered trenches, stock supply lorries, and repel escalating waves—watch out for v0.1.242 Bridge Tanks that lay new river crossings from Wave 2 onward." },
+  { name: "Defend", desc: "Dig layered trenches, stock supply lorries, and repel escalating waves—watch out for v0.1.244 Bridge Tanks (announced as v0.1.242) that lay new river crossings from Wave 2 onward." },
 ];
 
 export default function GameModesCoopPage() {
@@ -100,6 +100,13 @@ export default function GameModesCoopPage() {
           style={{ backgroundColor: "var(--ap-accent)" }}
         >
           Compare West, East &amp; Rebels →
+        </Link>
+        <Link
+          href="/units-vehicles"
+          className="inline-flex rounded-full border px-5 py-2.5 text-xs font-semibold transition hover:opacity-90"
+          style={{ borderColor: "var(--ap-border)", color: "var(--ap-text)" }}
+        >
+          Units, Tanks &amp; KA-52 Helicopters →
         </Link>
         <Link
           href="/patch-notes-fixes"

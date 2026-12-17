@@ -1,5 +1,6 @@
 import { GuideFaq } from "@/components/GuideFaq";
 import { pageMetadata } from "@/lib/page-metadata";
+import { TOTAL_DEFILADE_MODS } from "@/lib/defilade-data";
 import Link from "next/link";
 import { Terminal, Sparkles, Keyboard, ExternalLink, ArrowRight } from "lucide-react";
 
@@ -152,7 +153,7 @@ export default function CheatsSandboxPage() {
           href="/mods"
           className="inline-flex items-center gap-1.5 rounded-full bg-[#30d158] px-5 py-2.5 text-xs font-bold text-black hover:opacity-90"
         >
-          All 11 Community Mods <ArrowRight className="h-3.5 w-3.5" />
+          All {TOTAL_DEFILADE_MODS} Community Mods <ArrowRight className="h-3.5 w-3.5" />
         </Link>
         <Link
           href="/base-building-trenches"

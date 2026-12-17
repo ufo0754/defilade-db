@@ -14,7 +14,7 @@ import {
   HelpCircle,
 } from "lucide-react";
 import { SquadPlanner } from "@/components/SquadPlanner";
-import { HOME_FAQS } from "@/lib/defilade-data";
+import { HOME_FAQS, TOTAL_DEFILADE_MODS } from "@/lib/defilade-data";
 import { SITE_CONFIG } from "@/lib/site";
 
 const JSON_LD = [
@@ -40,7 +40,7 @@ const JSON_LD = [
 ];
 
 const ICON_TILES = [
-  { href: "/mods", icon: Package, color: "#30d158", label: "Mods", badge: "11" },
+  { href: "/mods", icon: Package, color: "#30d158", label: "Mods", badge: String(TOTAL_DEFILADE_MODS) },
   { href: "/starter-guide", icon: Rocket, color: "#14b8a6", label: "Starter", badge: "5 Min" },
   { href: "/base-building-trenches", icon: Building2, color: "#f59e0b", label: "Base & FOB", badge: "🏗️" },
   { href: "/cheats-sandbox", icon: Terminal, color: "#22c55e", label: "Sandbox", badge: "F10" },
