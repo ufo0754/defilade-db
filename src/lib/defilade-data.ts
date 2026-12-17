@@ -162,6 +162,38 @@ export const VERIFIED_DEFILADE_MODS: DefiladeMod[] = [
     requires: "DefiladeSE",
     nexusQuery: "Vehicle",
   },
+  {
+    name: "Bosch's Direct Control (Ground Vehicles)",
+    category: "Overhaul",
+    highlight:
+      "Lightweight direct ground-vehicle control framework inspired by War Thunder and Call to Arms (released Dec 16).",
+    requires: "DefiladeSE",
+    nexusQuery: "Bosch Direct Control",
+  },
+  {
+    name: "Defilade FPS Optimizer Mega-Battle Booster",
+    category: "Tools",
+    highlight:
+      "Mitigates late-game physics slowdowns during massive battles by culling particle shadows and unlocking Godot Auto-LOD & Adaptive FSR.",
+    requires: "DefiladeSE",
+    nexusQuery: "FPS Optimizer",
+  },
+  {
+    name: "Defilade Ultrawide Support (21:9 / 32:9)",
+    category: "Tools",
+    highlight:
+      "Fixes side black bars and HUD aspect bounds on 21:9, 32:9, and custom ultrawide resolutions without stretching.",
+    requires: "DefiladeSE",
+    nexusQuery: "Ultrawide",
+  },
+  {
+    name: "Defilade Freecam Utility",
+    category: "Tools",
+    highlight:
+      "Unlocks free-roaming cinematic camera movement for inspecting trenches, armor battles, and screenshots.",
+    requires: "DefiladeSE",
+    nexusQuery: "Freecam",
+  },
 ];
 
 export const HOME_FAQS = [

@@ -50,6 +50,31 @@ export default function GameModesCoopPage() {
 
       <section className="rounded-[24px] border p-6 space-y-3" style={cardStyle}>
         <h2 className="text-base font-semibold" style={{ color: "var(--ap-text)" }}>
+          Multiplayer Troubleshooting &amp; Tactical Pause Tips
+        </h2>
+        <ul className="space-y-2 text-xs leading-relaxed" style={{ color: "var(--ap-muted)" }}>
+          <li>
+            • <strong style={{ color: "var(--ap-text)" }}>&ldquo;In Another Build&rdquo; Error:</strong>{" "}
+            Both host and client must restart Steam to sync the exact same Early Access hotfix version (v0.1.247 shows version tags in the lobby list).
+          </li>
+          <li>
+            • <strong style={{ color: "var(--ap-text)" }}>Finding a Friend&apos;s Lobby (50-Server Cap):</strong>{" "}
+            Type part of the host&apos;s Steam name into the Lobby Search box to bypass Steam&apos;s default 50-server list cap.
+          </li>
+          <li>
+            • <strong style={{ color: "var(--ap-text)" }}>3v3 &amp; Co-op Quirks:</strong>{" "}
+            Server lists support up to 3v3 (teammates on the same side share one faction); in early Co-op builds, coordinate shared airstrikes and watch for occasional host ownership flips on shared reinforcements.
+          </li>
+          <li>
+            • <strong style={{ color: "var(--ap-text)" }}>Single-Player Tactical Pause:</strong>{" "}
+            Press <kbd className="rounded border px-1.5 py-0.5 text-[11px]" style={{ borderColor: "var(--ap-border)", color: "var(--ap-text)" }}>SPACE</kbd>{" "}
+            any time in solo matches to freeze combat while issuing orders to every squad.
+          </li>
+        </ul>
+      </section>
+
+      <section className="rounded-[24px] border p-6 space-y-3" style={cardStyle}>
+        <h2 className="text-base font-semibold" style={{ color: "var(--ap-text)" }}>
           Early Access Roadmap (~8 Months Planned)
         </h2>
         <ul className="grid gap-2 text-xs sm:grid-cols-2" style={{ color: "var(--ap-muted)" }}>
