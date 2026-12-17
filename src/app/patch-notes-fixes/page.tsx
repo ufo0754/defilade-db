@@ -5,12 +5,16 @@ import { ExternalLink, Wrench, ShieldAlert, HelpCircle } from "lucide-react";
 
 export const metadata = pageMetadata("/patch-notes-fixes", {
   title:
-    "Defilade Patch Notes (v0.1.242 / v0.1.240 / v0.1.239), Crash Fixes & Mid-Game Save Status",
+    "Defilade Patch Notes (v0.1.247 / v0.1.246 / v0.1.242), Crash Fixes & Mid-Game Save Status",
   description:
-    "Defilade Early Access launch patches (Dec 15–16, 2026): v0.1.242 DEFEND Bridge Tanks, v0.1.240 Frontlines CTD & Lobby Search, v0.1.239 AMD freeze fix, -force-vulkan crash workaround, and mid-game save FAQ.",
+    "Defilade Early Access patches (Dec 15–17, 2026): v0.1.247 Quick Match, Ambulance Medics & Pop Smoke, v0.1.246 East KA-52 Helicopter & One-Way Drone, v0.1.242 Bridge Tanks, v0.1.240/239 crash fixes, and mid-game save FAQ.",
 });
 
 const PATCH_FAQS = [
+  {
+    q: "What changed in Defilade Patch v0.1.247 and v0.1.246 (Dec 17, 2026)?",
+    a: "Patch v0.1.247 added 1v1 and 2v2 Quick Match (with lobby version checks, filters, and disconnect rejoin), dedicated unarmed Ambulance Medics that enter buildings to evacuate wounded soldiers, and real vehicle Pop Smoke grenade launchers that block ATGM/RPG lock-on. Patch v0.1.246 added the KA-52 attack helicopter to the East helipad and gave East and Rebels a dedicated One-Way Drone card.",
+  },
   {
     q: "Can you save mid-game in Defilade Early Access?",
     a: "Not yet. The December 15, 2026 Early Access launch build does not include a mid-game save button, which is currently one of the most requested QoL features from Steam players. Finish matches in one session or check official Steam Patch News for upcoming save support.",
@@ -36,6 +40,26 @@ const JSON_LD = {
 };
 
 const PATCHES = [
+  {
+    version: "v0.1.247",
+    date: "Dec 17, 2026",
+    title: "Patch Fixes + Quick Match + Ambulance Medics + Pop Smoke",
+    bullets: [
+      "Quick Match (1v1 / 2v2): Search Skirmish RTS, Frontlines, or Any mode on your exact version while browsing menus, with a 15-second accept card, rejoin after disconnect, version tags, and saved lobby filters.",
+      "Ambulance Medics: Ambulances now carry unarmed green-cross medics who enter houses and climb roofs to carry wounded soldiers back while popping defensive smoke (synced in Co-op and used by AI).",
+      "Vehicle Pop Smoke: Vehicles fire real twin smoke grenades from launchers via POP SMOKE (or automatically when reversing, under missile fire, or dismounting infantry) to screen against ATGM and rocket teams.",
+      "Lobby Fixes: Accurate free-seat counts per map, clear join-rejection reasons, and version-mismatch warnings showing which player needs to restart Steam.",
+    ],
+  },
+  {
+    version: "v0.1.246",
+    date: "Dec 17, 2026",
+    title: "Patch Fixes + KA-52 Attack Helicopter",
+    bullets: [
+      "New East Unit: The KA-52 attack helicopter joins the East faction and can be deployed from the Helipad.",
+      "One-Way Drone Card: Both East and Rebels now get a dedicated One-Way Drone deployment card.",
+    ],
+  },
   {
     version: "v0.1.242",
     date: "Dec 16, 2026",
@@ -93,8 +117,9 @@ export default function PatchNotesPage() {
       </div>
 
       <aside className="rounded-xl border border-zinc-500/30 p-4 text-sm">
-        <p>Defilade is in Early Access. Official Steam announcements checked Dec 16, 2026.</p>
+        <p>Defilade is in Early Access. Official Steam announcements checked Dec 17, 2026.</p>
         <div className="mt-2 flex flex-wrap gap-4">
+          <a className="underline" href="https://store.steampowered.com/news/app/5246700">v0.1.247 &amp; v0.1.246 (Official Steam News)</a>
           <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/686398872497424707">Early Access launch</a>
           <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/670636908128239617">v0.1.242</a>
           <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/686398872497424723">v0.1.240</a>

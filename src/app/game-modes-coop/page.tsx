@@ -31,7 +31,7 @@ export default function GameModesCoopPage() {
           Game Modes, Online Co-op / PvP &amp; Roadmap
         </h1>
         <p className="text-sm" style={{ color: "var(--ap-muted)" }}>
-          Defilade supports Single-player, Online PvP, and Online Co-op across 5 Early Access modes, with an ~8-month roadmap to 1.0.
+          Defilade supports Single-player, Online PvP (including 1v1 &amp; 2v2 Quick Match added in v0.1.247), and Online Co-op across 5 Early Access modes, with an ~8-month roadmap to 1.0.
         </p>
       </div>
 
@@ -81,7 +81,7 @@ export default function GameModesCoopPage() {
           className="inline-flex rounded-full border px-5 py-2.5 text-xs font-semibold transition hover:opacity-90"
           style={{ borderColor: "var(--ap-border)", color: "var(--ap-text)" }}
         >
-          Latest Patches (v0.1.242 Bridge Tanks) →
+          Latest Patches (v0.1.247 Quick Match &amp; KA-52) →
         </Link>
       </div>
 

@@ -15,5 +15,5 @@
 - **Beginner Starter Guide & 5-Min Opener Checklist**: https://www.defiladedb.com/starter-guide
 - **5 Game Modes, Online PvP/Co-op & 8-Month Roadmap**: https://www.defiladedb.com/game-modes-coop
 - **PC System Requirements & Vulkan GPU Checker**: https://www.defiladedb.com/system-requirements
-- **Patch Notes, Early Access v0.1.242 / v0.1.240 / v0.1.239 & Official Links**: https://www.defiladedb.com/patch-notes-fixes
+- **Patch Notes, Early Access v0.1.247 / v0.1.246 / v0.1.242 / v0.1.240 / v0.1.239 & Official Links**: https://www.defiladedb.com/patch-notes-fixes
   - Steam Early Access launch: https://store.steampowered.com/news/app/5246700/view/686398872497424707
