@@ -66,13 +66,29 @@ export default function FactionsPage() {
         ))}
       </div>
 
-      <Link
-        href="/"
-        className="inline-flex rounded-full px-5 py-2.5 text-xs font-semibold text-black transition hover:opacity-90"
-        style={{ backgroundColor: "var(--ap-accent)" }}
-      >
-        Open Interactive Squad Counter Planner →
-      </Link>
+      <div className="flex flex-wrap gap-3">
+        <Link
+          href="/"
+          className="inline-flex rounded-full px-5 py-2.5 text-xs font-semibold text-black transition hover:opacity-90"
+          style={{ backgroundColor: "var(--ap-accent)" }}
+        >
+          Open Interactive Squad Counter Planner →
+        </Link>
+        <Link
+          href="/units-vehicles"
+          className="inline-flex rounded-full border px-5 py-2.5 text-xs font-semibold transition hover:opacity-90"
+          style={{ borderColor: "var(--ap-border)", color: "var(--ap-text)" }}
+        >
+          Tanks &amp; KA-52 Helicopters →
+        </Link>
+        <Link
+          href="/rebels-tunnels-fortifications"
+          className="inline-flex rounded-full border px-5 py-2.5 text-xs font-semibold transition hover:opacity-90"
+          style={{ borderColor: "var(--ap-border)", color: "var(--ap-text)" }}
+        >
+          Rebels Tunnels &amp; Anti-FPV Nets →
+        </Link>
+      </div>
     </div>
   );
 }

@@ -14,6 +14,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/game-modes-coop`, lastModified: "2026-12-17", changeFrequency: "weekly", priority: 0.9 },
     { url: `${base}/system-requirements`, lastModified: "2026-12-16", changeFrequency: "monthly", priority: 0.85 },
     { url: `${base}/factions`, lastModified: "2026-12-14", changeFrequency: "weekly", priority: 0.9 },
+    { url: `${base}/units-vehicles`, lastModified: "2026-12-17", changeFrequency: "weekly", priority: 0.95 },
+    { url: `${base}/rebels-tunnels-fortifications`, lastModified: "2026-12-17", changeFrequency: "weekly", priority: 0.9 },
     { url: `${base}/tactics`, lastModified: "2026-12-14", changeFrequency: "weekly", priority: 0.9 },
     { url: `${base}/controls-keybinds`, lastModified: "2026-12-14", changeFrequency: "weekly", priority: 0.85 },
     { url: `${base}/patch-notes-fixes`, lastModified: "2026-12-17", changeFrequency: "daily", priority: 0.9 },
