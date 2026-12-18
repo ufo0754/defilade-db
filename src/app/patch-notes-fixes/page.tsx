@@ -1,16 +1,25 @@
 import { GuideFaq } from "@/components/GuideFaq";
+import { buildPageJsonLd } from "@/lib/page-jsonld";
 import { pageMetadata } from "@/lib/page-metadata";
 import Link from "next/link";
 import { ExternalLink, Wrench, ShieldAlert, HelpCircle } from "lucide-react";
 
 export const metadata = pageMetadata("/patch-notes-fixes", {
   title:
-    "Defilade Patch Notes (v0.1.247 / v0.1.246 / v0.1.242), Crash Fixes & Mid-Game Save Status",
+    "Defilade Patch Notes (v0.1.249 / v0.1.248 / v0.1.247), Crash Fixes & Mid-Game Save Status",
   description:
-    "Defilade Early Access patches (Dec 15–17, 2026): v0.1.247 Quick Match, Ambulance Medics & Pop Smoke, v0.1.246 East KA-52 Helicopter & One-Way Drone, v0.1.244 DEFEND Bridgeheads (announced as v0.1.242), v0.1.240/239 crash fixes, and mid-game save FAQ.",
+    "Defilade Early Access patches (Dec 15–18, 2026): v0.1.249 in-game Wiki, H Stop Order & Fly It Yourself drone button, v0.1.248 Waiting for Players & 10-min Quick Match wait, v0.1.247 Quick Match & Pop Smoke, v0.1.246 KA-52, v0.1.244 Bridgeheads, and crash fixes.",
 });
 
 const PATCH_FAQS = [
+  {
+    q: "Why is Defilade stuck on Waiting for Players?",
+    a: "Patch v0.1.248 added the Waiting for Players status card so everyone can see whether each teammate or opponent is in, loading the map, joining, or dropped. Quick Match now waits up to 10 minutes (increased from 2 minutes) for players who are still loading, and cancels early only if someone never connects, drops out without returning, or exceeds 10 minutes. v0.1.248 also fixed a Windows host bug where other players could not enter while the host was loading.",
+  },
+  {
+    q: "What changed in Defilade Patch v0.1.249 and v0.1.248 (Dec 18, 2026)?",
+    a: "Patch v0.1.249 added an in-game WIKI on the main menu (covering modes, supply, ranks, and every unit card with costs), a Stop Order hotkey (H by default) to hold units in place, a direct FLY IT YOURSELF button on drone operator cards, default Fill Screen mode, and Frontlines pause fixes. Patch v0.1.248 added the Waiting for Players card, extended Quick Match loading wait time from 2 to 10 minutes, and fixed Windows-hosted Quick Match loading disconnects.",
+  },
   {
     q: "What changed in Defilade Patch v0.1.247 and v0.1.246 (Dec 17, 2026)?",
     a: "Patch v0.1.247 added 1v1 and 2v2 Quick Match (with lobby version checks, filters, and disconnect rejoin), dedicated unarmed Ambulance Medics that enter buildings to evacuate wounded soldiers, and real vehicle Pop Smoke grenade launchers that block ATGM/RPG lock-on. Patch v0.1.246 added the KA-52 attack helicopter to the East helipad and gave East and Rebels a dedicated One-Way Drone card.",
@@ -39,7 +48,46 @@ const JSON_LD = {
   })),
 };
 
+const PAGE_LD = buildPageJsonLd({
+  path: "/patch-notes-fixes",
+  name: "Defilade Patch Notes & Launch Crash Fixes",
+  description:
+    "Verified Defilade Steam Early Access patch notes from v0.1.239 through v0.1.249, including Waiting for Players Quick Match fixes, in-game Wiki, Stop Order (H), and Vulkan crash fixes.",
+  lastReviewed: "2026-12-18",
+  citations: [
+    "https://store.steampowered.com/news/app/5246700/view/268690734545109372",
+    "https://store.steampowered.com/news/app/5246700/view/268690734545109335",
+    "https://store.steampowered.com/news/app/5246700/view/268690734545109168",
+    "https://store.steampowered.com/news/app/5246700/view/670636908128240204",
+    "https://store.steampowered.com/news/app/5246700/view/670636908128240146",
+    "https://store.steampowered.com/news/app/5246700/view/686398872497424723",
+    "https://store.steampowered.com/news/app/5246700/view/686398872497424709",
+  ],
+});
+
 const PATCHES = [
+  {
+    version: "v0.1.249",
+    date: "Dec 18, 2026",
+    title: "Patch Fixes + Wiki + Stop Order",
+    bullets: [
+      "In-Game WIKI (Main Menu): Explains every game mode, supply, orders, combat, wounded, prisoners, ranks, and every building, defence, and unit with faction cards, costs, and annotated diagrams (English).",
+      "Stop Order (H Key): Select men, squads, or vehicles and press H to stop and hold position immediately (customizable on the HOTKEYS page; reverse key is now labeled REVERSE).",
+      "Drone Operator Shortcut: Drone operators now include a FLY IT YOURSELF button directly on their unit card so you can pilot a drone without opening the drone panel.",
+      "Pause & Display Fixes: FILL SCREEN is enabled by default (no black bars), trenches/wire/walls placed while paused appear immediately, Frontlines allows recruiting/calling reserves while paused, joining an active match notifies you that you will spectate, and the East build menu now shows East-specific buildings.",
+    ],
+  },
+  {
+    version: "v0.1.248",
+    date: "Dec 18, 2026",
+    title: "Patch Fixes + Waiting For Players",
+    bullets: [
+      "Waiting For Players Card: In-match card shows each player's live status (in, loading the map, joining, or dropped) and elapsed wait timer while others finish loading.",
+      "10-Minute Loading Grace Window: Quick Match no longer cancels after 2 minutes while a player is still loading—it waits up to 10 minutes, cancelling early only if a player never connects, drops out without returning, or exceeds 10 minutes.",
+      "Windows Host Fix: Quick matches hosted on Windows now run the battle inside the game itself, fixing the bug where nobody could join while the host was still loading.",
+      "Match-Found Setup Card: Stays visible with setup status and a timer until your game starts loading, with a leave button if you need to back out.",
+    ],
+  },
   {
     version: "v0.1.247",
     date: "Dec 17, 2026",
@@ -103,6 +151,10 @@ export default function PatchNotesPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }}
       />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(PAGE_LD) }}
+      />
 
       <div className="space-y-2">
         <p className="text-xs font-semibold" style={{ color: "var(--ap-accent)" }}>
@@ -117,16 +169,22 @@ export default function PatchNotesPage() {
         </p>
       </div>
 
-      <aside className="rounded-xl border border-zinc-500/30 p-4 text-sm">
-        <p>Defilade is in Early Access. Official Steam announcements checked Dec 17, 2026.</p>
-        <div className="mt-2 flex flex-wrap gap-4">
-          <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/268690734545109168">v0.1.247</a>
-          <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/670636908128240204">v0.1.246</a>
-          <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/670636908128240146">v0.1.244 (Bridgeheads)</a>
-          <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/670636908128239617">v0.1.242 (announcement)</a>
-          <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/686398872497424723">v0.1.240</a>
-          <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/686398872497424709">v0.1.239</a>
-          <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/686398872497424707">Early Access launch</a>
+      <aside className="rounded-xl border border-zinc-500/30 p-4 text-sm space-y-2">
+        <p>
+          <strong>Quick Answer:</strong> The latest Steam Early Access builds are{" "}
+          <strong>v0.1.249</strong> (main-menu Wiki, <code>H</code> Stop Order, Fly It Yourself drone button) and{" "}
+          <strong>v0.1.248</strong> (Waiting for Players card, 10-minute Quick Match loading window, Windows host fix). Official Steam announcements last verified <strong>Dec 18, 2026</strong>.
+        </p>
+        <div className="flex flex-wrap gap-4">
+          <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/268690734545109372" target="_blank" rel="noopener noreferrer">v0.1.249</a>
+          <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/268690734545109335" target="_blank" rel="noopener noreferrer">v0.1.248</a>
+          <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/268690734545109168" target="_blank" rel="noopener noreferrer">v0.1.247</a>
+          <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/670636908128240204" target="_blank" rel="noopener noreferrer">v0.1.246</a>
+          <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/670636908128240146" target="_blank" rel="noopener noreferrer">v0.1.244 (Bridgeheads)</a>
+          <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/670636908128239617" target="_blank" rel="noopener noreferrer">v0.1.242 (announcement)</a>
+          <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/686398872497424723" target="_blank" rel="noopener noreferrer">v0.1.240</a>
+          <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/686398872497424709" target="_blank" rel="noopener noreferrer">v0.1.239</a>
+          <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/686398872497424707" target="_blank" rel="noopener noreferrer">Early Access launch</a>
         </div>
       </aside>
 
