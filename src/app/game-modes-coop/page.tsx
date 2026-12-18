@@ -75,7 +75,9 @@ export default function GameModesCoopPage() {
           Game Modes, Online Co-op / PvP &amp; Roadmap
         </h1>
         <p className="text-sm" style={{ color: "var(--ap-muted)" }}>
-          <strong>Quick Answer:</strong> Defilade supports Single-player, Online PvP (including 1v1 &amp; 2v2 Quick Match from v0.1.247 with the v0.1.248 Waiting for Players card), and Online Co-op across 5 Early Access modes, with an ~8-month roadmap to 1.0.
+          <strong>Quick Answer:</strong> Defilade supports Single-player, Online PvP (including 1v1 &amp; 2v2 Quick Match from{" "}
+          <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/268690734545109168" target="_blank" rel="noopener noreferrer">v0.1.247</a>{" "}
+          with the v0.1.248 Waiting for Players card), and Online Co-op across 5 Early Access modes, with an ~8-month roadmap to 1.0.
         </p>
       </div>
 

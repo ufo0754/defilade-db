@@ -18,7 +18,6 @@ const PAGE_LD = buildPageJsonLd({
   citations: [
     "https://store.steampowered.com/app/5246700",
     "https://store.steampowered.com/news/app/5246700/view/686398872497424709",
-    "https://store.steampowered.com/news/app/5246700/view/268690734545109372",
   ],
 });
 
@@ -36,6 +35,18 @@ export default function SystemRequirementsPage() {
         <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl" style={{ color: "var(--ap-text)" }}>
           Defilade System Requirements
         </h1>
+        <p className="text-xs" style={{ color: "var(--ap-muted)" }}>
+          Verified against the{" "}
+          <a
+            href="https://store.steampowered.com/app/5246700"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline"
+          >
+            official Defilade Steam store page
+          </a>{" "}
+          (Dec 18, 2026).
+        </p>
       </div>
 
       <PcSpecChecker />
@@ -97,7 +108,16 @@ export default function SystemRequirementsPage() {
           </li>
           <li>
             • <strong style={{ color: "var(--ap-text)" }}>AMD Match-Start Freeze:</strong>{" "}
-            Update to Patch <code>v0.1.239+</code>, which fixed loading stalls from thermal scopes and drone goggles.
+            Update to Patch{" "}
+            <a
+              href="https://store.steampowered.com/news/app/5246700/view/686398872497424709"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline"
+            >
+              <code>v0.1.239+</code>
+            </a>
+            , which fixed loading stalls from thermal scopes and drone goggles.
           </li>
           <li>
             • <strong style={{ color: "var(--ap-text)" }}>Late-Match CPU Frame Drops:</strong>{" "}
