@@ -13,6 +13,7 @@
 - **Units, Tanks & Helicopters Guide (KA-52, Apache, Leopard 2A4, T-90)**: https://www.defiladedb.com/units-vehicles
 - **Rebels Underground Tunnels & Anti-FPV Netting Fortifications**: https://www.defiladedb.com/rebels-tunnels-fortifications
 - **Tactics, Trenches, Supply Lines & Anti-Drone Guide**: https://www.defiladedb.com/tactics
+- **Drones, FPV Controls (v0.1.249 FLY IT YOURSELF) & Anti-Drone Counter Guide**: https://www.defiladedb.com/drones-fpv-guide
 - **Controls, Squad Splitting & Keybinds (incl. v0.1.249 H Stop Order)**: https://www.defiladedb.com/controls-keybinds
 - **Beginner Starter Guide & 5-Min Opener Checklist**: https://www.defiladedb.com/starter-guide
 - **5 Game Modes, Online PvP/Co-op, Waiting for Players (v0.1.248) & 8-Month Roadmap**: https://www.defiladedb.com/game-modes-coop
