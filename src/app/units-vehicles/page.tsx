@@ -50,15 +50,17 @@ export default function UnitsVehiclesPage() {
 
       <div className="max-w-2xl space-y-2">
         <p className="text-xs font-semibold" style={{ color: "var(--ap-accent)" }}>
-          Updated Dec 17, 2026 · Official Patch Notes (v0.1.246/247) + Community Guides
+          Updated Dec 19, 2026 · Official Patch Notes (v0.1.250 / v0.1.246–247) + Community Guides
         </p>
         <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl" style={{ color: "var(--ap-text)" }}>
           Defilade Units, Armor &amp; Helicopters Guide
         </h1>
         <p className="text-sm" style={{ color: "var(--ap-muted)" }}>
-          Overview of official patch additions (KA-52, One-Way Drone cards, Pop
-          Smoke) alongside community-documented faction vehicles and helipad
-          unlock tips.
+          Overview of official patch additions and{" "}
+          <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/268690734545109560" target="_blank" rel="noopener noreferrer">
+            v0.1.250 balance stats
+          </a>{" "}
+          (tanks +20% HP &amp; 264 m vehicle range, BMP/Bradley +20% range, 250 m mortars, +15% AA) alongside faction rosters and helipad unlock tips.
         </p>
       </div>
 
@@ -106,6 +108,18 @@ export default function UnitsVehiclesPage() {
           </ul>
         </section>
       </div>
+
+      {/* v0.1.250 Balance Snapshot */}
+      <section className="rounded-[22px] border p-5 space-y-2.5" style={cardStyle}>
+        <h2 className="text-base font-semibold" style={{ color: "var(--ap-text)" }}>
+          Patch v0.1.250 Combat Balance Highlights (Official Steam Notes)
+        </h2>
+        <ul className="space-y-1.5 text-xs leading-relaxed" style={{ color: "var(--ap-muted)" }}>
+          <li>• <strong style={{ color: "var(--ap-text)" }}>Tanks (+20% HP, +10% Range):</strong> Require 3 frontal shells or 4 rockets to destroy; main gun reaches 115 m vs infantry and 264 m vs vehicles, and tanks now fire directly into buildings and rooftops.</li>
+          <li>• <strong style={{ color: "var(--ap-text)" }}>IFVs (BMP &amp; Bradley):</strong> +20% range on every gun (115 m cannon, 216 m / 194 m Skirmish missile). One tank shell destroys a BMP-3; Bradleys take 2.</li>
+          <li>• <strong style={{ color: "var(--ap-text)" }}>Mortars, AA &amp; ATGM:</strong> Mortars reach 250 m (except Frontlines), air defence (Gepard, ZU-23, Kub, Verba) is +15% stronger, ATGM Team drops to 700 in Skirmish, and right-clicking enemies with vehicles now attacks from max range.</li>
+        </ul>
+      </section>
 
       {/* Helipad Unlock & Armor Survival */}
       <section className="rounded-[22px] border p-6 space-y-4" style={cardStyle}>

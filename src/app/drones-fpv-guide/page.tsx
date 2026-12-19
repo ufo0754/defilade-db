@@ -40,8 +40,9 @@ const PAGE_LD = buildPageJsonLd({
   name: "Defilade Drones, FPV Controls & Anti-Drone Counter Guide",
   description:
     "Guide to Defilade drone deployment, v0.1.249 FLY IT YOURSELF shortcut, v0.1.246 One-Way Drone cards, mobile AA counters, and supply truck safety.",
-  lastReviewed: "2026-12-18",
+  lastReviewed: "2026-12-19",
   citations: [
+    "https://store.steampowered.com/news/app/5246700/view/268690734545109560",
     "https://store.steampowered.com/news/app/5246700/view/268690734545109372",
     "https://store.steampowered.com/news/app/5246700/view/670636908128240204",
   ],
@@ -134,7 +135,16 @@ export default function DronesFpvGuidePage() {
             3. Countering Enemy Drones &amp; Low Aircraft
           </h2>
           <p className="text-xs leading-relaxed" style={{ color: "var(--ap-muted)" }}>
-            Stage mobile Anti-Air (AA) vehicles behind your primary trench line to clear enemy recon and FPV drones. Well-positioned Anti-Tank (AT) and sniper/MG teams in elevated buildings also punish exposed advances and deter low-flying aircraft.
+            Stage mobile Anti-Air (AA) vehicles behind your primary trench line to clear enemy recon and FPV drones—and per{" "}
+            <a
+              href="https://store.steampowered.com/news/app/5246700/view/268690734545109560"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline"
+            >
+              Patch v0.1.250
+            </a>
+            , air defence (Gepard, ZU-23, Kub, and Verba) is now <strong>15% more effective</strong>. Well-positioned Anti-Tank (AT) and sniper/MG teams in elevated buildings also punish exposed advances and deter low-flying aircraft.
           </p>
         </section>
 

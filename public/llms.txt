@@ -18,7 +18,8 @@
 - **Beginner Starter Guide & 5-Min Opener Checklist**: https://www.defiladedb.com/starter-guide
 - **5 Game Modes, Online PvP/Co-op, Waiting for Players (v0.1.248) & 8-Month Roadmap**: https://www.defiladedb.com/game-modes-coop
 - **PC System Requirements & Vulkan GPU Checker**: https://www.defiladedb.com/system-requirements
-- **Patch Notes, Early Access v0.1.249 (Wiki + H Stop Order) / v0.1.248 (Waiting for Players + 10-Min Wait) / v0.1.247 / v0.1.246 / v0.1.244 / v0.1.240 / v0.1.239 & Official Links**: https://www.defiladedb.com/patch-notes-fixes
+- **Patch Notes, Early Access v0.1.250 (Tank/IFV/Mortar/AA Balance + AMD Flicker Fix) / v0.1.249 (Wiki + H Stop Order) / v0.1.248 (Waiting for Players) / v0.1.247 / v0.1.246 / v0.1.244 / v0.1.240 / v0.1.239 & Official Links**: https://www.defiladedb.com/patch-notes-fixes
+  - Official v0.1.250 (Balance + Map Edge): https://store.steampowered.com/news/app/5246700/view/268690734545109560
   - Official v0.1.249 (Wiki & Stop Order): https://store.steampowered.com/news/app/5246700/view/268690734545109372
   - Official v0.1.248 (Waiting for Players): https://store.steampowered.com/news/app/5246700/view/268690734545109335
   - Steam Early Access launch: https://store.steampowered.com/news/app/5246700/view/686398872497424707

@@ -6,12 +6,16 @@ import { ExternalLink, Wrench, ShieldAlert, HelpCircle } from "lucide-react";
 
 export const metadata = pageMetadata("/patch-notes-fixes", {
   title:
-    "Defilade Patch Notes (v0.1.249 / v0.1.248 / v0.1.247), Crash Fixes & Mid-Game Save Status",
+    "Defilade Patch Notes (v0.1.250 / v0.1.249 / v0.1.248), Crash Fixes & Mid-Game Save Status",
   description:
-    "Defilade Early Access patches (Dec 15–18, 2026): v0.1.249 in-game Wiki, H Stop Order & Fly It Yourself drone button, v0.1.248 Waiting for Players & 10-min Quick Match wait, v0.1.247 Quick Match & Pop Smoke, v0.1.246 KA-52, v0.1.244 Bridgeheads, and crash fixes.",
+    "Defilade Early Access patches (Dec 15–19, 2026): v0.1.250 tank/BMP/mortar/AA balance, right-click vehicle attack & AMD flicker fix, v0.1.249 Wiki & H Stop Order, v0.1.248 Waiting for Players, v0.1.247 Quick Match & crash fixes.",
 });
 
 const PATCH_FAQS = [
+  {
+    q: "What changed in Defilade Patch v0.1.250 (Dec 19, 2026)?",
+    a: "Patch v0.1.250 buffed tanks (+20% HP, +10% range: 115 m vs infantry / 264 m vs vehicles), BMP/Bradley (+20% range; tank shell 1-shots BMP-3, Bradley takes 2), mortars (doubled to 250 m outside Frontlines; direct hits kill infantry outright), and air defence (+15%). It lowered Skirmish ATGM Team cost from 1000 to 700, fixed right-click vehicle attack orders and tanks firing into buildings, added 60%/30% damage bars on unit cards, restored Scud launch animations/audio, and fixed AMD explosion/smoke flicker.",
+  },
   {
     q: "Why is Defilade stuck on Waiting for Players?",
     a: "Patch v0.1.248 added the Waiting for Players status card so everyone can see whether each teammate or opponent is in, loading the map, joining, or dropped. Quick Match now waits up to 10 minutes (increased from 2 minutes) for players who are still loading, and cancels early only if someone never connects, drops out without returning, or exceeds 10 minutes. v0.1.248 also fixed a Windows host bug where other players could not enter while the host was loading.",
@@ -52,9 +56,10 @@ const PAGE_LD = buildPageJsonLd({
   path: "/patch-notes-fixes",
   name: "Defilade Patch Notes & Launch Crash Fixes",
   description:
-    "Verified Defilade Steam Early Access patch notes from v0.1.239 through v0.1.249, including Waiting for Players Quick Match fixes, in-game Wiki, Stop Order (H), and Vulkan crash fixes.",
-  lastReviewed: "2026-12-18",
+    "Verified Defilade Steam Early Access patch notes from v0.1.239 through v0.1.250, including tank/IFV/mortar/AA balance, AMD flicker fix, in-game Wiki, Stop Order (H), and Waiting for Players.",
+  lastReviewed: "2026-12-19",
   citations: [
+    "https://store.steampowered.com/news/app/5246700/view/268690734545109560",
     "https://store.steampowered.com/news/app/5246700/view/268690734545109372",
     "https://store.steampowered.com/news/app/5246700/view/268690734545109335",
     "https://store.steampowered.com/news/app/5246700/view/268690734545109168",
@@ -66,6 +71,17 @@ const PAGE_LD = buildPageJsonLd({
 });
 
 const PATCHES = [
+  {
+    version: "v0.1.250",
+    date: "Dec 19, 2026",
+    title: "Patch Fixes + Balance + Map Edge",
+    bullets: [
+      "Armor & IFV Balance: Tanks are 20% stronger (3 frontal tank shells or 4 rockets to destroy) with +10% range (115 m vs infantry, 264 m vs vehicles) and stronger coaxial MGs. BMP & Bradley gain +20% range (115 m cannon, 216 m / 194 m Skirmish missile); 1 tank shell destroys a BMP-3 while Bradleys take 2.",
+      "Mortars, AA & Economy: Mortars double range to 250 m (except Frontlines); direct mortar/rocket/shell/artillery/bomb hits kill soldiers outright. Air defence (Gepard, ZU-23, Kub, Verba) is +15% more effective. ATGM Team drops to 700 in Skirmish (was 1000); Ammo Trucks gain +20% HP and cost +150 (308 Skirmish / 750 Frontlines).",
+      "Vehicle Attack & UI Fixes: Right-clicking an enemy with vehicles now issues a proper attack order (fires from max range instead of driving into the enemy); tanks fire into buildings and rooftops; unit cards show live standing headcount with 60% orange / 30% red damage bars.",
+      "Visual & AMD Fixes: Rolling fog terrain and rivers extend past map edges; Scud missile launch visuals and roar restored; explosions/smoke/fire frame-picking fixed to resolve AMD GPU flicker; in-game Wiki updated with new stats.",
+    ],
+  },
   {
     version: "v0.1.249",
     date: "Dec 18, 2026",
@@ -171,11 +187,13 @@ export default function PatchNotesPage() {
 
       <aside className="rounded-xl border border-zinc-500/30 p-4 text-sm space-y-2">
         <p>
-          <strong>Quick Answer:</strong> The latest Steam Early Access builds are{" "}
-          <strong>v0.1.249</strong> (main-menu Wiki, <code>H</code> Stop Order, Fly It Yourself drone button) and{" "}
-          <strong>v0.1.248</strong> (Waiting for Players card, 10-minute Quick Match loading window, Windows host fix). Official Steam announcements last verified <strong>Dec 18, 2026</strong>.
+          <strong>Quick Answer:</strong> The latest Steam Early Access build is{" "}
+          <strong>v0.1.250</strong> (major tank/IFV/mortar/AA balance, right-click vehicle attack &amp; building-fire fixes, AMD explosion flicker fix), following{" "}
+          <strong>v0.1.249</strong> (main-menu Wiki, <code>H</code> Stop Order) and{" "}
+          <strong>v0.1.248</strong> (Waiting for Players). Official Steam announcements last verified <strong>Dec 19, 2026</strong>.
         </p>
         <div className="flex flex-wrap gap-4">
+          <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/268690734545109560" target="_blank" rel="noopener noreferrer">v0.1.250</a>
           <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/268690734545109372" target="_blank" rel="noopener noreferrer">v0.1.249</a>
           <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/268690734545109335" target="_blank" rel="noopener noreferrer">v0.1.248</a>
           <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/268690734545109168" target="_blank" rel="noopener noreferrer">v0.1.247</a>
