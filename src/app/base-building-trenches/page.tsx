@@ -73,7 +73,8 @@ export default function BaseBuildingTrenchesPage() {
           </div>
           <ul className="space-y-1.5 text-xs leading-relaxed" style={{ color: "var(--ap-muted)" }}>
             <li>• <strong style={{ color: "var(--ap-text)" }}>Tune Difficulty First:</strong> Drop Skirmish AI to <strong style={{ color: "var(--ap-text)" }}>50%–75%</strong> while learning FOB pacing.</li>
-            <li>• <strong style={{ color: "var(--ap-text)" }}>Spam FOBs Early:</strong> Never rely on your main HQ alone—Forward Operating Bases drive steady Supply/cash flow.</li>
+            <li>• <strong style={{ color: "var(--ap-text)" }}>Spam FOBs &amp; Max Lorries:</strong> Never rely on your main HQ alone—maxing supply lorries on outer FOBs can sustain ~500 supply/min even off a single capture point.</li>
+            <li>• <strong style={{ color: "var(--ap-text)" }}>200% AI Air Strike Counter:</strong> Community veteran meta for beating 200% AI banks ~1,960 supply to call repeated <strong>Air Strikes</strong> on enemy production buildings and HQs, forcing the AI to bleed tickets rebuilding.</li>
             <li>• <strong style={{ color: "var(--ap-text)" }}>Protect MenCap:</strong> Skip expensive full 9-man squads in minute 1; hold trenches with cheaper <strong style={{ color: "var(--ap-text)" }}>MG + RPG teams</strong>.</li>
           </ul>
         </section>
@@ -92,7 +93,7 @@ export default function BaseBuildingTrenchesPage() {
             </h2>
           </div>
           <ul className="space-y-1.5 text-xs leading-relaxed" style={{ color: "var(--ap-muted)" }}>
-            <li>• <strong style={{ color: "var(--ap-text)" }}>Infantry Trench Advance:</strong> Push initial squads toward central flags while excavators or infantry dig connected trenches.</li>
+            <li>• <strong style={{ color: "var(--ap-text)" }}>Trenches In Front of Buildings:</strong> Community guides warn that AI quickly suppresses squads trapped inside standard buildings—dig interlocking trenches <em>in front of</em> or around structures for better survivability, and place Forward Barracks near the frontline.</li>
             <li>• <strong style={{ color: "var(--ap-text)" }}>Safe Supply Pocket:</strong> Park Supply Trucks, Ammo Trucks &amp; Forward Barracks behind active trenches, never on exposed roads.</li>
             <li>• <strong style={{ color: "var(--ap-text)" }}>Layered Defenses:</strong> Pair MG emplacements, bunkers, and medic/ambulance stations for autonomous casualty recovery.</li>
           </ul>
