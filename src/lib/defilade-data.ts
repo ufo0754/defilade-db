@@ -197,6 +197,46 @@ export const VERIFIED_DEFILADE_MODS: DefiladeMod[] = [
     nexusQuery: "Freecam",
     detailUrl: "https://www.nexusmods.com/defilade/mods/101",
   },
+  {
+    name: "US Forces – BLUFOR Overhaul",
+    category: "Factions",
+    highlight:
+      "By UnicornCollective: expands BLUFOR with US troops, M1A2 Abrams, 3-man Javelin teams, F-35A, 20 custom meshes & seasonal camos.",
+    requires: "DefiladeSE",
+    nexusQuery: "US Forces BLUFOR Overhaul",
+  },
+  {
+    name: "Rebel Overhaul – Expanded (ROE)",
+    category: "Factions",
+    highlight:
+      "By Atlooos: adds Hell Cannon propane howitzers, SPG-9 Technicals, dug-in T-34 turrets, transport helis & electronic warfare jammers.",
+    requires: "DefiladeSE",
+    nexusQuery: "Rebel Overhaul Expanded",
+  },
+  {
+    name: "Classic Warfare",
+    category: "Overhaul",
+    highlight:
+      "By ophialacria: removes player ammo and manpower constraints for a streamlined traditional RTS experience.",
+    requires: "DefiladeSE",
+    nexusQuery: "Classic Warfare",
+  },
+  {
+    name: "Early Access Air Defense Pack (Patriot & CIWS)",
+    category: "Overhaul",
+    highlight:
+      "By ianrocket: adds placeable Patriot SAM batteries and 20mm CIWS turrets to intercept aircraft, rockets, mortars & drones.",
+    requires: "DefiladeSE",
+    nexusQuery: "Air Defense Patriot CIWS",
+  },
+  {
+    name: "Smooth Camera Rotation",
+    category: "Tools",
+    highlight:
+      "By brucie91: replaces default 90-degree camera snapping with fluid 360-degree RTS camera rotation.",
+    requires: "DefiladeSE",
+    nexusQuery: "Smooth Camera Rotation",
+  },
 ];
 
 export const TOTAL_DEFILADE_MODS = VERIFIED_DEFILADE_MODS.length;
