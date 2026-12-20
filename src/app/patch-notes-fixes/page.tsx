@@ -6,12 +6,20 @@ import { ExternalLink, Wrench, ShieldAlert, HelpCircle } from "lucide-react";
 
 export const metadata = pageMetadata("/patch-notes-fixes", {
   title:
-    "Defilade Patch Notes (v0.1.250 / v0.1.249 / v0.1.248), Crash Fixes & Mid-Game Save Status",
+    "Defilade Patch Notes (v0.1.256 Saved Games / v0.1.250), Demo Status & Crash Fixes",
   description:
-    "Defilade Early Access patches (Dec 15–19, 2026): v0.1.250 tank/BMP/mortar/AA balance, right-click vehicle attack & AMD flicker fix, v0.1.249 Wiki & H Stop Order, v0.1.248 Waiting for Players, v0.1.247 Quick Match & crash fixes.",
+    "Defilade Early Access patches (Dec 15–20, 2026): v0.1.256 single-player Saved Games (disabled in multiplayer), Dec 19 demo decommission, v0.1.250 tank/BMP/mortar/AA balance, v0.1.249 Wiki & H Stop Order, and crash fixes.",
 });
 
 const PATCH_FAQS = [
+  {
+    q: "Can you save matches in Defilade?",
+    a: "Yes. Patch v0.1.256 (Dec 20, 2026) added Saved Games for single-player Skirmish, Sandbox, Frontlines, and Defend matches. Open the pause menu and click SAVE GAME to save (overwriting existing saves is supported, with a RECOVER PREVIOUS SAVE fallback if the newest save is damaged), then resume via Single Player -> Saved Games on the main menu. Saving is disabled while hosting or joining multiplayer matches.",
+  },
+  {
+    q: "Is the free Defilade Steam demo still available?",
+    a: "No. RBGames officially decommissioned the free Steam demo on December 19, 2026 because it had become outdated compared to the Steam Early Access build.",
+  },
   {
     q: "What changed in Defilade Patch v0.1.250 (Dec 19, 2026)?",
     a: "Patch v0.1.250 buffed tanks (+20% HP, +10% range: 115 m vs infantry / 264 m vs vehicles), BMP/Bradley (+20% range; tank shell 1-shots BMP-3, Bradley takes 2), mortars (doubled to 250 m outside Frontlines; direct hits kill infantry outright), and air defence (+15%). It lowered Skirmish ATGM Team cost from 1000 to 700, fixed right-click vehicle attack orders and tanks firing into buildings, added 60%/30% damage bars on unit cards, restored Scud launch animations/audio, and fixed AMD explosion/smoke flicker.",
@@ -27,10 +35,6 @@ const PATCH_FAQS = [
   {
     q: "What changed in Defilade Patch v0.1.247 and v0.1.246 (Dec 17, 2026)?",
     a: "Patch v0.1.247 added 1v1 and 2v2 Quick Match (with lobby version checks, filters, and disconnect rejoin), dedicated unarmed Ambulance Medics that enter buildings to evacuate wounded soldiers, and real vehicle Pop Smoke grenade launchers that block ATGM/RPG lock-on. Patch v0.1.246 added the KA-52 attack helicopter to the East helipad and gave East and Rebels a dedicated One-Way Drone card.",
-  },
-  {
-    q: "Can you save mid-game in Defilade Early Access?",
-    a: "Not yet. The December 15, 2026 Early Access launch build does not include a mid-game save button, which is currently one of the most requested QoL features from Steam players. Finish matches in one session or check official Steam Patch News for upcoming save support.",
   },
   {
     q: "How do I fix Defilade startup crashes, black screens, or AMD loading freezes?",
@@ -56,9 +60,11 @@ const PAGE_LD = buildPageJsonLd({
   path: "/patch-notes-fixes",
   name: "Defilade Patch Notes & Launch Crash Fixes",
   description:
-    "Verified Defilade Steam Early Access patch notes from v0.1.239 through v0.1.250, including tank/IFV/mortar/AA balance, AMD flicker fix, in-game Wiki, Stop Order (H), and Waiting for Players.",
-  lastReviewed: "2026-12-19",
+    "Verified Defilade Steam Early Access patch notes from v0.1.239 through v0.1.256, including single-player Saved Games, Dec 19 demo decommission, tank/IFV/mortar/AA balance, AMD flicker fix, in-game Wiki, Stop Order (H), and Waiting for Players.",
+  lastReviewed: "2026-12-20",
   citations: [
+    "https://store.steampowered.com/news/app/5246700/view/268690734545109778",
+    "https://store.steampowered.com/news/app/5246700/view/268690734545109687",
     "https://store.steampowered.com/news/app/5246700/view/268690734545109560",
     "https://store.steampowered.com/news/app/5246700/view/268690734545109372",
     "https://store.steampowered.com/news/app/5246700/view/268690734545109335",
@@ -71,6 +77,24 @@ const PAGE_LD = buildPageJsonLd({
 });
 
 const PATCHES = [
+  {
+    version: "v0.1.256",
+    date: "Dec 20, 2026",
+    title: "Patch Fixes + Saved Games",
+    bullets: [
+      "Single-Player Saved Games: Mid-match saving is now live for single-player Skirmish, Sandbox, Frontlines, and Defend matches—open the pause menu and choose SAVE GAME, then resume from Single Player -> Saved Games on the main menu.",
+      "Overwrite & Recovery Fallback: Overwriting existing saves is supported, and a RECOVER PREVIOUS SAVE fallback lets you restore the prior save if your newest save file is damaged.",
+      "Multiplayer Restriction: Saving is disabled while hosting or joining multiplayer matches.",
+    ],
+  },
+  {
+    version: "Demo Retired",
+    date: "Dec 19, 2026",
+    title: "The Demo Has Been Officially Decommissioned",
+    bullets: [
+      "Official Retirement: RBGames officially retired and decommissioned the free Steam demo because it had become outdated compared to the current Early Access build.",
+    ],
+  },
   {
     version: "v0.1.250",
     date: "Dec 19, 2026",
@@ -188,11 +212,12 @@ export default function PatchNotesPage() {
       <aside className="rounded-xl border border-zinc-500/30 p-4 text-sm space-y-2">
         <p>
           <strong>Quick Answer:</strong> The latest Steam Early Access build is{" "}
-          <strong>v0.1.250</strong> (major tank/IFV/mortar/AA balance, right-click vehicle attack &amp; building-fire fixes, AMD explosion flicker fix), following{" "}
-          <strong>v0.1.249</strong> (main-menu Wiki, <code>H</code> Stop Order) and{" "}
-          <strong>v0.1.248</strong> (Waiting for Players). Official Steam announcements last verified <strong>Dec 19, 2026</strong>.
+          <strong>v0.1.256</strong> (single-player <strong>Saved Games</strong> for Skirmish, Sandbox, Frontlines, and Defend with <code>RECOVER PREVIOUS SAVE</code>; disabled in multiplayer), following the{" "}
+          <strong>Dec 19 Demo Decommission</strong> and <strong>v0.1.250</strong> (major tank/IFV/mortar/AA balance and AMD explosion flicker fix). Official Steam announcements last verified <strong>Dec 20, 2026</strong>.
         </p>
         <div className="flex flex-wrap gap-4">
+          <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/268690734545109778" target="_blank" rel="noopener noreferrer">v0.1.256 (Saved Games)</a>
+          <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/268690734545109687" target="_blank" rel="noopener noreferrer">Demo Decommissioned</a>
           <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/268690734545109560" target="_blank" rel="noopener noreferrer">v0.1.250</a>
           <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/268690734545109372" target="_blank" rel="noopener noreferrer">v0.1.249</a>
           <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/268690734545109335" target="_blank" rel="noopener noreferrer">v0.1.248</a>
@@ -262,8 +287,8 @@ export default function PatchNotesPage() {
           </div>
           <ul className="space-y-1.5 text-xs leading-relaxed" style={{ color: "var(--ap-muted)" }}>
             <li>
-              • <strong style={{ color: "var(--ap-text)" }}>No Mid-Game Save Yet:</strong>{" "}
-              The launch Early Access build does not have a mid-match save button yet.
+              • <strong style={{ color: "var(--ap-text)" }}>Multiplayer Saving Disabled:</strong>{" "}
+              Patch v0.1.256 added Saved Games for single-player matches (Skirmish, Sandbox, Frontlines, Defend), while saving remains disabled when hosting or joining multiplayer matches.
             </li>
             <li>
               • <strong style={{ color: "var(--ap-text)" }}>Steam Achievements:</strong>{" "}

@@ -16,9 +16,11 @@
 - **Drones, FPV Controls (v0.1.249 FLY IT YOURSELF) & Anti-Drone Counter Guide**: https://www.defiladedb.com/drones-fpv-guide
 - **Controls, Squad Splitting & Keybinds (incl. v0.1.249 H Stop Order)**: https://www.defiladedb.com/controls-keybinds
 - **Beginner Starter Guide & 5-Min Opener Checklist**: https://www.defiladedb.com/starter-guide
-- **5 Game Modes, Online PvP/Co-op, Waiting for Players (v0.1.248) & 8-Month Roadmap**: https://www.defiladedb.com/game-modes-coop
-- **PC System Requirements & Vulkan GPU Checker**: https://www.defiladedb.com/system-requirements
-- **Patch Notes, Early Access v0.1.250 (Tank/IFV/Mortar/AA Balance + AMD Flicker Fix) / v0.1.249 (Wiki + H Stop Order) / v0.1.248 (Waiting for Players) / v0.1.247 / v0.1.246 / v0.1.244 / v0.1.240 / v0.1.239 & Official Links**: https://www.defiladedb.com/patch-notes-fixes
+- **5 Game Modes, Online PvP/Co-op, Single-Player Saved Games (v0.1.256), Waiting for Players (v0.1.248) & 8-Month Roadmap**: https://www.defiladedb.com/game-modes-coop
+- **PC System Requirements, Vulkan GPU Checker & Demo Retirement Note**: https://www.defiladedb.com/system-requirements
+- **Patch Notes, Early Access v0.1.256 (Single-Player Saved Games + RECOVER PREVIOUS SAVE; disabled in multiplayer) / Dec 19 Demo Decommissioned / v0.1.250 (Tank/IFV/Mortar/AA Balance + AMD Flicker Fix) / v0.1.249 (Wiki + H Stop Order) / v0.1.248 (Waiting for Players) / v0.1.247 / v0.1.246 / v0.1.244 / v0.1.240 / v0.1.239 & Official Links**: https://www.defiladedb.com/patch-notes-fixes
+  - Official v0.1.256 (Patch Fixes + Saved Games): https://store.steampowered.com/news/app/5246700/view/268690734545109778
+  - Official Demo Decommissioned (Dec 19, 2026): https://store.steampowered.com/news/app/5246700/view/268690734545109687
   - Official v0.1.250 (Balance + Map Edge): https://store.steampowered.com/news/app/5246700/view/268690734545109560
   - Official v0.1.249 (Wiki & Stop Order): https://store.steampowered.com/news/app/5246700/view/268690734545109372
   - Official v0.1.248 (Waiting for Players): https://store.steampowered.com/news/app/5246700/view/268690734545109335

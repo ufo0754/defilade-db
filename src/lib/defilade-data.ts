@@ -20,7 +20,7 @@ export const FACTIONS: FactionInfo[] = [
     strengths: [
       "Strong optical recon, sniper pairs & drone-spotted mortar precision",
       "High-impact air & anti-armor assets (Apache gunships, precision strikes)",
-      "Playable in the public Steam Demo on village conquest maps",
+      "Playable across Early Access skirmish, Frontlines, and village conquest maps",
     ],
     watchout:
       "High-tech units burn supply fast—protect your supply trucks and forward outposts.",
@@ -70,7 +70,7 @@ export const VERIFIED_DEFILADE_MODS: DefiladeMod[] = [
     category: "Framework",
     highlight:
       "Core Script Extender, Mod Loader, and in-game F9 Mod Configuration Menu required by most community mods.",
-    requires: "Base Game / Steam Demo",
+    requires: "Base Game (Steam Early Access)",
     nexusQuery: "DefiladeSE",
     detailUrl: "https://www.nexusmods.com/defilade/mods/3",
   },
@@ -244,7 +244,7 @@ export const TOTAL_DEFILADE_MODS = VERIFIED_DEFILADE_MODS.length;
 export const HOME_FAQS = [
   {
     q: "When does Defilade release on Steam?",
-    a: "Defilade (developed by RBGames, Steam App ID 5246700) launches into Steam Early Access on December 15, 2026, with a free public Steam Demo already playable.",
+    a: "Defilade (developed by RBGames, Steam App ID 5246700) launched into Steam Early Access on December 15, 2026. The earlier free Steam demo was officially decommissioned on December 19, 2026 because it became outdated compared to Early Access.",
   },
   {
     q: "How do I install Defilade mods safely?",

@@ -13,10 +13,12 @@ const PAGE_LD = buildPageJsonLd({
   path: "/system-requirements",
   name: "Defilade System Requirements",
   description:
-    "Official Defilade PC requirements on Steam (App 5246700), interactive Vulkan GPU checker, and Early Access crash fixes.",
-  lastReviewed: "2026-12-18",
+    "Official Defilade PC requirements on Steam (App 5246700), interactive Vulkan GPU checker, v0.1.256 single-player Saved Games note, Dec 19 demo retirement status, and Early Access crash fixes.",
+  lastReviewed: "2026-12-20",
   citations: [
     "https://store.steampowered.com/app/5246700",
+    "https://store.steampowered.com/news/app/5246700/view/268690734545109778",
+    "https://store.steampowered.com/news/app/5246700/view/268690734545109687",
     "https://store.steampowered.com/news/app/5246700/view/686398872497424709",
   ],
 });
@@ -45,7 +47,7 @@ export default function SystemRequirementsPage() {
           >
             official Defilade Steam store page
           </a>{" "}
-          (Dec 18, 2026).
+          (Dec 20, 2026).
         </p>
       </div>
 
@@ -123,13 +125,39 @@ export default function SystemRequirementsPage() {
             • <strong style={{ color: "var(--ap-text)" }}>Late-Match CPU Frame Drops:</strong>{" "}
             Because every soldier runs independent AI, lowering squad shadow resolution and capping FPS at <strong>60</strong> stabilizes big artillery battles.
           </li>
+          <li>
+            • <strong style={{ color: "var(--ap-text)" }}>Single-Player Saved Games (v0.1.256):</strong>{" "}
+            Solo Skirmish, Sandbox, Frontlines, and Defend matches now support pause-menu <code>SAVE GAME</code> (resumed via <code>Single Player -&gt; Saved Games</code>) with overwrite support and a <code>RECOVER PREVIOUS SAVE</code> fallback if the newest save is damaged; saving is disabled while hosting or joining multiplayer matches (
+            <a
+              href="https://store.steampowered.com/news/app/5246700/view/268690734545109778"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline"
+            >
+              v0.1.256 notes
+            </a>
+            ).
+          </li>
+          <li>
+            • <strong style={{ color: "var(--ap-text)" }}>Free Demo Officially Decommissioned (Dec 19, 2026):</strong>{" "}
+            The public Steam demo was{" "}
+            <a
+              href="https://store.steampowered.com/news/app/5246700/view/268690734545109687"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline"
+            >
+              officially retired on Dec 19, 2026
+            </a>{" "}
+            because it became outdated compared to Early Access—benchmark your PC directly on the current Steam Early Access build instead.
+          </li>
         </ul>
         <div className="flex flex-wrap gap-4 pt-1">
           <Link
             href="/patch-notes-fixes"
             className="inline-flex text-xs font-semibold text-[#30d158] hover:underline"
           >
-            View All Early Access Patches (v0.1.249 / v0.1.248) →
+            View All Early Access Patches (v0.1.256 Saved Games / v0.1.250) →
           </Link>
           <Link
             href="/game-modes-coop"

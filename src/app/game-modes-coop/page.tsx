@@ -6,10 +6,14 @@ import Link from "next/link";
 export const metadata = pageMetadata("/game-modes-coop", {
   title: "Defilade Game Modes, Online Co-op / PvP & 8-Month Roadmap",
   description:
-    "All 5 Defilade Early Access game modes (Skirmish RTS, Frontlines, Squads, Search and Destroy, Defend), Quick Match Waiting for Players (v0.1.248), Online PvP & Co-op fixes, and the 8-month roadmap.",
+    "All 5 Defilade Early Access game modes (Skirmish RTS, Frontlines, Squads, Search and Destroy, Defend), v0.1.256 single-player Saved Games (disabled in multiplayer), Quick Match Waiting for Players (v0.1.248), and the 8-month roadmap.",
 });
 
 const COOP_FAQS = [
+  {
+    q: "Can you save matches in Defilade?",
+    a: "Yes, in single-player. Patch v0.1.256 (Dec 20, 2026) added Saved Games for single-player Skirmish, Sandbox, Frontlines, and Defend matches (pause menu -> SAVE GAME, resume via Single Player -> Saved Games, with overwrite support and a RECOVER PREVIOUS SAVE fallback). Saving is disabled while hosting or joining multiplayer matches.",
+  },
   {
     q: "Why is Defilade stuck on Waiting for Players?",
     a: "In Patch v0.1.248, Defilade added a Waiting for Players card that shows whether each player is in, loading the map, joining, or dropped. Quick Match waits up to 10 minutes for players who are still loading, and ends early if a player never connects or drops out without returning. If you saw disconnects before v0.1.248 on a Windows host, update via Steam—v0.1.248 fixed that Windows host loading bug.",
@@ -34,9 +38,11 @@ const PAGE_LD = buildPageJsonLd({
   path: "/game-modes-coop",
   name: "Game Modes, Online Co-op / PvP & Roadmap",
   description:
-    "Defilade 5 Early Access game modes, 1v1/2v2 Quick Match, Waiting for Players troubleshooting (v0.1.248), spectator status (v0.1.249), and 8-month roadmap.",
-  lastReviewed: "2026-12-18",
+    "Defilade 5 Early Access game modes, v0.1.256 single-player Saved Games (disabled in multiplayer), 1v1/2v2 Quick Match, Waiting for Players troubleshooting (v0.1.248), spectator status (v0.1.249), and 8-month roadmap.",
+  lastReviewed: "2026-12-20",
   citations: [
+    "https://store.steampowered.com/news/app/5246700/view/268690734545109778",
+    "https://store.steampowered.com/news/app/5246700/view/268690734545109687",
     "https://store.steampowered.com/news/app/5246700/view/268690734545109372",
     "https://store.steampowered.com/news/app/5246700/view/268690734545109335",
     "https://store.steampowered.com/news/app/5246700/view/268690734545109168",
@@ -69,15 +75,18 @@ export default function GameModesCoopPage() {
       />
       <div className="max-w-2xl space-y-2">
         <p className="text-xs font-semibold" style={{ color: "var(--ap-accent)" }}>
-          Modes · Multiplayer · Roadmap · Verified Dec 18, 2026
+          Modes · Multiplayer · Roadmap · Verified Dec 20, 2026
         </p>
         <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl" style={{ color: "var(--ap-text)" }}>
           Game Modes, Online Co-op / PvP &amp; Roadmap
         </h1>
         <p className="text-sm" style={{ color: "var(--ap-muted)" }}>
-          <strong>Quick Answer:</strong> Defilade supports Single-player, Online PvP (including 1v1 &amp; 2v2 Quick Match from{" "}
+          <strong>Quick Answer:</strong> Defilade supports Single-player (with{" "}
+          <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/268690734545109778" target="_blank" rel="noopener noreferrer">v0.1.256 Saved Games</a>{" "}
+          in Skirmish, Sandbox, Frontlines, and Defend; saving is disabled in multiplayer), Online PvP (including 1v1 &amp; 2v2 Quick Match from{" "}
           <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/268690734545109168" target="_blank" rel="noopener noreferrer">v0.1.247</a>{" "}
-          with the v0.1.248 Waiting for Players card), and Online Co-op across 5 Early Access modes, with an ~8-month roadmap to 1.0.
+          with the v0.1.248 Waiting for Players card), and Online Co-op across 5 Early Access modes, with an ~8-month roadmap to 1.0. Note: the older free Steam demo was{" "}
+          <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/268690734545109687" target="_blank" rel="noopener noreferrer">officially decommissioned on Dec 19, 2026</a>.
         </p>
       </div>
 
@@ -118,6 +127,12 @@ export default function GameModesCoopPage() {
           <li>
             • <strong style={{ color: "var(--ap-text)" }}>Player Caps &amp; Community Co-op Reports:</strong>{" "}
             Skirmish RTS supports up to <strong>3v3</strong> (per the Early Access launch announcement), while Quick Match (v0.1.247) queues <strong>1v1 and 2v2</strong>. Some community reports note occasional Early Access co-op quirks with shared reinforcements or shared airstrikes—coordinate call-ins with teammates.
+          </li>
+          <li>
+            • <strong style={{ color: "var(--ap-text)" }}>Single-Player Saved Games (v0.1.256):</strong>{" "}
+            Save solo Skirmish, Sandbox, Frontlines, and Defend matches from the pause menu (<code>SAVE GAME</code>) and resume via <code>Single Player -&gt; Saved Games</code> on the main menu. Overwriting saves is supported alongside a <code>RECOVER PREVIOUS SAVE</code> fallback if the newest save is damaged. Saving is disabled while hosting or joining multiplayer matches (
+            <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/268690734545109778" target="_blank" rel="noopener noreferrer">official v0.1.256 notes</a>
+            ).
           </li>
           <li>
             • <strong style={{ color: "var(--ap-text)" }}>Single-Player Tactical Pause:</strong>{" "}
@@ -167,7 +182,7 @@ export default function GameModesCoopPage() {
           className="inline-flex rounded-full border px-5 py-2.5 text-xs font-semibold transition hover:opacity-90"
           style={{ borderColor: "var(--ap-border)", color: "var(--ap-text)" }}
         >
-          Latest Patches (v0.1.249 Wiki &amp; v0.1.248 Quick Match) →
+          Latest Patches (v0.1.256 Saved Games &amp; v0.1.250 Balance) →
         </Link>
       </div>
 

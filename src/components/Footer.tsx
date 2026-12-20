@@ -76,7 +76,7 @@ export function Footer() {
               </li>
               <li>
                 <Link href="/patch-notes-fixes" className="hover:underline">
-                  Patch Notes &amp; Demo
+                  Patch Notes &amp; Fixes
                 </Link>
               </li>
             </ul>

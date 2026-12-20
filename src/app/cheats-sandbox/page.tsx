@@ -17,7 +17,7 @@ const CHEAT_FAQS = [
   },
   {
     q: "Can I play Sandbox mode in Defilade without installing mods?",
-    a: "Yes. In the Steam Demo and early skirmish maps, you can create a 'soft sandbox' without mods by avoiding the primary capture objective in tutorial or low-difficulty skirmish matches, which prevents enemy AI escalation so you can freely test FOBs, trenches, and formations.",
+    a: "Yes. In Early Access skirmish and tutorial maps (the older free Steam demo was officially decommissioned on Dec 19, 2026), you can create a 'soft sandbox' without mods by avoiding the primary capture objective in tutorial or low-difficulty skirmish matches, which prevents enemy AI escalation so you can freely test FOBs, trenches, and formations.",
   },
   {
     q: "Which keys are reserved for Defilade mod and cheat menus?",
