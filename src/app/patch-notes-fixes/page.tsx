@@ -6,12 +6,16 @@ import { ExternalLink, Wrench, ShieldAlert, HelpCircle } from "lucide-react";
 
 export const metadata = pageMetadata("/patch-notes-fixes", {
   title:
-    "Defilade Patch Notes (v0.1.256 Saved Games / v0.1.250), Demo Status & Crash Fixes",
+    "Defilade Patch Notes (v0.1.261 Direct Fire & Tunnel Barracks / v0.1.256), Demo Status & Crash Fixes",
   description:
-    "Defilade Early Access patches (Dec 15–20, 2026): v0.1.256 single-player Saved Games (disabled in multiplayer), Dec 19 demo decommission, v0.1.250 tank/BMP/mortar/AA balance, v0.1.249 Wiki & H Stop Order, and crash fixes.",
+    "Defilade Early Access patches (Dec 15–21, 2026): v0.1.261 Tank Direct Fire (F), draw-to-reverse, Rebels Tunnel Barracks, AMD RX 5000 freeze fix, v0.1.256 Saved Games, Dec 19 demo decommission, and v0.1.250 balance.",
 });
 
 const PATCH_FAQS = [
+  {
+    q: "What changed in Defilade Patch v0.1.261 (Dec 21, 2026)?",
+    a: "Patch v0.1.261 added Tank Direct Fire (select a tank and press F to aim the turret with the mouse, left-click to fire, right-click to drive, Esc or F to exit), Tank Draw-to-Reverse (right-click & hold and drag behind the tank to reverse almost as fast as forward), and Rebels Tunnel Barracks (drag from a tunnel toward the wall to dig an underground barracks that trains 4× slower and is destroyed with no refund if an enemy holds the doorway uncontested). It also fixed AMD Radeon RX 5000 (5500/5600/5700) freeze-crashes, added a full-size Hotkeys button at the top of Options, fixed tall-building floor locking, and resolved co-op ownership bugs.",
+  },
   {
     q: "Can you save matches in Defilade?",
     a: "Yes. Patch v0.1.256 (Dec 20, 2026) added Saved Games for single-player Skirmish, Sandbox, Frontlines, and Defend matches. Open the pause menu and click SAVE GAME to save (overwriting existing saves is supported, with a RECOVER PREVIOUS SAVE fallback if the newest save is damaged), then resume via Single Player -> Saved Games on the main menu. Saving is disabled while hosting or joining multiplayer matches.",
@@ -60,9 +64,10 @@ const PAGE_LD = buildPageJsonLd({
   path: "/patch-notes-fixes",
   name: "Defilade Patch Notes & Launch Crash Fixes",
   description:
-    "Verified Defilade Steam Early Access patch notes from v0.1.239 through v0.1.256, including single-player Saved Games, Dec 19 demo decommission, tank/IFV/mortar/AA balance, AMD flicker fix, in-game Wiki, Stop Order (H), and Waiting for Players.",
-  lastReviewed: "2026-12-20",
+    "Verified Defilade Steam Early Access patch notes from v0.1.239 through v0.1.261, including Tank Direct Fire (F), draw-to-reverse, Rebels Tunnel Barracks, AMD RX 5000 freeze fix, single-player Saved Games, Dec 19 demo decommission, and balance updates.",
+  lastReviewed: "2026-12-21",
   citations: [
+    "https://store.steampowered.com/news/app/5246700/view/268690734545110348",
     "https://store.steampowered.com/news/app/5246700/view/268690734545109778",
     "https://store.steampowered.com/news/app/5246700/view/268690734545109687",
     "https://store.steampowered.com/news/app/5246700/view/268690734545109560",
@@ -77,6 +82,18 @@ const PAGE_LD = buildPageJsonLd({
 });
 
 const PATCHES = [
+  {
+    version: "v0.1.261",
+    date: "Dec 21, 2026",
+    title: "Patch Fixes + Direct Fire and Tunnel Barracks",
+    bullets: [
+      "Tank Direct Fire (F): Select a tank and press F (or click the Direct Fire button) so the turret tracks your mouse. Left-click fires one round while the cursor reports loading / no line / out of range; right-click still drives while aiming; Esc or F returns control to the crew.",
+      "Tank Draw-to-Reverse: Right-click & hold on a tank, drag a path behind it, and release to reverse almost as fast as forward. The tank stops short of map edges, water, wrecks, or buildings and displays reason text.",
+      "Rebels Tunnel Barracks: Press on a tunnel and drag toward the wall to dig an underground barracks. It trains squads 4× slower than surface barracks and spawns them underground—and is destroyed with no refund if an enemy occupies the doorway uncontested.",
+      "AMD RX 5000 Freeze Fix & Options UI: Fixed an engine freeze-crash affecting AMD Radeon RX 5000 series (5500/5600/5700) GPUs, and added a big full-size Hotkeys button at the top of Options.",
+      "Building & Co-op Ownership Fixes: Fixed tall-building floor lock issues, and resolved co-op ownership bugs (medevac and rearmed soldiers now obey their own player, bots stop stealing ammo trucks, and rejoining restores your army).",
+    ],
+  },
   {
     version: "v0.1.256",
     date: "Dec 20, 2026",
@@ -212,10 +229,11 @@ export default function PatchNotesPage() {
       <aside className="rounded-xl border border-zinc-500/30 p-4 text-sm space-y-2">
         <p>
           <strong>Quick Answer:</strong> The latest Steam Early Access build is{" "}
-          <strong>v0.1.256</strong> (single-player <strong>Saved Games</strong> for Skirmish, Sandbox, Frontlines, and Defend with <code>RECOVER PREVIOUS SAVE</code>; disabled in multiplayer), following the{" "}
-          <strong>Dec 19 Demo Decommission</strong> and <strong>v0.1.250</strong> (major tank/IFV/mortar/AA balance and AMD explosion flicker fix). Official Steam announcements last verified <strong>Dec 20, 2026</strong>.
+          <strong>v0.1.261</strong> (<strong>Tank Direct Fire</strong> via <code>F</code>, <strong>draw-to-reverse</strong>, Rebels <strong>Tunnel Barracks</strong>, AMD Radeon RX 5000 freeze-crash fix, full-size Options Hotkeys button, and co-op ownership fixes), following{" "}
+          <strong>v0.1.256</strong> (single-player Saved Games) and the <strong>Dec 19 Demo Decommission</strong>. Official Steam announcements last verified <strong>Dec 21, 2026</strong>.
         </p>
         <div className="flex flex-wrap gap-4">
+          <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/268690734545110348" target="_blank" rel="noopener noreferrer">v0.1.261 (Direct Fire &amp; Tunnel Barracks)</a>
           <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/268690734545109778" target="_blank" rel="noopener noreferrer">v0.1.256 (Saved Games)</a>
           <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/268690734545109687" target="_blank" rel="noopener noreferrer">Demo Decommissioned</a>
           <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/268690734545109560" target="_blank" rel="noopener noreferrer">v0.1.250</a>

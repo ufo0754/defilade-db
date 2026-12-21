@@ -13,7 +13,7 @@ export const metadata = pageMetadata("/cheats-sandbox", {
 const CHEAT_FAQS = [
   {
     q: "Does Defilade have built-in console commands or cheats?",
-    a: "Vanilla Defilade does not include a text cheat console, so players use the community Defilade Tactical Cheat & Sandbox Menu on Nexus Mods (opened with F10 alongside DefiladeSE's F9 Mod Menu) for infinite supply, manpower, God Mode, unit spawning, fog-of-war toggles, and simulation speed.",
+    a: "Vanilla Defilade does not include a text cheat console, so players use the community DefiladeSE loader with the Nexus Defilade Cheat and Sandbox Menu (F9 for settings / F10 for the tactical Mod Dock) for infinite supply, manpower, God Mode, unit spawning, fog-of-war toggles, and simulation speed.",
   },
   {
     q: "Can I play Sandbox mode in Defilade without installing mods?",
@@ -72,9 +72,9 @@ export default function CheatsSandboxPage() {
             </h2>
           </div>
           <p className="text-xs leading-relaxed" style={{ color: "var(--ap-muted)" }}>
-            Requires <strong style={{ color: "var(--ap-text)" }}>DefiladeSE</strong>{" "}
-            from Nexus Mods. Press <kbd className="rounded border px-1.5 py-0.5 text-[11px]" style={{ borderColor: "var(--ap-border)", color: "var(--ap-text)" }}>F10</kbd>{" "}
-            in single-player or skirmish to toggle:
+            Requires the community <strong style={{ color: "var(--ap-text)" }}>DefiladeSE</strong>{" "}
+            loader and Nexus <strong style={{ color: "var(--ap-text)" }}>Defilade Cheat and Sandbox Menu</strong>. Press <kbd className="rounded border px-1.5 py-0.5 text-[11px]" style={{ borderColor: "var(--ap-border)", color: "var(--ap-text)" }}>F9</kbd> for settings or <kbd className="rounded border px-1.5 py-0.5 text-[11px]" style={{ borderColor: "var(--ap-border)", color: "var(--ap-text)" }}>F10</kbd>{" "}
+            for the tactical Mod Dock in single-player or skirmish to toggle:
           </p>
           <ul className="space-y-1.5 text-xs leading-relaxed" style={{ color: "var(--ap-muted)" }}>
             <li>• <strong style={{ color: "var(--ap-text)" }}>Economy:</strong> Infinite Supply &amp; Manpower (MenCap).</li>
@@ -142,8 +142,8 @@ export default function CheatsSandboxPage() {
             <p className="mt-1">Core Mod Configuration Menu for overhauls &amp; QoL packs.</p>
           </div>
           <div className="rounded-xl border p-3" style={{ borderColor: "var(--ap-border)" }}>
-            <strong style={{ color: "var(--ap-text)" }}>F10 — Cheat &amp; Sandbox</strong>
-            <p className="mt-1">Resources, God Mode, spawner &amp; Fog of War panel.</p>
+            <strong style={{ color: "var(--ap-text)" }}>F10 — Tactical Mod Dock</strong>
+            <p className="mt-1">Defilade Cheat and Sandbox Menu: resources, God Mode, spawner &amp; Fog of War.</p>
           </div>
         </div>
       </section>

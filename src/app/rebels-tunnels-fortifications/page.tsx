@@ -7,10 +7,14 @@ export const metadata = pageMetadata("/rebels-tunnels-fortifications", {
   title:
     "Defilade Rebels Underground Tunnels, Ambushes & Anti-FPV Fortifications Guide",
   description:
-    "How Defilade Rebels underground tunnel networks with surface hatches and tunnel combat work, plus layered engineering defenses: Camouflage Nets, Anti-FPV drone netting, bunkers, and tank traps.",
+    "How Defilade Rebels underground tunnel networks, v0.1.261 Tunnel Barracks (4× slower training, doorway cave-in risk), surface hatches, and layered Anti-FPV engineering defenses work.",
 });
 
 const REBELS_FAQS = [
+  {
+    q: "How do Rebels Tunnel Barracks work in Defilade (v0.1.261)?",
+    a: "Press on a tunnel and drag toward the wall to dig an underground barracks. It trains squads 4× slower than a surface barracks and spawns them underground. Protect the entrance: if an enemy occupies the doorway uncontested, the Tunnel Barracks is destroyed with no refund.",
+  },
   {
     q: "How do Rebels underground tunnels work in Defilade?",
     a: "Rebels feature an underground tunnel network with surface hatches and subterranean combat, letting irregular infantry squads bypass exposed fire lanes, shelter from artillery, and emerge near contested urban sectors or enemy flanks.",
@@ -71,6 +75,7 @@ export default function RebelsTunnelsFortificationsPage() {
           </div>
           <ul className="space-y-2 text-xs leading-relaxed" style={{ color: "var(--ap-muted)" }}>
             <li>• <strong style={{ color: "var(--ap-text)" }}>Underground Tunnel Network:</strong> Link rear supply pockets to frontline urban blocks via surface hatches so squads can move and fight underground under heavy artillery.</li>
+            <li>• <strong style={{ color: "var(--ap-text)" }}>Tunnel Barracks (v0.1.261):</strong> Press on a tunnel and drag toward the wall to dig an underground barracks. Trains squads <strong>4× slower</strong> than surface barracks and spawns underground—destroyed with <strong>no refund</strong> if an enemy occupies the doorway uncontested.</li>
             <li>• <strong style={{ color: "var(--ap-text)" }}>Choke-Point Ambushes:</strong> Cover road approaches and riverbank bridgeheads (especially against v0.1.244 Bridge Tanks) with hidden AT and close-range infantry crossfires.</li>
             <li>• <strong style={{ color: "var(--ap-text)" }}>One-Way Drone Card (v0.1.246):</strong> Use the dedicated Rebels One-Way Drone card to punish exposed enemy armor and artillery batteries.</li>
           </ul>
@@ -94,8 +99,8 @@ export default function RebelsTunnelsFortificationsPage() {
       <section className="rounded-[22px] border p-5 flex items-start gap-3" style={cardStyle}>
         <Radio className="mt-0.5 h-4 w-4 shrink-0 text-[#38bdf8]" />
         <p className="text-xs leading-relaxed" style={{ color: "var(--ap-muted)" }}>
-          <strong style={{ color: "var(--ap-text)" }}>Official Patch Note (v0.1.247 Medics):</strong>{" "}
-          Pair fortified trench bunkers with a nearby Ambulance—unarmed green-cross medics will now sprint into buildings and trenches under defensive smoke to evacuate wounded defenders automatically.
+          <strong style={{ color: "var(--ap-text)" }}>Official Patch Notes (v0.1.261 Tunnel Barracks &amp; v0.1.247 Medics):</strong>{" "}
+          Keep infantry guarding active Tunnel Barracks doorways to avoid losing them with no refund (v0.1.261), and pair fortified trench bunkers with a nearby Ambulance—unarmed green-cross medics sprint into buildings and trenches under defensive smoke to evacuate wounded defenders automatically (v0.1.247).
         </p>
       </section>
 

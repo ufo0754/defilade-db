@@ -64,8 +64,8 @@ export default function ModsPage() {
       >
         <Wifi className="mt-0.5 h-4 w-4 shrink-0 text-[#38bdf8]" />
         <p>
-          <strong style={{ color: "var(--ap-text)" }}>Co-op / Multiplayer Mod Tip:</strong>{" "}
-          Use the same game build and mod versions as your group. Check each listing for multiplayer support and <Link className="underline" href="/patch-notes-fixes">review the Early Access patches</Link> before updating.
+          <strong style={{ color: "var(--ap-text)" }}>Co-op / Community Mod Note:</strong>{" "}
+          Use the same game build and mod versions as your group. For solo testing, the community <strong>DefiladeSE</strong> loader pairs with the Nexus <strong>Defilade Cheat and Sandbox Menu</strong> (<code>F9</code> settings / <code>F10</code> tactical Mod Dock). Check each listing for multiplayer support and <Link className="underline" href="/patch-notes-fixes">review the Early Access patches (incl. v0.1.261)</Link> before updating.
         </p>
       </div>
 
