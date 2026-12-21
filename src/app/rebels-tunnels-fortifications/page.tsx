@@ -99,7 +99,17 @@ export default function RebelsTunnelsFortificationsPage() {
       <section className="rounded-[22px] border p-5 flex items-start gap-3" style={cardStyle}>
         <Radio className="mt-0.5 h-4 w-4 shrink-0 text-[#38bdf8]" />
         <p className="text-xs leading-relaxed" style={{ color: "var(--ap-muted)" }}>
-          <strong style={{ color: "var(--ap-text)" }}>Official Patch Notes (v0.1.261 Tunnel Barracks &amp; v0.1.247 Medics):</strong>{" "}
+          <strong style={{ color: "var(--ap-text)" }}>Official Patch Notes ({" "}
+            <a
+              href="https://store.steampowered.com/news/app/5246700/view/268690734545110348"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline underline-offset-2"
+              style={{ color: "var(--ap-accent)" }}
+            >
+              v0.1.261 Tunnel Barracks
+            </a>{" "}
+            &amp; v0.1.247 Medics):</strong>{" "}
           Keep infantry guarding active Tunnel Barracks doorways to avoid losing them with no refund (v0.1.261), and pair fortified trench bunkers with a nearby Ambulance—unarmed green-cross medics sprint into buildings and trenches under defensive smoke to evacuate wounded defenders automatically (v0.1.247).
         </p>
       </section>

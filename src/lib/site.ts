@@ -15,8 +15,6 @@ export const SITE_CONFIG = {
   steamAppId: "5246700",
   indexNowKey: "4d8a2f7c1e9b5036a4d2c8e1f7b3a904",
   sisterSites: [
-    { name: "Dirt Town DB", url: "https://www.dirttowndb.com" },
-    { name: "DataCenter Tycoon DB", url: "https://www.datacentertycoondb.com" },
-    { name: "BankShot Daily", url: "https://www.bankshotdaily.com" },
+    { name: "Ready or Not DB", url: "https://www.readyornotdb.com" },
   ],
 };
