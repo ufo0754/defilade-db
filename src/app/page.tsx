@@ -40,104 +40,41 @@ const JSON_LD = [
 ];
 
 const ICON_TILES = [
-  { href: "/mods", icon: Package, color: "#30d158", label: "Mods", badge: String(TOTAL_DEFILADE_MODS) },
-  { href: "/starter-guide", icon: Rocket, color: "#14b8a6", label: "Starter", badge: "5 Min" },
-  { href: "/base-building-trenches", icon: Building2, color: "#f59e0b", label: "Base & FOB", badge: "🏗️" },
-  { href: "/cheats-sandbox", icon: Terminal, color: "#22c55e", label: "Sandbox", badge: "F10" },
-  { href: "/factions", icon: Shield, color: "#38bdf8", label: "Factions", badge: "3" },
-  { href: "/tactics", icon: Crosshair, color: "#f97316", label: "Tactics", badge: "🛡️" },
-  { href: "/game-modes-coop", icon: Users, color: "#0ea5e9", label: "Co-op", badge: "5 Modes" },
-  { href: "/controls-keybinds", icon: Keyboard, color: "#a855f7", label: "Keys", badge: "⌨️" },
-  { href: "/system-requirements", icon: Monitor, color: "#6366f1", label: "PC Specs", badge: "8 GB" },
-  { href: "/patch-notes-fixes", icon: Wrench, color: "#f43f5e", label: "Patches", badge: "NEW" },
+  { href: "/mods", icon: Package, label: `Mods · ${TOTAL_DEFILADE_MODS}` },
+  { href: "/starter-guide", icon: Rocket, label: "Starter" },
+  { href: "/base-building-trenches", icon: Building2, label: "Base & FOB" },
+  { href: "/cheats-sandbox", icon: Terminal, label: "Sandbox" },
+  { href: "/factions", icon: Shield, label: "Factions" },
+  { href: "/tactics", icon: Crosshair, label: "Tactics" },
+  { href: "/game-modes-coop", icon: Users, label: "Co-op" },
+  { href: "/controls-keybinds", icon: Keyboard, label: "Keys" },
+  { href: "/system-requirements", icon: Monitor, label: "PC Specs" },
+  { href: "/patch-notes-fixes", icon: Wrench, label: "Patches" },
 ];
 
 export default function HomePage() {
   return (
-    <div className="mx-auto max-w-5xl px-4 py-8 sm:px-6 sm:py-12 space-y-10">
+    <div className="mx-auto max-w-5xl sector px-4 py-5 sm:px-6 sm:py-7 space-y-5">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON_LD ? JSON.stringify(JSON_LD) : "" }}
       />
 
       {/* Icon-First Minimal Hero */}
-      <section className="space-y-3 text-center">
-        <h1
-          className="text-3xl font-semibold tracking-tight sm:text-5xl"
-          style={{ color: "var(--ap-text)" }}
-        >
-          Defilade DB.
-        </h1>
-        <div
-          className="flex flex-wrap items-center justify-center gap-2 text-xs font-semibold"
-          style={{ color: "var(--ap-muted)" }}
-        >
-          <span
-            className="rounded-full border px-3 py-1"
-            style={{ backgroundColor: "var(--ap-surface)", borderColor: "var(--ap-border)" }}
-          >
-            🪖 3 Factions
-          </span>
-          <span
-            className="rounded-full border px-3 py-1"
-            style={{ backgroundColor: "var(--ap-surface)", borderColor: "var(--ap-border)" }}
-          >
-            📦 Mods
-          </span>
-          <span
-            className="rounded-full border px-3 py-1"
-            style={{ backgroundColor: "var(--ap-surface)", borderColor: "var(--ap-border)" }}
-          >
-            🛸 Drones
-          </span>
-          <span
-            className="rounded-full border px-3 py-1"
-            style={{ backgroundColor: "var(--ap-surface)", borderColor: "var(--ap-border)" }}
-          >
-            🎮 RTS
-          </span>
-        </div>
+      <section className="cover">
+        <p>Field manual  /  Tactical RTS</p>
+        <h1>Defilade DB.</h1>
+        <a href="#planner">Squad planner <span aria-hidden="true">↓</span></a>
       </section>
 
       {/* Clean 10-Tile Universal Icon Launcher */}
-      <section aria-label="Defilade Guides and Tools" className="grid grid-cols-2 gap-2.5 sm:grid-cols-5">
+      <section aria-label="Defilade Guides and Tools" className="launchers">
         {ICON_TILES.map((item) => {
           const Icon = item.icon;
           return (
-            <Link
-              key={item.href}
-              href={item.href}
-              className="group flex flex-col items-center justify-center gap-2 rounded-[22px] border p-3.5 text-center transition-all hover:scale-[1.02]"
-              style={{
-                backgroundColor: "var(--ap-surface)",
-                borderColor: "var(--ap-border)",
-              }}
-            >
-              <span
-                className="flex h-11 w-11 items-center justify-center rounded-2xl border transition-transform group-hover:-translate-y-0.5"
-                style={{
-                  backgroundColor: "var(--ap-recessed)",
-                  borderColor: "var(--ap-border)",
-                  color: item.color,
-                }}
-              >
-                <Icon className="h-5 w-5" />
-              </span>
-              <span
-                className="text-xs font-semibold tracking-tight leading-none"
-                style={{ color: "var(--ap-text)" }}
-              >
-                {item.label}
-              </span>
-              <span
-                className="rounded-full px-2 py-0.5 text-[10px] font-semibold"
-                style={{
-                  backgroundColor: "var(--ap-recessed)",
-                  color: "var(--ap-muted)",
-                }}
-              >
-                {item.badge}
-              </span>
+            <Link key={item.href} href={item.href} className="guide-tile">
+              <Icon size={19} aria-hidden="true" />
+              <span>{item.label}</span>
             </Link>
           );
         })}

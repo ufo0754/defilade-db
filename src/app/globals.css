@@ -52,3 +52,71 @@ body {
 ::selection {
   background-color: rgba(48, 209, 88, 0.25);
 }
+
+.cover {
+  position: relative; isolation: isolate; overflow: hidden;
+  border: 1px solid var(--ap-border); padding: 24px 32px;
+  background: var(--panel); border-radius: var(--corners);
+}
+.cover::after {
+  content: ""; position: absolute; z-index: -1; inset: 0;
+  background: var(--art) no-repeat right center / auto 100%;
+  mask-image: linear-gradient(90deg,transparent 43%,black 64%);
+}
+.cover p { font: 600 11px/1.5 var(--font-geist-mono),monospace; text-transform: uppercase; letter-spacing: .16em; color:var(--ink); }
+.cover h1 { font-size: clamp(34px, 4.4vw, 52px); line-height: 1.05; margin: 9px 0 18px; letter-spacing: -.035em; }
+.cover a, .reveal, .story-gate > summary {
+  display:inline-flex; align-items:center; gap:16px; font-size:14px; font-weight:650; padding: 0 16px;
+  min-height:42px; border-radius:var(--button-radius); background:var(--ink); color:var(--field-ink); cursor:pointer;
+}
+.cover a:hover,.reveal:hover {filter:brightness(1.12)}
+.launchers {display:grid; gap:8px}
+.guide-tile {
+  background:var(--ap-surface); border:1px solid var(--ap-border); border-radius:var(--corners);
+  display:flex; align-items:center; justify-content:center; gap:10px; padding:15px 4px; font-size:14px; font-weight:600;
+}
+.guide-tile svg {color:var(--ink)}
+.guide-tile:hover {background:var(--ap-surface-hover); border-color:var(--ink)}
+:is(#tracker,#planner){scroll-margin-top:80px}
+button:not(:disabled),summary {cursor:pointer}
+button:disabled {opacity:.48}
+:focus-visible {outline:2px solid var(--ink);outline-offset:3px}
+::selection {background-color:color-mix(in srgb,var(--ink) 28%,transparent)}
+main p.text-xs {font-size:14px;line-height:1.55}
+@media(max-width:760px){
+  .cover {padding:18px 16px}
+  .cover p {font-size:10px;letter-spacing:.1em}
+  .cover::after {background-position:right -50px center; background-size:auto 78%;mask-image:linear-gradient(90deg,transparent 48%, black 74%)}
+  .cover h1 {max-width:60%;font-size:clamp(27px,7.5vw,36px)}
+  .guide-tile {font-size:12px;gap:6px}
+  .launchers {gap:6px}
+}
+
+:root{
+  --ap-bg:#101612;--ap-surface:#1a231d;--ap-surface-hover:#28362b;--ap-recessed:#111914;
+  --ap-border:#b9cdab38;--ap-text:#f4f5ed;--ap-muted:#b7c6b9;--ap-accent:#c1e293;--ap-seg-bg:#121913;
+  --ap-seg-active:#3b5038;--ap-nav-bg:#101612ed;--ap-footer-bg:#0e140f;
+  --panel:linear-gradient(100deg,#1d2a21,#2e4032);--ink:#f2ca85;--field-ink:#132013;
+  --art:url('/sector.svg'); --corners:6px; --button-radius:4px;
+}
+:root[data-theme=light]{--ap-bg:#f2f4ed;--ap-surface:#fff;--ap-muted:#46594b;--ap-text:#17251b;--panel:#d6e1cf;--ink:#495c28;--field-ink:#fff;--ap-accent:#356441}
+.sector .cover h1{font-weight:800}
+.sector .launchers {grid-template-columns:repeat(5,1fr)}
+.sector .guide-tile {justify-content:flex-start;padding:13px 14px}
+.sector .guide-tile svg {color:var(--ap-accent)}
+#planner button {min-height:40px;border-radius:4px}
+#planner h2 {font-size:22px;font-weight:700}
+#planner button[aria-pressed=true] {font-weight:750}
+@media(max-width:760px){
+  .sector .launchers{grid-template-columns:repeat(2,1fr)}
+  .sector .guide-tile{padding:10px 12px;font-size:13px}
+  #planner{padding:15px}
+  .sector .cover::after{background-size:auto 100%}
+}
+
+.plan-share {display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.plan-share button {display:flex;align-items:center;gap:8px;padding:0 14px;font-weight:650;background:var(--ink);color:var(--field-ink);font-size:14px}
+.plan-share input {flex:1;min-width:0;padding:8px;border:1px solid var(--ap-border)}
+
+.sector .cover {background:linear-gradient(105deg,#142119,#314633);--ink:#f2ca85;--field-ink:#132013;color:#f4f5ed}
+@media(max-width:760px){.sector .cover::after{background-position:right -30px center}}

@@ -1,7 +1,7 @@
 "use client";
 
-import { useState } from "react";
-import { Shield, Crosshair, Truck, Radio } from "lucide-react";
+import { useEffect, useState } from "react";
+import { Shield, Crosshair, Truck, Radio, Link2 } from "lucide-react";
 import type { FactionId, ThreatId } from "@/lib/defilade-data";
 
 const FACTION_TABS: { id: FactionId; icon: string; label: string }[] = [
@@ -90,13 +90,46 @@ export function SquadPlanner() {
   const [threat, setThreat] = useState<ThreatId>("armor");
   const [scale, setScale] = useState<Scale>("frontline");
 
+  const [copied, setCopied] = useState(false);
+  const [manualLink, setManualLink] = useState("");
+
+  useEffect(() => {
+    const restore = () => {
+      const params = new URLSearchParams(window.location.search);
+      const side = FACTION_TABS.find(t => t.id === params.get("side"));
+      const target = THREAT_TABS.find(t => t.id === params.get("threat"));
+      const size = (Object.keys(SCALE_MULT) as Scale[]).find(k => k === params.get("size"));
+      if (side && target && size) {
+        setFaction(side.id);
+        setThreat(target.id);
+        setScale(size);
+      }
+    };
+    restore();
+    window.addEventListener("popstate", restore);
+    return () => window.removeEventListener("popstate", restore);
+  }, []);
+
+  const copyPlan = async () => {
+    const url = new URL("/", window.location.origin);
+    url.search = new URLSearchParams({ side: faction, threat, size: scale }).toString();
+    url.hash = "planner";
+    try {
+      await navigator.clipboard.writeText(url.href);
+      setCopied(true);
+      window.setTimeout(() => setCopied(false), 2200);
+    } catch {
+      setManualLink(url.href);
+    }
+  };
+
   const loadout = COUNTER_LOADOUTS[threat];
   const mult = SCALE_MULT[scale].mult;
   const totalSquads = loadout.units.reduce((acc, u) => acc + u.baseCount * mult, 0);
 
   return (
-    <section
-      className="rounded-[26px] border p-5 sm:p-7 space-y-6"
+    <section id="planner"
+      className="rounded-lg border p-5 sm:p-7 space-y-6"
       style={{
         backgroundColor: "var(--ap-surface)",
         borderColor: "var(--ap-border)",
@@ -121,7 +154,7 @@ export function SquadPlanner() {
             >
               Squad Counter Planner
             </h2>
-            <p className="text-[11px]" style={{ color: "var(--ap-muted)" }}>
+            <p className="text-xs" style={{ color: "var(--ap-muted)" }}>
               {loadout.headline}
             </p>
           </div>
@@ -138,7 +171,7 @@ export function SquadPlanner() {
               <button
                 key={sKey}
                 type="button"
-                onClick={() => setScale(sKey)}
+                aria-pressed={active} onClick={() => { setScale(sKey); setManualLink(""); setCopied(false); }}
                 className="rounded-lg px-3 py-1 text-xs font-semibold transition-colors"
                 style={{
                   backgroundColor: active
@@ -163,7 +196,7 @@ export function SquadPlanner() {
             borderColor: "var(--ap-border)",
           }}
         >
-          <p className="text-[11px] font-semibold" style={{ color: "var(--ap-muted)" }}>
+          <p className="text-xs font-semibold" style={{ color: "var(--ap-muted)" }}>
             Faction
           </p>
           <div className="grid grid-cols-3 gap-1.5">
@@ -173,14 +206,14 @@ export function SquadPlanner() {
                 <button
                   key={f.id}
                   type="button"
-                  onClick={() => setFaction(f.id)}
+                  aria-pressed={active} onClick={() => { setFaction(f.id); setManualLink(""); setCopied(false); }}
                   className="rounded-xl border px-2 py-2 text-xs font-semibold transition-colors"
                   style={{
                     backgroundColor: active
                       ? "var(--ap-accent)"
                       : "var(--ap-surface)",
                     borderColor: active ? "var(--ap-accent)" : "var(--ap-border)",
-                    color: active ? "#000000" : "var(--ap-text)",
+                    color: active ? "var(--field-ink)" : "var(--ap-text)",
                   }}
                 >
                   {f.icon} {f.label}
@@ -197,7 +230,7 @@ export function SquadPlanner() {
             borderColor: "var(--ap-border)",
           }}
         >
-          <p className="text-[11px] font-semibold" style={{ color: "var(--ap-muted)" }}>
+          <p className="text-xs font-semibold" style={{ color: "var(--ap-muted)" }}>
             Enemy Threat
           </p>
           <div className="grid grid-cols-2 gap-1.5 sm:grid-cols-4">
@@ -207,14 +240,14 @@ export function SquadPlanner() {
                 <button
                   key={t.id}
                   type="button"
-                  onClick={() => setThreat(t.id)}
+                  aria-pressed={active} onClick={() => { setThreat(t.id); setManualLink(""); setCopied(false); }}
                   className="rounded-xl border px-2 py-2 text-xs font-semibold transition-colors"
                   style={{
                     backgroundColor: active
                       ? "var(--ap-accent)"
                       : "var(--ap-surface)",
                     borderColor: active ? "var(--ap-accent)" : "var(--ap-border)",
-                    color: active ? "#000000" : "var(--ap-text)",
+                    color: active ? "var(--field-ink)" : "var(--ap-text)",
                   }}
                 >
                   {t.icon} {t.label}
@@ -238,7 +271,7 @@ export function SquadPlanner() {
           >
             <div className="flex items-center justify-between text-xs font-semibold">
               <span style={{ color: "var(--ap-text)" }}>{u.role}</span>
-              <span style={{ color: u.color }}>×{u.baseCount * mult}</span>
+              <span style={{ color: "var(--ap-text)" }}>×{u.baseCount * mult}</span>
             </div>
             <div
               className="h-2 w-full overflow-hidden rounded-full"
@@ -264,7 +297,7 @@ export function SquadPlanner() {
         >
           <Shield className="h-4 w-4 flex-shrink-0 text-[#30d158]" />
           <div>
-            <p className="text-[10px]" style={{ color: "var(--ap-muted)" }}>
+            <p className="text-xs" style={{ color: "var(--ap-muted)" }}>
               Total Force
             </p>
             <p className="font-semibold" style={{ color: "var(--ap-text)" }}>
@@ -281,7 +314,7 @@ export function SquadPlanner() {
         >
           <Truck className="h-4 w-4 flex-shrink-0 text-[#f59e0b]" />
           <div>
-            <p className="text-[10px]" style={{ color: "var(--ap-muted)" }}>
+            <p className="text-xs" style={{ color: "var(--ap-muted)" }}>
               Logistics Ratio
             </p>
             <p className="font-semibold" style={{ color: "var(--ap-text)" }}>
@@ -298,7 +331,7 @@ export function SquadPlanner() {
         >
           <Radio className="h-4 w-4 flex-shrink-0 text-[#38bdf8]" />
           <div>
-            <p className="text-[10px]" style={{ color: "var(--ap-muted)" }}>
+            <p className="text-xs" style={{ color: "var(--ap-muted)" }}>
               FOB Priority
             </p>
             <p className="font-semibold" style={{ color: "var(--ap-text)" }}>
@@ -321,6 +354,13 @@ export function SquadPlanner() {
           {loadout.tactic}
         </p>
         <p style={{ color: "var(--ap-accent)" }}>{FACTION_NOTE[faction]}</p>
+      </div>
+      <div className="plan-share">
+        <button type="button" onClick={copyPlan}>
+          <Link2 size={16} aria-hidden="true" />
+          <span aria-live="polite">{copied ? "Link copied" : "Copy squad link"}</span>
+        </button>
+        {manualLink && <input aria-label="Squad link" readOnly value={manualLink} onFocus={e => e.target.select()} />}
       </div>
     </section>
   );

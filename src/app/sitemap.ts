@@ -6,7 +6,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Update dates only when the page content or tool changes materially.
 
   return [
-    { url: `${base}/`, lastModified: "2026-12-17", changeFrequency: "daily", priority: 1.0 },
+    { url: `${base}/`, lastModified: "2026-12-21", changeFrequency: "daily", priority: 1.0 },
     { url: `${base}/mods`, lastModified: "2026-12-19", changeFrequency: "daily", priority: 0.95 },
     { url: `${base}/cheats-sandbox`, lastModified: "2026-12-17", changeFrequency: "weekly", priority: 0.95 },
     { url: `${base}/base-building-trenches`, lastModified: "2026-12-19", changeFrequency: "weekly", priority: 0.95 },
