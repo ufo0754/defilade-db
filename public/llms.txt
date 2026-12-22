@@ -8,7 +8,9 @@
 - **Interactive Squad & Counter-Unit Planner**: https://www.defiladedb.com/
   - Select West, East, or Rebels and counter Armor, Drone Swarms, Entrenched Trenches, or Artillery with balanced combined-arms squad compositions and supply ratios.
 - **Nexus Mods Directory & DefiladeSE Install Guide**: https://www.defiladedb.com/mods
-  - Nexus Mods listings and searches (zero re-hosted files) for DefiladeSE (F9 Mod Menu), The Great War (1916 WWI), FRAGILE, Call to Defilade, Demo Extended - Operations, and Rebel Faction Fix.
+  - Nexus Mods listings and searches (zero re-hosted files) for DefiladeSE (F9 Mod Menu), The Great War (1916 WWI), FRAGILE, Call to Defilade, Demo Extended - Operations, and Rebel Faction Fix, plus v0.1.261+ compatibility & load-order checklist.
+- **Supply Lines, Medics, Prisoners & Quick Controls Guide**: https://www.defiladedb.com/supply-medics-prisoners
+  - Consolidated field reference covering supply trucks/FOB ammo logistics, autonomous wounded evacuation/ambulances, prisoners & surrender, v0.1.249 In-Game Wiki, H Hold/Stop order, building floor cursor labels, and v0.1.256 Saved Games.
 - **Factions Guide (West vs East vs Rebels)**: https://www.defiladedb.com/factions
 - **Units, Tanks & Helicopters Guide (KA-52, Apache, Leopard 2A4, T-90)**: https://www.defiladedb.com/units-vehicles
 - **Rebels Underground Tunnels, Tunnel Barracks (v0.1.261) & Anti-FPV Netting Fortifications**: https://www.defiladedb.com/rebels-tunnels-fortifications

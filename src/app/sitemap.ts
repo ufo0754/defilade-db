@@ -7,7 +7,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [
     { url: `${base}/`, lastModified: "2026-12-21", changeFrequency: "daily", priority: 1.0 },
-    { url: `${base}/mods`, lastModified: "2026-12-21", changeFrequency: "daily", priority: 0.95 },
+    { url: `${base}/mods`, lastModified: "2026-12-22", changeFrequency: "daily", priority: 0.95 },
+    { url: `${base}/supply-medics-prisoners`, lastModified: "2026-12-22", changeFrequency: "weekly", priority: 0.9 },
     { url: `${base}/cheats-sandbox`, lastModified: "2026-12-21", changeFrequency: "weekly", priority: 0.95 },
     { url: `${base}/base-building-trenches`, lastModified: "2026-12-19", changeFrequency: "weekly", priority: 0.95 },
     { url: `${base}/starter-guide`, lastModified: "2026-12-16", changeFrequency: "weekly", priority: 0.95 },

@@ -85,7 +85,10 @@ export default function StarterGuidePage() {
         Open Squad Counter Planner →
       </Link>
 
-      <Link className="block text-sm underline underline-offset-4" href="/base-building-trenches">Continue to the base building guide →</Link>
+      <div className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
+        <Link className="underline underline-offset-4" href="/base-building-trenches">Continue to the base building guide →</Link>
+        <Link className="underline underline-offset-4" href="/supply-medics-prisoners">Supply lines, medics &amp; prisoners →</Link>
+      </div>
 
       <GuideFaq questions={JSON_LD.mainEntity} />
     </div>

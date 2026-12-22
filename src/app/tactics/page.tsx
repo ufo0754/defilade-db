@@ -77,6 +77,13 @@ export default function TacticsPage() {
         >
           Drones, FPV &amp; Anti-Drone Guide →
         </Link>
+        <Link
+          href="/supply-medics-prisoners"
+          className="inline-flex rounded-full border px-5 py-2.5 text-xs font-semibold transition hover:opacity-90"
+          style={{ borderColor: "var(--ap-border)", color: "var(--ap-text)" }}
+        >
+          Supply Lines, Medics &amp; Prisoners →
+        </Link>
       </div>
     </div>
   );
