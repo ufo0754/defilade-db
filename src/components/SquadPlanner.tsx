@@ -1,5 +1,7 @@
 "use client";
 
+import { trackGoal } from "./AnalyticsEvents";
+
 import { useEffect, useState } from "react";
 import { Shield, Crosshair, Truck, Radio, Link2 } from "lucide-react";
 import type { FactionId, ThreatId } from "@/lib/defilade-data";
@@ -116,6 +118,7 @@ export function SquadPlanner() {
     url.hash = "planner";
     try {
       await navigator.clipboard.writeText(url.href);
+      trackGoal("squad_link_copied");
       setCopied(true);
       window.setTimeout(() => setCopied(false), 2200);
     } catch {
@@ -171,7 +174,7 @@ export function SquadPlanner() {
               <button
                 key={sKey}
                 type="button"
-                aria-pressed={active} onClick={() => { setScale(sKey); setManualLink(""); setCopied(false); }}
+                aria-pressed={active} data-track="squad_size" onClick={() => { setScale(sKey); setManualLink(""); setCopied(false); }}
                 className="rounded-lg px-3 py-1 text-xs font-semibold transition-colors"
                 style={{
                   backgroundColor: active
@@ -206,7 +209,7 @@ export function SquadPlanner() {
                 <button
                   key={f.id}
                   type="button"
-                  aria-pressed={active} onClick={() => { setFaction(f.id); setManualLink(""); setCopied(false); }}
+                  aria-pressed={active} data-track="faction" onClick={() => { setFaction(f.id); setManualLink(""); setCopied(false); }}
                   className="rounded-xl border px-2 py-2 text-xs font-semibold transition-colors"
                   style={{
                     backgroundColor: active
@@ -240,7 +243,7 @@ export function SquadPlanner() {
                 <button
                   key={t.id}
                   type="button"
-                  aria-pressed={active} onClick={() => { setThreat(t.id); setManualLink(""); setCopied(false); }}
+                  aria-pressed={active} data-track="threat" onClick={() => { setThreat(t.id); setManualLink(""); setCopied(false); }}
                   className="rounded-xl border px-2 py-2 text-xs font-semibold transition-colors"
                   style={{
                     backgroundColor: active
@@ -356,7 +359,7 @@ export function SquadPlanner() {
         <p style={{ color: "var(--ap-accent)" }}>{FACTION_NOTE[faction]}</p>
       </div>
       <div className="plan-share">
-        <button type="button" onClick={copyPlan}>
+        <button type="button" data-track="copy_squad" onClick={copyPlan}>
           <Link2 size={16} aria-hidden="true" />
           <span aria-live="polite">{copied ? "Link copied" : "Copy squad link"}</span>
         </button>

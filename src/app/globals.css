@@ -120,3 +120,19 @@ main p.text-xs {font-size:14px;line-height:1.55}
 
 .sector .cover {background:linear-gradient(105deg,#142119,#314633);--ink:#f2ca85;--field-ink:#132013;color:#f4f5ed}
 @media(max-width:760px){.sector .cover::after{background-position:right -30px center}}
+
+.cover .cover-purpose {
+  max-width: 48%;
+  margin: -6px 0 16px;
+  color: inherit;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.45;
+  text-transform: none;
+  letter-spacing: normal;
+}
+@media (max-width: 760px) {
+  .cover .cover-purpose { max-width: 68%; font-size: 13px; }
+  .cover::after { mask-image: linear-gradient(90deg, transparent 50%, #0004 66%, black 82%); }
+}

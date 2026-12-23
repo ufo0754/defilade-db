@@ -64,6 +64,7 @@ export default function HomePage() {
       <section className="cover">
         <p>Field manual  /  Tactical RTS</p>
         <h1>Defilade DB.</h1>
+        <p className="cover-purpose">Pick your faction and build a squad to counter armor, drones, trenches or artillery.</p>
         <a href="#planner">Squad planner <span aria-hidden="true">↓</span></a>
       </section>
 
