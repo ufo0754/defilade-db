@@ -6,12 +6,16 @@ import { ExternalLink, Wrench, ShieldAlert, HelpCircle } from "lucide-react";
 
 export const metadata = pageMetadata("/patch-notes-fixes", {
   title:
-    "Defilade Patch Notes (v0.1.261 Direct Fire & Tunnel Barracks / v0.1.256), Demo Status & Crash Fixes",
+    "Defilade Patch Notes (v0.1.277, GAMBIT AI v0.1.275, v0.1.261 Direct Fire), Demo Status & Crash Fixes",
   description:
-    "Defilade Early Access patches (Dec 15–21, 2026): v0.1.261 Tank Direct Fire (F), draw-to-reverse, Rebels Tunnel Barracks, AMD RX 5000 freeze fix, v0.1.256 Saved Games, Dec 19 demo decommission, and v0.1.250 balance.",
+    "Defilade Early Access patches (Dec 15–26, 2026): v0.1.277 save freeze & Frontlines CARRY ON fixes, v0.1.275 GAMBIT AI commander, v0.1.261 Tank Direct Fire (F), Rebels Tunnel Barracks, v0.1.256 Saved Games, and Dec 19 demo retirement.",
 });
 
 const PATCH_FAQS = [
+  {
+    q: "What changed in Defilade Patch v0.1.277 and v0.1.275 (Dec 25–26, 2026)?",
+    a: "Patch v0.1.275 introduced the GAMBIT AI commander as the default first bot in Skirmish (1v1–3v3 and 3-way matches, single-player and lobby); it gathers an army before attacking, flanks from the side, and raids bases, while previous bots stay selectable via seat arrows. Patch v0.1.277 added +/- zoom keys, tunnel barracks rally selection inside tunnel view, teammate building owner tooltips, 1,500-char bug reports with auto-diagnostics, and major save fixes (stopped long-match save freezes, soldiers re-enter vehicles after load, Frontlines CARRY ON preserves walls/helipads/medic tents/bunkers/outposts, and Ctrl+number groups persist), plus soldier wall-exit pathing fixes.",
+  },
   {
     q: "What changed in Defilade Patch v0.1.261 (Dec 21, 2026)?",
     a: "Patch v0.1.261 added Tank Direct Fire (select a tank and press F to aim the turret with the mouse, left-click to fire, right-click to drive, Esc or F to exit), Tank Draw-to-Reverse (right-click & hold and drag behind the tank to reverse almost as fast as forward), and Rebels Tunnel Barracks (drag from a tunnel toward the wall to dig an underground barracks that trains 4× slower and is destroyed with no refund if an enemy holds the doorway uncontested). It also fixed AMD Radeon RX 5000 (5500/5600/5700) freeze-crashes, added a full-size Hotkeys button at the top of Options, fixed tall-building floor locking, and resolved co-op ownership bugs.",
@@ -64,9 +68,11 @@ const PAGE_LD = buildPageJsonLd({
   path: "/patch-notes-fixes",
   name: "Defilade Patch Notes & Launch Crash Fixes",
   description:
-    "Verified Defilade Steam Early Access patch notes from v0.1.239 through v0.1.261, including Tank Direct Fire (F), draw-to-reverse, Rebels Tunnel Barracks, AMD RX 5000 freeze fix, single-player Saved Games, Dec 19 demo decommission, and balance updates.",
-  lastReviewed: "2026-12-21",
+    "Verified Defilade Steam Early Access patch notes from v0.1.239 through v0.1.277, including v0.1.277 save and pathing fixes, v0.1.275 GAMBIT AI commander, Tank Direct Fire (F), Rebels Tunnel Barracks, AMD RX 5000 freeze fix, Saved Games, and balance updates.",
+  lastReviewed: "2026-12-27",
   citations: [
+    "https://store.steampowered.com/news/app/5246700/view/268690734545111850",
+    "https://store.steampowered.com/news/app/5246700/view/268690734545111730",
     "https://store.steampowered.com/news/app/5246700/view/268690734545110348",
     "https://store.steampowered.com/news/app/5246700/view/268690734545109778",
     "https://store.steampowered.com/news/app/5246700/view/268690734545109687",
@@ -82,6 +88,25 @@ const PAGE_LD = buildPageJsonLd({
 });
 
 const PATCHES = [
+  {
+    version: "v0.1.277",
+    date: "Dec 26, 2026",
+    title: "Patch Fixes: Saves, Tunnel Barracks & Soldier Pathing",
+    bullets: [
+      "Controls & HUD QoL: Added + / - zoom keys, click a Rebels tunnel barracks inside tunnel view to pick where trained squads emerge, hover teammate bases or buildings to see the owner, and expanded bug reports to 1,500 chars with auto-attached selection, connection, and mod status.",
+      "Save & Frontlines CARRY ON Fixes: Fixed long-match save freezes (auto-cancels if stuck), soldiers now re-enter vehicles and helicopters after loading, Frontlines CARRY ON preserves concrete walls, helipads, medic tents, bunkers, and outposts, and fixed outline soldiers, dug trench earth, and saved Ctrl+number groups.",
+      "Soldier Wall-Exit Pathing: Soldiers now exit walled yards instead of looping at gates, climb out if trapped, and stop walling themselves in while building concrete rings.",
+    ],
+  },
+  {
+    version: "v0.1.275",
+    date: "Dec 25, 2026",
+    title: "GAMBIT AI Update",
+    bullets: [
+      "New GAMBIT AI Commander: Available to everyone as the default first bot in Skirmish (1v1–3v3 and 3-way matches, both single-player and lobby). GAMBIT gathers an army before attacking, flanks from the side, and raids bases.",
+      "Previous Bots Preserved: Earlier AI commanders remain selectable via the lobby seat arrows.",
+    ],
+  },
   {
     version: "v0.1.261",
     date: "Dec 21, 2026",
