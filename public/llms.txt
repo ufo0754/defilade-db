@@ -20,7 +20,9 @@
 - **Beginner Starter Guide & 5-Min Opener Checklist**: https://www.defiladedb.com/starter-guide
 - **5 Game Modes, Online PvP/Co-op, Single-Player Saved Games (v0.1.256), Waiting for Players (v0.1.248) & 8-Month Roadmap**: https://www.defiladedb.com/game-modes-coop
 - **PC System Requirements, Vulkan GPU Checker & Demo Retirement Note**: https://www.defiladedb.com/system-requirements
-- **Patch Notes, Early Access v0.1.261 (Tank Direct Fire F, Draw-to-Reverse, Rebels Tunnel Barracks, AMD RX 5000 Freeze Fix, Options Hotkeys Button, Co-op Ownership Fixes) / v0.1.256 (Saved Games) / Dec 19 Demo Decommissioned / v0.1.250 / v0.1.249 / v0.1.248 / v0.1.247 / v0.1.246 / v0.1.244 / v0.1.240 / v0.1.239 & Official Links**: https://www.defiladedb.com/patch-notes-fixes
+- **Patch Notes, Early Access v0.1.277 (Save Freezes, Frontlines CARRY ON & Soldier Pathing Fixes) / v0.1.275 (GAMBIT AI Commander) / v0.1.261 (Tank Direct Fire F, Tunnel Barracks) / v0.1.256 (Saved Games) / Dec 19 Demo Decommissioned / v0.1.250–v0.1.239 & Official Links**: https://www.defiladedb.com/patch-notes-fixes
+  - Official v0.1.277 (Patch Fixes: Saves, Tunnel Barracks & Soldier Pathing): https://store.steampowered.com/news/app/5246700/view/268690734545111850
+  - Official v0.1.275 (GAMBIT AI Update): https://store.steampowered.com/news/app/5246700/view/268690734545111730
   - Official v0.1.261 (Patch Fixes + Direct Fire and Tunnel Barracks): https://store.steampowered.com/news/app/5246700/view/268690734545110348
   - Official v0.1.256 (Patch Fixes + Saved Games): https://store.steampowered.com/news/app/5246700/view/268690734545109778
   - Official Demo Decommissioned (Dec 19, 2026): https://store.steampowered.com/news/app/5246700/view/268690734545109687

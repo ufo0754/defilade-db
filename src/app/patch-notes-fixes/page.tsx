@@ -254,10 +254,12 @@ export default function PatchNotesPage() {
       <aside className="rounded-xl border border-zinc-500/30 p-4 text-sm space-y-2">
         <p>
           <strong>Quick Answer:</strong> The latest Steam Early Access build is{" "}
-          <strong>v0.1.261</strong> (<strong>Tank Direct Fire</strong> via <code>F</code>, <strong>draw-to-reverse</strong>, Rebels <strong>Tunnel Barracks</strong>, AMD Radeon RX 5000 freeze-crash fix, full-size Options Hotkeys button, and co-op ownership fixes), following{" "}
-          <strong>v0.1.256</strong> (single-player Saved Games) and the <strong>Dec 19 Demo Decommission</strong>. Official Steam announcements last verified <strong>Dec 21, 2026</strong>.
+          <strong>v0.1.277</strong> (save-freeze fixes, vehicles re-entering after load, Frontlines <code>CARRY ON</code> wall/bunker preservation, tunnel barracks rally selection, <code>+/-</code> zoom, and soldier wall-exit pathing), following{" "}
+          <strong>v0.1.275</strong> (<strong>GAMBIT AI</strong> commander), <strong>v0.1.261</strong> (Tank Direct Fire via <code>F</code> &amp; Rebels Tunnel Barracks), and <strong>v0.1.256</strong> (single-player Saved Games). Official Steam announcements last verified <strong>Dec 28, 2026</strong>.
         </p>
         <div className="flex flex-wrap gap-4">
+          <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/268690734545111850" target="_blank" rel="noopener noreferrer">v0.1.277 (Saves &amp; Pathing Fixes)</a>
+          <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/268690734545111730" target="_blank" rel="noopener noreferrer">v0.1.275 (GAMBIT AI)</a>
           <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/268690734545110348" target="_blank" rel="noopener noreferrer">v0.1.261 (Direct Fire &amp; Tunnel Barracks)</a>
           <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/268690734545109778" target="_blank" rel="noopener noreferrer">v0.1.256 (Saved Games)</a>
           <a className="underline" href="https://store.steampowered.com/news/app/5246700/view/268690734545109687" target="_blank" rel="noopener noreferrer">Demo Decommissioned</a>

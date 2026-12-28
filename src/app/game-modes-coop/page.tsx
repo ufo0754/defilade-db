@@ -182,7 +182,7 @@ export default function GameModesCoopPage() {
           className="inline-flex rounded-full border px-5 py-2.5 text-xs font-semibold transition hover:opacity-90"
           style={{ borderColor: "var(--ap-border)", color: "var(--ap-text)" }}
         >
-          Latest Patches (v0.1.256 Saved Games &amp; v0.1.250 Balance) →
+          Latest Patches (v0.1.277 Fixes &amp; v0.1.275 GAMBIT AI) →
         </Link>
       </div>
 
