@@ -71,6 +71,7 @@ export default function RootLayout({
             }}
           />
         )}
+        <script defer src="https://www.pvuv.ai/f.js" data-site="6LGQLNuK" data-api="https://in.pvuv.ai" />
       </head>
       <body
         className={`${geistSans.variable} ${geistMono.variable} flex min-h-screen flex-col antialiased`}
